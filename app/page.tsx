@@ -9,7 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone, Home as HomeIcon, TrendingUp, Shield, Users } from "lucide-react";
 import { getPageDomainConfig } from "@/lib/get-domain-config";
-import { getFaqsForDomain } from "@/lib/faq-config";
+import { madeiraCanyonHomeFaqs } from "@/lib/madeira-canyon-home-faqs";
 import { generateImageObjectSchema, getHero } from "@/lib/hero-images";
 import { siteConfig } from "@/lib/site-config";
 import CalendlyButton from "@/components/calendly/CalendlyButton";
@@ -59,7 +59,7 @@ export default async function Home() {
   const homeHero = getHero("madeiraCanyon");
 
   // ── Domain-aware FAQs ────────────────────────────────────────────────────
-  const faqs = getFaqsForDomain(config.pageType, config.domain);
+  const faqs = madeiraCanyonHomeFaqs;
   const faqCopy = FAQ_SECTION_COPY[config.pageType] ?? FAQ_SECTION_COPY["search"];
 
   // Personalise the FAQ title with the neighborhood name for community/55+ pages
