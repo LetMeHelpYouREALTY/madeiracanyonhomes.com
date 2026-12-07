@@ -19,7 +19,7 @@ export const madeiraCanyonHomeFaqs: FAQ[] = [
   {
     question: "Which schools serve Madeira Canyon?",
     answer:
-      "The Clark County School District assigns schools by address. City of Henderson attendance-zone maps place checked Madeira Canyon addresses in Shirley & Bill Wallin Elementary School, Del E. Webb Middle School and Liberty High School. Confirm any address with CCSD's zoning search.",
+      "The Clark County School District assigns schools by address. CCSD's 2026-27 attendance-zone map places checked Madeira Canyon addresses in Shirley & Bill Wallin Elementary School, Del E. Webb Middle School and Liberty High School. Confirm any address with CCSD's zoning search.",
   },
   {
     question: "How do I find out what my Madeira Canyon home is worth?",
