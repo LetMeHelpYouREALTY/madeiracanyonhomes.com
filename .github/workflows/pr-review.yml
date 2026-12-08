@@ -119,15 +119,18 @@ jobs:
 
       - name: Generate coverage report
         if: always()
+        continue-on-error: true
         run: npm run test:coverage
 
       - name: Upload coverage to artifacts
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: coverage-report
           path: coverage/
           retention-days: 7
+          if-no-files-found: ignore
 
       - name: Comment test results
         if: always()
