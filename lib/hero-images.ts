@@ -43,15 +43,15 @@ function withCredit<T extends HeroImage>(image: T): T & Partial<ImageCredit> {
 
 export const heroImages = {
   default: {
-    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
-    alt: "Luxury Madeira Canyon homes for sale in Henderson NV — desert modern exterior at dusk near Club Madeira",
+    src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
+    alt: "Luxury Madeira Canyon homes for sale in Henderson NV — Club Madeira infinity pool estate at blue hour with valley lights",
     caption: "Madeira Canyon | Homes by Dr Jan Duffy — Henderson, NV 89044",
     width: 1280,
     height: 720,
   },
   madeiraCanyon: {
-    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
-    alt: "Madeira Canyon Henderson Nevada luxury home for sale — dusk exterior with desert landscaping in ZIP 89044",
+    src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
+    alt: "Madeira Canyon Henderson Nevada luxury home for sale — blue-hour infinity pool estate overlooking Las Vegas Valley lights",
     caption: "Buy and sell Madeira Canyon homes with Dr. Jan Duffy, REALTOR®",
     width: 1280,
     height: 720,
