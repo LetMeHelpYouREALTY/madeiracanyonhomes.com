@@ -30,7 +30,9 @@ const SITE_URL =
   "https://www.madeiracanyonhomes.com";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const domain = (await headers()).get("x-domain") || "";
+  const hdrs = await headers();
+  const domain = hdrs.get("x-domain") || "";
+  const pathname = (hdrs.get("x-pathname") || "/").split("?")[0] || "/";
   const config = getDomainConfig(domain);
   const isMadeira =
     config.domain === "madeiracanyonhomes.com" ||
@@ -45,6 +47,10 @@ export async function generateMetadata(): Promise<Metadata> {
     process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
     undefined;
 
+  // Default www canonical for every route (pages may override). Primary host: www.
+  const canonical =
+    pathname === "/" ? SITE_URL : `${SITE_URL}${pathname.replace(/\/$/, "")}`;
+
   return {
     metadataBase: new URL(SITE_URL),
     title,
@@ -53,7 +59,9 @@ export async function generateMetadata(): Promise<Metadata> {
     authors: [{ name: "Dr. Jan Duffy", url: `${SITE_URL}/about` }],
     creator: "Dr. Jan Duffy",
     publisher: siteConfig.fullName,
-    // Do not set a sitewide canonical here — it would force every page to "/"
+    alternates: {
+      canonical,
+    },
     robots: {
       index: true,
       follow: true,

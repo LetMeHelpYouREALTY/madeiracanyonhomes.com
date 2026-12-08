@@ -21,9 +21,9 @@ export default function Navbar() {
   const mainNavLinks = [
     { href: "/", label: "Home", external: false },
     {
-      href: "https://drjanduffy.realscout.com/",
+      href: "/listings",
       label: "Homes for Sale",
-      external: true,
+      external: false,
     },
     {
       href: "/neighborhoods/madeira-canyon",
@@ -35,7 +35,8 @@ export default function Navbar() {
       label: "Club Madeira",
       external: false,
     },
-    { href: "/about", label: "About", external: false },
+    { href: "/buyers", label: "Buy", external: false },
+    { href: "/sellers", label: "Sell", external: false },
     { href: "/contact", label: "Contact", external: false },
   ];
 

@@ -1,17 +1,10 @@
-import NeighborhoodGuide from "@/components/seo/NeighborhoodGuide";
 import type { Metadata } from "next";
+import MadeiraFunnelNeighborhood from "@/components/seo/MadeiraFunnelNeighborhood";
 
 export const metadata: Metadata = {
-  title: "Anthem Highlands Homes for Sale | Henderson NV | Dr Jan Duffy",
+  title: "Anthem vs Madeira Canyon | Anthem Highlands Homes",
   description:
-    "Anthem Highlands and Anthem Country Club homes in Henderson. Compare Madeira Canyon, Anthem parks, and golf-adjacent living with Dr. Jan Duffy. Call (702) 500-1955.",
-  keywords: [
-    "Anthem Highlands homes",
-    "Anthem Henderson NV",
-    "Anthem Country Club real estate",
-    "Madeira Canyon Anthem",
-    "Henderson Anthem realtor",
-  ],
+    "Anthem Highlands includes Madeira Canyon. Focus on Madeira Canyon Homes and Club Madeira with Dr. Jan Duffy — (702) 500-1955.",
   alternates: {
     canonical: "https://www.madeiracanyonhomes.com/neighborhoods/anthem",
   },
@@ -19,79 +12,30 @@ export const metadata: Metadata = {
 
 export default function AnthemPage() {
   return (
-    <NeighborhoodGuide
+    <MadeiraFunnelNeighborhood
       name="Anthem"
       slug="anthem"
-      h1="Anthem Highlands Homes for Sale in Henderson"
-      intro="Anthem is the larger Henderson corridor that includes Madeira Canyon, Club Madeira, parks, and golf-adjacent villages. Dr. Jan Duffy helps you pick the right Anthem pocket for square footage, HOA level, and commute."
-      description="Anthem Highlands Henderson real estate guide with Madeira Canyon context, amenities, and FAQs."
-      containedIn="Henderson"
-      latitude={35.96}
-      longitude={-115.08}
-      stats={[
-        { label: "Area focus", value: "89044 / 89052" },
-        { label: "Madeira median", value: "~$745K" },
-        { label: "Lifestyle", value: "Parks + trails" },
-        { label: "Nearby hubs", value: "St. Rose / 215" },
-      ]}
-      highlights={[
-        "Master-planned Anthem parks and recreation centers",
-        "Madeira Canyon and Club Madeira within the Anthem Highlands area",
-        "Access toward St. Rose Parkway and I-215",
-        "Mix of gated and non-gated villages",
-        "Proximity to Sun City Anthem for 55+ comparisons",
-        "Strong relocator interest from California and the Midwest",
-      ]}
-      sections={[
-        {
-          title: "Anthem vs Madeira Canyon naming",
-          body: "Buyers often say “Anthem” when they mean Anthem Highlands, Anthem Country Club, or Madeira Canyon specifically. Madeira Canyon is a named village inside this corridor. If you need Club Madeira amenities or Videiras gates, we narrow MLS searches past the broad Anthem label so you are not touring the wrong HOA.",
-        },
-        {
-          title: "Who typically tours Anthem",
-          body: "Relocators wanting Henderson schools by name (confirm CCSD/feeder maps for the exact address), outdoor buyers using Black Mountain trails, and move-up sellers leaving older Green Valley stock. Commute to the Las Vegas medical and Strip employment corridors is commonly 20–35 minutes.",
-        },
-        {
-          title: "How we compare Anthem villages",
-          body: "We line up HOA dues, gate status, lot size, HVAC age, and pool costs next to recent solds. Call (702) 500-1955 for a side-by-side of Anthem Highlands vs Club Madeira vs Inspirada before you write an offer.",
-        },
+      path="/neighborhoods/anthem"
+      heroKey="anthem"
+      contrast="Anthem Highlands is the broader corridor. Madeira Canyon — including Club Madeira and Videiras — is the village this brand serves exclusively inside that corridor."
+      whyMadeira={[
+        "Madeira Canyon is the Anthem village we know street-by-street",
+        "Club Madeira pricing and HOA clarity without valley-wide noise",
+        "Compare guide: Madeira Canyon vs Anthem",
+        "Listings search scoped to Madeira Canyon Homes for Sale",
       ]}
       faqs={[
         {
-          question: "Is Madeira Canyon part of Anthem?",
+          question: "Is Madeira Canyon in Anthem?",
           answer:
-            "Yes. Madeira Canyon sits in the Anthem Highlands area of Henderson. Club Madeira and Videiras are villages within that Madeira Canyon / Anthem context, each with its own gate and amenity rules.",
+            "Yes — Madeira Canyon sits in the Anthem Highlands area of Henderson. Buyers often search both terms. We represent Madeira Canyon Homes and Club Madeira specifically.",
         },
         {
-          question: "What should I budget for Anthem-area homes?",
+          question: "Where should I start in Anthem Highlands?",
           answer:
-            "Budgets vary widely by village. Madeira Canyon’s recent median sale sits near $745K, while Club Madeira often runs $900K–$1.3M+. Non-gated Anthem streets can price lower depending on square footage and condition.",
-        },
-        {
-          question: "How do I choose between Anthem and Inspirada?",
-          answer:
-            "Anthem/Madeira leans elevated terrain, established landscaping, and Club Madeira amenities. Inspirada leans newer construction and resort-pool master planning. Use our comparison page or call Dr. Jan Duffy for a property-level walkthrough.",
-        },
-        {
-          question: "Where is your Anthem-area office?",
-          answer:
-            "Madeira Canyon | Homes by Dr Jan Duffy is at Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Phone (702) 500-1955.",
+            "Start with /neighborhoods/madeira-canyon and /neighborhoods/club-madeira, or call (702) 500-1955 from Suite A, 2721 Bonaparte Ln.",
         },
       ]}
-      relatedLinks={[
-        { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon" },
-        { href: "/neighborhoods/club-madeira", label: "Club Madeira" },
-        {
-          href: "/compare/madeira-canyon-vs-anthem",
-          label: "Madeira vs Anthem",
-        },
-        {
-          href: "/55-plus-communities/sun-city-anthem",
-          label: "Sun City Anthem",
-        },
-        { href: "/neighborhoods/henderson", label: "Henderson overview" },
-      ]}
-      quote="Anthem is a map label; Madeira Canyon and Club Madeira are the product. I keep buyers from mixing HOAs so the first tour day is already filtered."
     />
   );
 }

@@ -348,8 +348,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...comparePages,
   ];
 
-  return allPages.map((page) => ({
+  // Distinct lastmod helps crawlers; avoid a single frozen timestamp on every URL
+  const now = Date.now();
+  return allPages.map((page, index) => ({
     url: page.url,
+    lastModified: new Date(now - index * 3_600_000),
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));

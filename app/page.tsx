@@ -14,6 +14,7 @@ import { generateImageObjectSchema, getHero } from "@/lib/hero-images";
 import { marketStats, siteConfig } from "@/lib/site-config";
 import CalendlyButton from "@/components/calendly/CalendlyButton";
 import RealScoutHeroSearch from "@/components/realscout/RealScoutHeroSearch";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 import { getDrJanPhotoUrl } from "@/lib/agent-photo";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
@@ -329,6 +330,10 @@ export default async function Home() {
           title="Madeira Canyon Homes FAQ"
           subtitle="Straight answers on villages, gates, parks, and how to buy or sell in ZIP 89044"
         />
+
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/" title="Madeira Canyon hub links" />
+        </div>
 
         <section className="py-20 md:py-24 bg-[var(--mc-copper)] text-[var(--mc-ink)]">
           <div className="container mx-auto px-4 text-center max-w-3xl">

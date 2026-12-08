@@ -2,10 +2,31 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 
 /**
- * Google Search Console crawl rules (served at /robots.txt on www and apex).
- * Sitemap points at the preferred host (www). No `Host:` line — that is a
- * Yandex extension; Google ignores it and some GSC views prefer a clean file.
+ * GSC + GEO crawl rules. Preferred host is www (siteConfig.url).
+ * Apex still serves robots.txt with 200 via next.config redirects exemption.
+ * AI crawler allowlist supports AEO/GEO citation eligibility (2026).
  */
+const AI_USER_AGENTS = [
+  "GPTBot",
+  "ChatGPT-User",
+  "OAI-SearchBot",
+  "ClaudeBot",
+  "Claude-User",
+  "Claude-SearchBot",
+  "anthropic-ai",
+  "PerplexityBot",
+  "Google-Extended",
+  "cohere-ai",
+  "Applebot-Extended",
+  "Amazonbot",
+  "meta-externalagent",
+  "meta-externalfetcher",
+  "YouBot",
+  "Diffbot",
+  "CCBot",
+  "Bytespider",
+] as const;
+
 export default function robots(): MetadataRoute.Robots {
   const baseUrl = siteConfig.url.replace(/\/$/, "");
 
@@ -25,11 +46,13 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: "Googlebot-Image",
         allow: ["/", "/images/", "/_next/image"],
       },
-      {
-        userAgent: "Google-Extended",
+      ...AI_USER_AGENTS.map((userAgent) => ({
+        userAgent,
         allow: "/",
-      },
+        disallow: ["/api/", "/monitoring/", "/admin/"],
+      })),
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }
