@@ -29,7 +29,8 @@ export const metadata: Metadata = {
     "Clark County School District 89044",
   ],
   alternates: {
-    canonical: "https://www.madeiracanyonhomes.com/guides/madeira-canyon-schools",
+    canonical:
+      "https://www.madeiracanyonhomes.com/guides/madeira-canyon-schools",
   },
   openGraph: {
     title: "Madeira Canyon Schools | Henderson NV",
@@ -63,8 +64,10 @@ const schools: SchoolOption[] = [
     type: "CCSD public",
     note: "Common elementary name for many Madeira Canyon / Anthem Highlands addresses. Campus sits near Madeira Canyon Park.",
     ratings: "Niche overall A− · GreatSchools 6/10",
-    proficiency: "Niche-reported state testing: about 66% math / 70% reading proficiency (verify current year on Niche).",
-    sourceUrl: "https://www.niche.com/k12/shirley-and-bill-wallin-elementary-school-henderson-nv/",
+    proficiency:
+      "Niche-reported state testing: about 66% math / 70% reading proficiency (verify current year on Niche).",
+    sourceUrl:
+      "https://www.niche.com/k12/shirley-and-bill-wallin-elementary-school-henderson-nv/",
     relation: "madeira-pipeline",
   },
   {
@@ -74,8 +77,10 @@ const schools: SchoolOption[] = [
     type: "CCSD public",
     note: "Common middle-school name published for Madeira Canyon addresses in neighborhood guides.",
     ratings: "GreatSchools 6/10",
-    proficiency: "Public School Review / U.S. News figures near 47% math / 63% reading proficiency (verify current year).",
-    sourceUrl: "https://www.greatschools.org/nevada/henderson/775-Del-E-Webb-Middle-School/",
+    proficiency:
+      "Public School Review / U.S. News figures near 47% math / 63% reading proficiency (verify current year).",
+    sourceUrl:
+      "https://www.greatschools.org/nevada/henderson/775-Del-E-Webb-Middle-School/",
     relation: "madeira-pipeline",
   },
   {
@@ -85,8 +90,10 @@ const schools: SchoolOption[] = [
     type: "CCSD public",
     note: "Common high-school name for Madeira Canyon and Anthem Highlands addresses (CCSD).",
     ratings: "GreatSchools 5/10 · Niche lists AP course options",
-    proficiency: "Niche-reported figures near 23% math / 57% reading proficiency (verify current year).",
-    sourceUrl: "https://www.greatschools.org/nevada/henderson/768-Liberty-High-School/",
+    proficiency:
+      "Niche-reported figures near 23% math / 57% reading proficiency (verify current year).",
+    sourceUrl:
+      "https://www.greatschools.org/nevada/henderson/768-Liberty-High-School/",
     relation: "madeira-pipeline",
   },
   {
@@ -96,8 +103,10 @@ const schools: SchoolOption[] = [
     type: "CCSD public · open enrollment / STEM programs",
     note: "Located at 1200 Avenue G, Boulder City — not the Madeira Canyon feeder middle school. Buyers sometimes research it as a STEAM / open-enrollment option.",
     ratings: "GreatSchools 8/10",
-    proficiency: "Recent published ranges roughly ~38–43% math / ~55–60% reading depending on source year — not 72%/72%.",
-    sourceUrl: "https://www.greatschools.org/nevada/boulder-city/141-Elton-M-Garrett-Junior-High-School/",
+    proficiency:
+      "Recent published ranges roughly ~38–43% math / ~55–60% reading depending on source year — not 72%/72%.",
+    sourceUrl:
+      "https://www.greatschools.org/nevada/boulder-city/141-Elton-M-Garrett-Junior-High-School/",
     relation: "nearby",
   },
   {
@@ -107,7 +116,8 @@ const schools: SchoolOption[] = [
     type: "CCSD public",
     note: "Henderson middle school buyers often compare when researching Green Valley / MacDonald Ranch corridors — confirm whether any open-enrollment seat applies to your address.",
     ratings: "See GreatSchools / Niche for current scores",
-    sourceUrl: "https://www.greatschools.org/nevada/henderson/597-Bob-Miller-Middle-School/",
+    sourceUrl:
+      "https://www.greatschools.org/nevada/henderson/597-Bob-Miller-Middle-School/",
     relation: "nearby",
   },
   {
@@ -184,7 +194,7 @@ export default function MadeiraCanyonSchoolsPage() {
         "Liberty High School Henderson",
       ],
     }),
-    generateFAQSchema(faqs)
+    generateFAQSchema(faqs),
   );
 
   return (
@@ -217,9 +227,9 @@ export default function MadeiraCanyonSchoolsPage() {
 
             <section className="mb-12">
               <p className="text-lg text-slate-700 leading-relaxed mb-4">
-                Buyers researching Madeira Canyon and Club Madeira in Henderson, NV
-                often ask which Clark County School District campuses appear for
-                specific addresses. Below are{" "}
+                Buyers researching Madeira Canyon and Club Madeira in Henderson,
+                NV often ask which Clark County School District campuses appear
+                for specific addresses. Below are{" "}
                 <strong className="font-semibold text-slate-900">
                   seven school options
                 </strong>{" "}
@@ -237,14 +247,14 @@ export default function MadeiraCanyonSchoolsPage() {
                 >
                   CCSD Zoning Search
                 </a>{" "}
-                before you finalize. Ratings below are third-party snapshots as of
-                July 2026 research — not a guarantee of future performance.
+                before you finalize. Ratings below are third-party snapshots as
+                of July 2026 research — not a guarantee of future performance.
               </p>
               <p className="text-sm text-slate-500 border-l-4 border-slate-300 pl-4">
                 Fair housing note: This page lists school names, grades, cities,
-                and published rating sources. It does not market neighborhoods by
-                school quality slogans. Visit campuses and review current district
-                data yourself.
+                and published rating sources. It does not market neighborhoods
+                by school quality slogans. Visit campuses and review current
+                district data yourself.
               </p>
             </section>
 
@@ -300,9 +310,9 @@ export default function MadeiraCanyonSchoolsPage() {
                 Nearby cities, charters, and research options
               </h2>
               <p className="text-slate-600 mb-6 leading-relaxed">
-                These campuses are not automatic Madeira Canyon assignments. Buyers
-                often compare them when looking at open enrollment, charter
-                applications, or neighboring Henderson corridors.
+                These campuses are not automatic Madeira Canyon assignments.
+                Buyers often compare them when looking at open enrollment,
+                charter applications, or neighboring Henderson corridors.
               </p>
               <ul className="space-y-6">
                 {nearby.map((school) => (
@@ -349,12 +359,13 @@ export default function MadeiraCanyonSchoolsPage() {
                 What Madeira Canyon offers beyond school names
               </h2>
               <p className="text-slate-600 leading-relaxed mb-4">
-                Madeira Canyon sits in southeast Henderson against Black Mountain
-                and Sloan National Conservation Area. Buyers weigh square footage
-                (often 1,800–3,500+), gated villages such as Videiras and Club
-                Madeira, Madeira Canyon Park amenities, and commute times of about
-                30–45 minutes to the Las Vegas Strip. Recent public summaries put
-                the 12-month median sale near $745,000.
+                Madeira Canyon sits in southeast Henderson against Black
+                Mountain and Sloan National Conservation Area. Buyers weigh
+                square footage (often 1,800–3,500+), gated villages such as
+                Videiras and Club Madeira, Madeira Canyon Park amenities, and
+                commute times of about 30–45 minutes to the Las Vegas Strip.
+                Recent public summaries put the 12-month median sale near
+                $745,000.
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link
@@ -384,8 +395,13 @@ export default function MadeiraCanyonSchoolsPage() {
               </h2>
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div key={faq.question} className="border border-slate-200 p-5">
-                    <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                  <div
+                    key={faq.question}
+                    className="border border-slate-200 p-5"
+                  >
+                    <h3 className="font-bold text-slate-900 mb-2">
+                      {faq.question}
+                    </h3>
                     <p className="text-slate-600">{faq.answer}</p>
                   </div>
                 ))}
@@ -421,8 +437,8 @@ export default function MadeiraCanyonSchoolsPage() {
           </article>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: July 2026 · Ratings from GreatSchools, Niche, and related
-          public sources — independently verify
+          Last Updated: July 2026 · Ratings from GreatSchools, Niche, and
+          related public sources — independently verify
         </div>
       </main>
       <Footer />

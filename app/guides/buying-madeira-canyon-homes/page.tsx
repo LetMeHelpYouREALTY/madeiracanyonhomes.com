@@ -12,7 +12,8 @@ export const metadata: Metadata = {
     "Madeira Canyon Homes",
   ],
   alternates: {
-    canonical: "https://www.madeiracanyonhomes.com/guides/buying-madeira-canyon-homes",
+    canonical:
+      "https://www.madeiracanyonhomes.com/guides/buying-madeira-canyon-homes",
   },
 };
 
@@ -90,9 +91,15 @@ export default function BuyingMadeiraCanyonGuidePage() {
         },
       ]}
       relatedLinks={[
-        { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon homes" },
+        {
+          href: "/neighborhoods/madeira-canyon",
+          label: "Madeira Canyon homes",
+        },
         { href: "/guides/club-madeira-hoa", label: "HOA FAQ" },
-        { href: "/buyers/california-relocator", label: "California relocators" },
+        {
+          href: "/buyers/california-relocator",
+          label: "California relocators",
+        },
         { href: "/compare/madeira-canyon-vs-inspirada", label: "vs Inspirada" },
       ]}
     />

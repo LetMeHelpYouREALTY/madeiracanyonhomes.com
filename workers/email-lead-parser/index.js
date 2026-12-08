@@ -80,12 +80,16 @@ async function handleEmail(message, env, ctx) {
   //    (message.from) — NOT the display "From" header, since the envelope
   //    address is what Cloudflare already authenticated via SPF/DKIM/DMARC
   //    before this Worker ever ran.
-  const allowedDomains = (env.ALLOWED_SENDER_DOMAINS || DEFAULT_ALLOWED_SENDER_DOMAINS.join(","))
+  const allowedDomains = (
+    env.ALLOWED_SENDER_DOMAINS || DEFAULT_ALLOWED_SENDER_DOMAINS.join(",")
+  )
     .split(",")
     .map((d) => d.trim().toLowerCase())
     .filter(Boolean);
   const senderDomain = (message.from.split("@")[1] || "").toLowerCase();
-  const isAllowed = allowedDomains.some((d) => senderDomain === d || senderDomain.endsWith(`.${d}`));
+  const isAllowed = allowedDomains.some(
+    (d) => senderDomain === d || senderDomain.endsWith(`.${d}`),
+  );
   if (!isAllowed) {
     message.setReject(`Sender domain ${senderDomain} is not on the allow-list`);
     return;
@@ -116,7 +120,9 @@ async function handleEmail(message, env, ctx) {
   const lead = parserFn(parsedEmail, message);
 
   if (!lead || (!lead.email && !lead.phone)) {
-    console.warn("Could not extract a usable email or phone; forwarding to fallback inbox.");
+    console.warn(
+      "Could not extract a usable email or phone; forwarding to fallback inbox.",
+    );
     if (env.FALLBACK_INBOX) await message.forward(env.FALLBACK_INBOX);
     return;
   }
@@ -126,13 +132,17 @@ async function handleEmail(message, env, ctx) {
 
   // 8. Mark as processed (7-day TTL comfortably covers Cloudflare's retry window)
   if (env.LEAD_DEDUPE && messageId) {
-    await env.LEAD_DEDUPE.put(messageId, "1", { expirationTtl: 60 * 60 * 24 * 7 });
+    await env.LEAD_DEDUPE.put(messageId, "1", {
+      expirationTtl: 60 * 60 * 24 * 7,
+    });
   }
 }
 
 async function postLeadToFUB(lead, env) {
   if (!env.FUB_API_KEY) {
-    throw new Error("FUB_API_KEY secret is not configured for this Worker (wrangler secret put FUB_API_KEY)");
+    throw new Error(
+      "FUB_API_KEY secret is not configured for this Worker (wrangler secret put FUB_API_KEY)",
+    );
   }
 
   const body = {

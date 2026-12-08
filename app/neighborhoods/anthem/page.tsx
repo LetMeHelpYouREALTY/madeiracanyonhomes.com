@@ -12,7 +12,9 @@ export const metadata: Metadata = {
     "Madeira Canyon Anthem",
     "Henderson Anthem realtor",
   ],
-  alternates: { canonical: "https://www.madeiracanyonhomes.com/neighborhoods/anthem" },
+  alternates: {
+    canonical: "https://www.madeiracanyonhomes.com/neighborhoods/anthem",
+  },
 };
 
 export default function AnthemPage() {
@@ -79,8 +81,14 @@ export default function AnthemPage() {
       relatedLinks={[
         { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon" },
         { href: "/neighborhoods/club-madeira", label: "Club Madeira" },
-        { href: "/compare/madeira-canyon-vs-anthem", label: "Madeira vs Anthem" },
-        { href: "/55-plus-communities/sun-city-anthem", label: "Sun City Anthem" },
+        {
+          href: "/compare/madeira-canyon-vs-anthem",
+          label: "Madeira vs Anthem",
+        },
+        {
+          href: "/55-plus-communities/sun-city-anthem",
+          label: "Sun City Anthem",
+        },
         { href: "/neighborhoods/henderson", label: "Henderson overview" },
       ]}
       quote="Anthem is a map label; Madeira Canyon and Club Madeira are the product. I keep buyers from mixing HOAs so the first tour day is already filtered."

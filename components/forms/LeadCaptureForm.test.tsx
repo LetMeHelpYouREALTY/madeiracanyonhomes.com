@@ -27,7 +27,9 @@ describe("LeadCaptureForm", () => {
 
   it("renders Calendly instead of a traditional form", () => {
     render(<LeadCaptureForm />);
-    expect(screen.queryByRole("button", { name: /submit/i })).not.toBeInTheDocument();
+    expect(
+      screen.queryByRole("button", { name: /submit/i }),
+    ).not.toBeInTheDocument();
     expect(screen.getByTestId("calendly-widget")).toBeInTheDocument();
     expect(screen.getByText(/schedule a consultation/i)).toBeInTheDocument();
   });
@@ -36,7 +38,7 @@ describe("LeadCaptureForm", () => {
     render(<LeadCaptureForm formType="property-search" />);
     expect(screen.getByTestId("calendly-widget")).toHaveAttribute(
       "data-url",
-      "https://calendly.com/drjanduffy/showing"
+      "https://calendly.com/drjanduffy/showing",
     );
     expect(screen.getByText(/book a property showing/i)).toBeInTheDocument();
   });
@@ -45,7 +47,7 @@ describe("LeadCaptureForm", () => {
     render(<LeadCaptureForm formType="home-valuation" />);
     expect(screen.getByTestId("calendly-widget")).toHaveAttribute(
       "data-url",
-      "https://calendly.com/drjanduffy/appointment"
+      "https://calendly.com/drjanduffy/appointment",
     );
   });
 
@@ -53,7 +55,7 @@ describe("LeadCaptureForm", () => {
     render(<LeadCaptureForm formType="newsletter" />);
     expect(screen.getByTestId("calendly-widget")).toHaveAttribute(
       "data-url",
-      "https://calendly.com/drjanduffy/15min"
+      "https://calendly.com/drjanduffy/15min",
     );
   });
 });

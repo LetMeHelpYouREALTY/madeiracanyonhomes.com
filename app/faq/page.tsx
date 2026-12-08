@@ -31,14 +31,17 @@ const faqCategories = [
     title: "About Working With Dr. Jan Duffy",
     faqs: [
       {
-        q: "Why should I choose Dr. Jan Duffy?", a: "Dr. Jan Duffy is a Las Vegas REALTOR® who has been licensed since 2008 · 35 years in Las Vegas, with 500+ transactions and $127M+ in closed volume. When you're making the biggest purchase of your life, that trust matters.",
+        q: "Why should I choose Dr. Jan Duffy?",
+        a: "Dr. Jan Duffy is a Las Vegas REALTOR® who has been licensed since 2008 · 35 years in Las Vegas, with 500+ transactions and $127M+ in closed volume. When you're making the biggest purchase of your life, that trust matters.",
       },
-      
+
       {
-        q: "What areas does Dr. Jan Duffy serve?", a: "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, Inspirada, and all Henderson communities.",
+        q: "What areas does Dr. Jan Duffy serve?",
+        a: "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, Inspirada, and all Henderson communities.",
       },
       {
-        q: "Does working with Dr. Jan cost more?", a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and experienced representation—often helps homes sell faster and for more money.",
+        q: "Does working with Dr. Jan cost more?",
+        a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and experienced representation—often helps homes sell faster and for more money.",
       },
     ],
   },
@@ -62,7 +65,8 @@ const faqCategories = [
         a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes still move quickly, but you won't face the bidding wars of 2021-2022.",
       },
       {
-        q: "Does Dr. Jan help with new construction homes?", a: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
+        q: "Does Dr. Jan help with new construction homes?",
+        a: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
       },
     ],
   },
@@ -82,7 +86,8 @@ const faqCategories = [
         a: "Dr. Jan provides a personalized preparation checklist for every listing. Generally, decluttering, minor repairs, fresh paint, and professional photography are the highest-ROI improvements.",
       },
       {
-        q: "How will Dr. Jan market my home?", a: "Dr. Jan provides world-class marketing including professional photography, virtual tours, listing exposure on 100+ websites, social media promotion, referral network exposure, and targeted digital advertising.",
+        q: "How will Dr. Jan market my home?",
+        a: "Dr. Jan provides world-class marketing including professional photography, virtual tours, listing exposure on 100+ websites, social media promotion, referral network exposure, and targeted digital advertising.",
       },
       {
         q: "Should I wait for prices to go higher?",
@@ -111,7 +116,8 @@ const faqCategories = [
     title: "Relocating to Las Vegas",
     faqs: [
       {
-        q: "Can Dr. Jan help with relocations?", a: "Absolutely! Dr. Jan can coordinate with agents in your current city through her referral network while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
+        q: "Can Dr. Jan help with relocations?",
+        a: "Absolutely! Dr. Jan can coordinate with agents in your current city through her referral network while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
       },
       {
         q: "What are the best neighborhoods for families?",
@@ -151,7 +157,7 @@ const allFaqs = faqCategories.flatMap((category) =>
   category.faqs.map((faq) => ({
     question: faq.q,
     answer: faq.a,
-  }))
+  })),
 );
 
 // Combined page schemas including all FAQs
@@ -163,7 +169,7 @@ const pageSchemas = combineSchemas(
     url: "/faq",
     dateModified: "2026-01-25",
   }),
-  generateFAQSchema(allFaqs)
+  generateFAQSchema(allFaqs),
 );
 
 export default function FAQPage() {
@@ -174,14 +180,13 @@ export default function FAQPage() {
       <Navbar />
       <PageHero
         title={"Frequently Asked Questions"}
-        subtitle={"Everything you need to know about working with Dr. Jan Duffy in Las Vegas"}
+        subtitle={
+          "Everything you need to know about working with Dr. Jan Duffy in Las Vegas"
+        }
         image={getHero("interior")}
       />
       <main className="pb-16">
         <div className="container mx-auto px-4">
-          
-
-
           <RealScoutListings />
 
           {/* FAQ Categories */}
@@ -205,9 +210,12 @@ export default function FAQPage() {
 
           {/* CTA */}
           <section className="mt-16 text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Still Have Questions?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Still Have Questions?
+            </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy is happy to answer any questions about Las Vegas real estate or working together.
+              Dr. Jan Duffy is happy to answer any questions about Las Vegas
+              real estate or working together.
             </p>
             <a
               href="tel:+17025001955"
@@ -220,7 +228,9 @@ export default function FAQPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: January 2026
+        </div>
       </main>
 
       <Footer />

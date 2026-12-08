@@ -2,10 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { agentInfo, siteConfig } from "@/lib/site-config";
-import {
-  generateImageObjectSchema,
-  type HeroImage,
-} from "@/lib/hero-images";
+import { generateImageObjectSchema, type HeroImage } from "@/lib/hero-images";
 
 export type PageHeroProps = {
   title: string;

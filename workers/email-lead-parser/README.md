@@ -6,18 +6,18 @@ Reusable Cloudflare Email Worker that parses inbound lead-notification emails an
 
 ## What this is (and isn’t)
 
-| Platform feature | Already exists? | This Worker |
-| --- | --- | --- |
-| RealScout ↔ FUB native sync | YES | Does **not** replace it. Use native for RealScout app activity. |
-| FUB action plans / automations | YES | Triggers them correctly via `/v1/events` |
-| Parsing *email* alerts that never hit a webhook | NO | **This** — email → structured lead → FUB |
+| Platform feature                                | Already exists? | This Worker                                                     |
+| ----------------------------------------------- | --------------- | --------------------------------------------------------------- |
+| RealScout ↔ FUB native sync                    | YES             | Does **not** replace it. Use native for RealScout app activity. |
+| FUB action plans / automations                  | YES             | Triggers them correctly via `/v1/events`                        |
+| Parsing _email_ alerts that never hit a webhook | NO              | **This** — email → structured lead → FUB                        |
 
 Use this when a vendor (or your own contact form) only emails you a lead alert and has no webhook into FUB.
 
 ## Prerequisites
 
-1. Domain on Cloudflare with **Email Routing** enabled  
-2. A Follow Up Boss API key (Admin → API)  
+1. Domain on Cloudflare with **Email Routing** enabled
+2. A Follow Up Boss API key (Admin → API)
 3. Node 18+ and `wrangler` (`npm i` in this folder, or use the repo root)
 
 ## Quick deploy
@@ -57,25 +57,25 @@ If anything fails, fix parsers / vars and re-test with a fresh contact — do no
 
 ## Configuration
 
-| Binding / var | Required | Purpose |
-| --- | --- | --- |
-| `FUB_API_KEY` (secret) | YES | HTTP Basic auth username for `api.followupboss.com` |
-| `ALLOWED_SENDER_DOMAINS` | recommended | Comma-separated envelope MAIL FROM domains |
-| `LEAD_SOURCE_LABEL` | optional | Default `source` field on the FUB event |
-| `FALLBACK_INBOX` | recommended | Forward unparseable / errored mail to a human |
-| `LEAD_DEDUPE` (KV) | recommended | Skip re-posts when Cloudflare retries the Worker |
+| Binding / var            | Required    | Purpose                                             |
+| ------------------------ | ----------- | --------------------------------------------------- |
+| `FUB_API_KEY` (secret)   | YES         | HTTP Basic auth username for `api.followupboss.com` |
+| `ALLOWED_SENDER_DOMAINS` | recommended | Comma-separated envelope MAIL FROM domains          |
+| `LEAD_SOURCE_LABEL`      | optional    | Default `source` field on the FUB event             |
+| `FALLBACK_INBOX`         | recommended | Forward unparseable / errored mail to a human       |
+| `LEAD_DEDUPE` (KV)       | recommended | Skip re-posts when Cloudflare retries the Worker    |
 
 Sender allow-listing uses the **envelope** `message.from` domain (SPF/DKIM/DMARC already checked by Cloudflare), not the display `From:` header.
 
 ## Source parsers
 
-| Envelope domain | Parser | Default FUB `type` |
-| --- | --- | --- |
-| `*.realscout.com` | `realscoutParser` | Property Inquiry if address/MLS found |
-| `*.homebot.ai`, `mail.homebot.ai` | `homebotParser` | Seller Inquiry |
-| `*.callaction.co` | `callactionParser` | General Inquiry |
-| `*.kvcore.com` | `kvcoreParser` | Inferred from subject/body |
-| anything else on the allow-list | `genericContactFormParser` | Inferred (`Seller` / `Property` / `Registration` / `General`) |
+| Envelope domain                   | Parser                     | Default FUB `type`                                            |
+| --------------------------------- | -------------------------- | ------------------------------------------------------------- |
+| `*.realscout.com`                 | `realscoutParser`          | Property Inquiry if address/MLS found                         |
+| `*.homebot.ai`, `mail.homebot.ai` | `homebotParser`            | Seller Inquiry                                                |
+| `*.callaction.co`                 | `callactionParser`         | General Inquiry                                               |
+| `*.kvcore.com`                    | `kvcoreParser`             | Inferred from subject/body                                    |
+| anything else on the allow-list   | `genericContactFormParser` | Inferred (`Seller` / `Property` / `Registration` / `General`) |
 
 Add a site-specific parser in `parsers.js` and register it on `SOURCE_PARSERS` when a vendor’s email shape is consistent.
 
@@ -94,15 +94,15 @@ npx wrangler dev
 
 ## Failure modes
 
-| Condition | Behavior |
-| --- | --- |
-| Message > 25 MiB | `setReject("Message too large")` |
-| High spam score header | `setReject("Message appears to be spam")` |
-| Sender not allow-listed | `setReject(...)` |
-| Duplicate `Message-ID` in KV | Log + skip FUB post |
-| No email/phone extracted | Forward to `FALLBACK_INBOX` (if set) |
-| Unexpected exception | Forward to `FALLBACK_INBOX`, else reject |
-| FUB returns `204` | Treated as success (archived lead flow per FUB docs) |
+| Condition                    | Behavior                                             |
+| ---------------------------- | ---------------------------------------------------- |
+| Message > 25 MiB             | `setReject("Message too large")`                     |
+| High spam score header       | `setReject("Message appears to be spam")`            |
+| Sender not allow-listed      | `setReject(...)`                                     |
+| Duplicate `Message-ID` in KV | Log + skip FUB post                                  |
+| No email/phone extracted     | Forward to `FALLBACK_INBOX` (if set)                 |
+| Unexpected exception         | Forward to `FALLBACK_INBOX`, else reject             |
+| FUB returns `204`            | Treated as success (archived lead flow per FUB docs) |
 
 ## Copying to another domain
 

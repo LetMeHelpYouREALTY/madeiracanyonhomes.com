@@ -64,7 +64,7 @@ export default function GoogleAnalytics() {
         () => {
           timeoutId = setTimeout(schedule, 2500);
         },
-        { once: true }
+        { once: true },
       );
     }
 

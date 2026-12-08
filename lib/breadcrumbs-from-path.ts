@@ -60,7 +60,10 @@ export function breadcrumbsFromPathname(pathname: string): BreadcrumbItem[] {
     return [];
   }
 
-  const segments = normalized.replace(/^\/|\/$/g, "").split("/").filter(Boolean);
+  const segments = normalized
+    .replace(/^\/|\/$/g, "")
+    .split("/")
+    .filter(Boolean);
   const items: BreadcrumbItem[] = [{ name: "Home", url: "/" }];
 
   let path = "";

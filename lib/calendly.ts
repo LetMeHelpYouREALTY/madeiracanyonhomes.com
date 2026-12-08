@@ -43,21 +43,23 @@ const INTENT_MAP: Record<CalendlyIntent, CalendlyEventKey> = {
 };
 
 export function resolveCalendlyUrl(
-  urlOrIntent: string = "appointment"
+  urlOrIntent: string = "appointment",
 ): string {
   if (urlOrIntent.startsWith("http://") || urlOrIntent.startsWith("https://")) {
     return urlOrIntent;
   }
-  const key = (urlOrIntent in INTENT_MAP
-    ? INTENT_MAP[urlOrIntent as CalendlyIntent]
-    : urlOrIntent in CALENDLY_EVENTS
-      ? (urlOrIntent as CalendlyEventKey)
-      : "appointment") as CalendlyEventKey;
+  const key = (
+    urlOrIntent in INTENT_MAP
+      ? INTENT_MAP[urlOrIntent as CalendlyIntent]
+      : urlOrIntent in CALENDLY_EVENTS
+        ? (urlOrIntent as CalendlyEventKey)
+        : "appointment"
+  ) as CalendlyEventKey;
   return CALENDLY_EVENTS[key];
 }
 
 export function calendlyUrlForFormType(
-  formType: "contact" | "property-search" | "home-valuation" | "newsletter"
+  formType: "contact" | "property-search" | "home-valuation" | "newsletter",
 ): string {
   return resolveCalendlyUrl(formType);
 }

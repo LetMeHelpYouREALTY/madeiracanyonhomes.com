@@ -7,7 +7,13 @@ import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Image from "next/image";
 import Link from "next/link";
-import { Phone, Home as HomeIcon, TrendingUp, Shield, Users } from "lucide-react";
+import {
+  Phone,
+  Home as HomeIcon,
+  TrendingUp,
+  Shield,
+  Users,
+} from "lucide-react";
 import { getPageDomainConfig } from "@/lib/get-domain-config";
 import { madeiraCanyonHomeFaqs } from "@/lib/madeira-canyon-home-faqs";
 import { generateImageObjectSchema, getHero } from "@/lib/hero-images";
@@ -24,10 +30,7 @@ export const metadata: Metadata = {
 };
 
 // Maps pageType → human-readable FAQ section title/subtitle
-const FAQ_SECTION_COPY: Record<
-  string,
-  { title: string; subtitle: string }
-> = {
+const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
   community: {
     title: "Community Real Estate FAQ",
     subtitle: "Common questions from buyers and sellers in this neighborhood",
@@ -60,7 +63,8 @@ export default async function Home() {
 
   // ── Domain-aware FAQs ────────────────────────────────────────────────────
   const faqs = madeiraCanyonHomeFaqs;
-  const faqCopy = FAQ_SECTION_COPY[config.pageType] ?? FAQ_SECTION_COPY["search"];
+  const faqCopy =
+    FAQ_SECTION_COPY[config.pageType] ?? FAQ_SECTION_COPY["search"];
 
   // Personalise the FAQ title with the neighborhood name for community/55+ pages
   const faqTitle =
@@ -202,15 +206,32 @@ export default async function Home() {
                 Why Work With Dr. Jan Duffy?
               </h2>
               <p className="text-lg text-slate-600">
-                A Las Vegas REALTOR®, licensed since 2008 · 35 years in Las Vegas.
+                A Las Vegas REALTOR®, licensed since 2008 · 35 years in Las
+                Vegas.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
               {[
-                { icon: Shield, title: "Licensed Since 2008", desc: "35 years in Las Vegas — unmatched integrity and experience" },
-                { icon: Users, title: "Referral Network", desc: "Nationwide referral network for seamless moves to or from any market" },
-                { icon: TrendingUp, title: "$127M+ Sold", desc: "Proven results across every Las Vegas neighborhood" },
-                { icon: HomeIcon, title: "Full Service", desc: "Buying, selling, 55+, luxury, investment — one expert handles it all" },
+                {
+                  icon: Shield,
+                  title: "Licensed Since 2008",
+                  desc: "35 years in Las Vegas — unmatched integrity and experience",
+                },
+                {
+                  icon: Users,
+                  title: "Referral Network",
+                  desc: "Nationwide referral network for seamless moves to or from any market",
+                },
+                {
+                  icon: TrendingUp,
+                  title: "$127M+ Sold",
+                  desc: "Proven results across every Las Vegas neighborhood",
+                },
+                {
+                  icon: HomeIcon,
+                  title: "Full Service",
+                  desc: "Buying, selling, 55+, luxury, investment — one expert handles it all",
+                },
               ].map(({ icon: Icon, title, desc }) => (
                 <div key={title} className="text-center p-6">
                   <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
@@ -241,30 +262,32 @@ export default async function Home() {
                 { value: "2.1", label: "Months Inventory", sub: "" },
               ].map(({ value, label, sub }) => (
                 <div key={label} className="text-center">
-                  <div className="text-4xl font-bold text-blue-400 mb-1">{value}</div>
+                  <div className="text-4xl font-bold text-blue-400 mb-1">
+                    {value}
+                  </div>
                   <div className="text-slate-300 text-sm">{label}</div>
-                  {sub && <div className="text-green-400 text-xs mt-1">{sub}</div>}
+                  {sub && (
+                    <div className="text-green-400 text-xs mt-1">{sub}</div>
+                  )}
                 </div>
               ))}
             </div>
             <div className="text-center mt-8">
-              <Link href="/market-report" className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors">
+              <Link
+                href="/market-report"
+                className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors"
+              >
                 Full Market Report
               </Link>
             </div>
           </div>
         </section>
 
-
         <WhyChooseUs />
         <ReviewsSection />
 
         {/* Domain-Aware FAQ with FAQPage schema already injected above */}
-        <FAQSection
-          faqs={faqs}
-          title={faqTitle}
-          subtitle={faqCopy.subtitle}
-        />
+        <FAQSection faqs={faqs} title={faqTitle} subtitle={faqCopy.subtitle} />
 
         {/* Domain-Specific CTA */}
         <section className="py-16 md:py-20 bg-blue-600 text-white">
@@ -295,7 +318,8 @@ export default async function Home() {
               />
             </div>
             <p className="mt-6 text-white text-sm">
-              Dr. Jan Duffy, REALTOR® | Licensed since 2008 · 35 years in Las Vegas
+              Dr. Jan Duffy, REALTOR® | Licensed since 2008 · 35 years in Las
+              Vegas
             </p>
           </div>
         </section>

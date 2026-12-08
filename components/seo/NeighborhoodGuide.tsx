@@ -77,7 +77,7 @@ export default function NeighborhoodGuide({
       latitude,
       longitude,
     }),
-    generateFAQSchema(faqs)
+    generateFAQSchema(faqs),
   );
 
   const hero = getHeroForRoute(pageUrl);
@@ -144,7 +144,9 @@ export default function NeighborhoodGuide({
                   <h3 className="text-2xl font-bold text-slate-900 mb-3">
                     {section.title}
                   </h3>
-                  <p className="text-slate-600 leading-relaxed">{section.body}</p>
+                  <p className="text-slate-600 leading-relaxed">
+                    {section.body}
+                  </p>
                 </div>
               ))}
             </div>
@@ -173,7 +175,9 @@ export default function NeighborhoodGuide({
                   key={faq.question}
                   className="bg-white border border-slate-200 p-6"
                 >
-                  <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                  <h3 className="font-bold text-slate-900 mb-2">
+                    {faq.question}
+                  </h3>
                   <p className="text-slate-600">{faq.answer}</p>
                 </div>
               ))}

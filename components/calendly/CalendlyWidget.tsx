@@ -40,7 +40,7 @@ export default function CalendlyWidget({
           observer.disconnect();
         }
       },
-      { rootMargin: "200px 0px" }
+      { rootMargin: "200px 0px" },
     );
     observer.observe(parent);
     return () => observer.disconnect();
