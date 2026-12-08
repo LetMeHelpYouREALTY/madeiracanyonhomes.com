@@ -48,21 +48,21 @@ export default function AnswerGuide({
   howto,
   relatedLinks = [],
   showListings = true,
-  lastUpdated = "July 2026",
+  lastUpdated = "December 2026",
 }: AnswerGuideProps) {
   const schemas: Record<string, unknown>[] = [
     generateWebPageSchema({
       name: title,
       description,
       url: path,
-      dateModified: "2026-07-19",
+      dateModified: "2026-12-07",
     }),
     generateArticleSchema({
       headline: h1,
       description,
       url: path,
       datePublished: "2026-07-01",
-      dateModified: "2026-07-19",
+      dateModified: "2026-12-07",
       keywords,
     }),
     generateFAQSchema(faqs),
