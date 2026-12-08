@@ -24,14 +24,16 @@ export default function DeferredWidgetTracker() {
     let mutationObserver: MutationObserver | undefined;
 
     const ensureIframeTitle = () => {
-      document.querySelectorAll<HTMLIFrameElement>("iframe[name='widgetCta']").forEach((iframe) => {
-        if (!iframe.title) {
-          iframe.title = "Contact and scheduling widget";
-        }
-        if (!iframe.getAttribute("aria-label")) {
-          iframe.setAttribute("aria-label", "Contact and scheduling widget");
-        }
-      });
+      document
+        .querySelectorAll<HTMLIFrameElement>("iframe[name='widgetCta']")
+        .forEach((iframe) => {
+          if (!iframe.title) {
+            iframe.title = "Contact and scheduling widget";
+          }
+          if (!iframe.getAttribute("aria-label")) {
+            iframe.setAttribute("aria-label", "Contact and scheduling widget");
+          }
+        });
     };
 
     const startTitleGuard = () => {

@@ -10,7 +10,7 @@ export function loadRealScoutScript(): Promise<void> {
   if (typeof window === "undefined") return Promise.resolve();
 
   const existing = document.querySelector<HTMLScriptElement>(
-    `script[${SCRIPT_ATTR}]`
+    `script[${SCRIPT_ATTR}]`,
   );
   if (existing) {
     if (
@@ -48,7 +48,9 @@ type RealScoutScriptProps = {
  * Loads RealScout after the page is interactive / near a widget.
  * Prefer mounting near listings; use eagerIdle for hero search only.
  */
-export default function RealScoutScript({ eagerIdle = false }: RealScoutScriptProps) {
+export default function RealScoutScript({
+  eagerIdle = false,
+}: RealScoutScriptProps) {
   useEffect(() => {
     let cancelled = false;
     let idleId: number | undefined;

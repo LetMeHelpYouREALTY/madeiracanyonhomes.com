@@ -13,10 +13,7 @@ import {
   type ImageCredit,
 } from "@/lib/image-credits";
 import { getHero } from "@/lib/hero-images";
-import {
-  combineSchemas,
-  generateWebPageSchema,
-} from "@/lib/schema";
+import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
 import { agentInfo } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -124,7 +121,7 @@ function CreditTable({
 export default function PhotoCreditsPage() {
   const unresolved = creditsNeedingAuthor();
   const namedUnsplash = creditsByKind("unsplash").filter(
-    (c) => c.author !== "Unsplash contributor"
+    (c) => c.author !== "Unsplash contributor",
   );
 
   const schema = combineSchemas(
@@ -143,7 +140,7 @@ export default function PhotoCreditsPage() {
       email: agentInfo.email,
       telephone: "+1-702-500-1955",
       identifier: agentInfo.license,
-    }
+    },
   );
 
   return (
@@ -161,7 +158,10 @@ export default function PhotoCreditsPage() {
         <div className="container mx-auto max-w-5xl px-4 pt-10">
           <p className="text-slate-600 mb-8 leading-relaxed">
             Content author for guides and market pages:{" "}
-            <Link href="/about" className="text-blue-700 hover:underline font-medium">
+            <Link
+              href="/about"
+              className="text-blue-700 hover:underline font-medium"
+            >
               {agentInfo.name}
             </Link>
             , {agentInfo.title}. Site brand photography is credited to Madeira
@@ -169,16 +169,52 @@ export default function PhotoCreditsPage() {
           </p>
 
           <p className="text-sm text-slate-500 mb-10">
-            Registry: {imageCredits.length} hero files · {namedUnsplash.length} named
-            Unsplash photographers · {creditsByKind("wikimedia").length} Wikimedia
-            attributions
+            Registry: {imageCredits.length} hero files · {namedUnsplash.length}{" "}
+            named Unsplash photographers · {creditsByKind("wikimedia").length}{" "}
+            Wikimedia attributions
             {unresolved.length > 0
               ? ` · ${unresolved.length} Unsplash pages still pending named credit`
               : ""}
             .
           </p>
 
-          <CreditTable title="Brand photography (site originals)" kind="brand" />
+          <section
+            id="brand-license"
+            className="mb-12 scroll-mt-24 border border-slate-200 bg-slate-50 p-6"
+          >
+            <h2 className="text-xl font-bold text-slate-900 mb-2">
+              Brand image license
+            </h2>
+            <p className="text-sm text-slate-700 leading-relaxed mb-3">
+              Site-original photography credited to Madeira Canyon | Homes by Dr
+              Jan Duffy is all rights reserved. Images may be viewed on this
+              website for marketing Madeira Canyon and Club Madeira real estate
+              services. Republication, redistribution, or commercial reuse
+              requires written permission.
+            </p>
+            <p className="text-sm text-slate-600">
+              Licensing inquiries:{" "}
+              <a
+                href="mailto:DrDuffy@MadeiraCanyonHomes.com"
+                className="text-blue-700 hover:underline"
+              >
+                DrDuffy@MadeiraCanyonHomes.com
+              </a>{" "}
+              or call{" "}
+              <a
+                href="tel:+17025001955"
+                className="text-blue-700 hover:underline"
+              >
+                (702) 500-1955
+              </a>
+              .
+            </p>
+          </section>
+
+          <CreditTable
+            title="Brand photography (site originals)"
+            kind="brand"
+          />
           <CreditTable
             title="Wikimedia Commons (attribution required)"
             kind="wikimedia"
@@ -194,9 +230,9 @@ export default function PhotoCreditsPage() {
                 Pending named Unsplash authors
               </h2>
               <p className="text-sm text-slate-600 mb-4">
-                These files are licensed under the Unsplash License. Photographer names
-                will be added when the public Unsplash page ID is confirmed — we do not
-                invent credits.
+                These files are licensed under the Unsplash License.
+                Photographer names will be added when the public Unsplash page
+                ID is confirmed — we do not invent credits.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
                 {unresolved.map((c) => (

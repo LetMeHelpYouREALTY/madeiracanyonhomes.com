@@ -57,7 +57,12 @@ const coreServices = [
     slug: "buyers",
     description:
       "Expert guidance through every step of the home buying process. Free buyer representation—the seller pays the commission, so you get professional advocacy at no cost to you.",
-    highlights: ["Full MLS access", "Expert negotiation", "Contract protection", "Closing coordination"],
+    highlights: [
+      "Full MLS access",
+      "Expert negotiation",
+      "Contract protection",
+      "Closing coordination",
+    ],
     stats: { label: "Buyers Helped", value: "300+" },
   },
   {
@@ -66,7 +71,12 @@ const coreServices = [
     slug: "sellers",
     description:
       "Maximize your home's value with professional marketing, accurate pricing, and expert negotiation from Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas.",
-    highlights: ["World-class marketing", "Accurate pricing", "Global exposure", "Staging guidance"],
+    highlights: [
+      "World-class marketing",
+      "Accurate pricing",
+      "Global exposure",
+      "Staging guidance",
+    ],
     stats: { label: "Homes Sold", value: "500+" },
   },
   {
@@ -75,7 +85,12 @@ const coreServices = [
     slug: "luxury-homes",
     description:
       "Specialized expertise in Las Vegas luxury real estate. The Ridges, MacDonald Highlands, Southern Highlands, and the most prestigious communities in Southern Nevada.",
-    highlights: ["Discretion", "Global buyer network", "White-glove service", "Premium marketing"],
+    highlights: [
+      "Discretion",
+      "Global buyer network",
+      "White-glove service",
+      "Premium marketing",
+    ],
     stats: { label: "Luxury Volume", value: "$45M+" },
   },
   {
@@ -84,7 +99,12 @@ const coreServices = [
     slug: "new-construction",
     description:
       "Free buyer representation on any new construction purchase. The builder pays—you get contract review, upgrade negotiation, and construction monitoring at no cost.",
-    highlights: ["Free representation", "Upgrade negotiation", "Contract review", "Construction oversight"],
+    highlights: [
+      "Free representation",
+      "Upgrade negotiation",
+      "Contract review",
+      "Construction oversight",
+    ],
     stats: { label: "New Builds", value: "150+" },
   },
 ];
@@ -96,7 +116,12 @@ const specializedServices = [
     slug: "investment-properties",
     description:
       "Strategic consulting for rental properties, fix-and-flip opportunities, and portfolio building. Las Vegas offers some of the best rental yields in the country.",
-    highlights: ["ROI analysis", "Market research", "1031 exchange help", "Property management referrals"],
+    highlights: [
+      "ROI analysis",
+      "Market research",
+      "1031 exchange help",
+      "Property management referrals",
+    ],
   },
   {
     icon: Plane,
@@ -104,7 +129,12 @@ const specializedServices = [
     slug: "relocation",
     description:
       "Comprehensive relocation assistance for moves to Las Vegas. Dr. Jan's nationwide referral network makes interstate transitions seamless.",
-    highlights: ["Neighborhood matching", "School research", "Remote buying", "Moving coordination"],
+    highlights: [
+      "Neighborhood matching",
+      "School research",
+      "Remote buying",
+      "Moving coordination",
+    ],
   },
   {
     icon: Users,
@@ -112,7 +142,12 @@ const specializedServices = [
     slug: "55-plus-communities",
     description:
       "Expert guidance for active adult communities including Sun City Summerlin, Sun City Anthem, Del Webb Lake Las Vegas, and other premier 55+ communities in Las Vegas.",
-    highlights: ["Community tours", "HOA analysis", "Amenity comparisons", "Resale insights"],
+    highlights: [
+      "Community tours",
+      "HOA analysis",
+      "Amenity comparisons",
+      "Resale insights",
+    ],
   },
   {
     icon: Calculator,
@@ -120,7 +155,12 @@ const specializedServices = [
     slug: "home-valuation",
     description:
       "Free, no-obligation home valuations using current MLS data, recent comparable sales, and deep local market knowledge from licensed since 2008 · 35 years in Las Vegas.",
-    highlights: ["Accurate pricing", "No obligation", "Detailed analysis", "Market trends"],
+    highlights: [
+      "Accurate pricing",
+      "No obligation",
+      "Detailed analysis",
+      "Market trends",
+    ],
   },
 ];
 
@@ -128,17 +168,20 @@ const buyerTypes = [
   {
     title: "California Relocators",
     href: "/buyers/california-relocator",
-    description: "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
+    description:
+      "Moving from CA? Save on state income tax and enjoy 40-60% lower home prices.",
   },
   {
     title: "First-Time Home Buyers",
     href: "/buyers/first-time-buyers",
-    description: "FHA, VA, down payment assistance, and step-by-step guidance for your first purchase.",
+    description:
+      "FHA, VA, down payment assistance, and step-by-step guidance for your first purchase.",
   },
   {
     title: "Luxury Home Buyers",
     href: "/buyers/luxury-homes-las-vegas",
-    description: "Guard-gated estates, Strip views, custom builds, and discrete representation.",
+    description:
+      "Guard-gated estates, Strip views, custom builds, and discrete representation.",
   },
 ];
 
@@ -146,22 +189,26 @@ const sellerTypes = [
   {
     title: "Move-Up Sellers",
     href: "/sellers/move-up",
-    description: "Leverage your equity to upgrade your lifestyle with coordinated buy-and-sell.",
+    description:
+      "Leverage your equity to upgrade your lifestyle with coordinated buy-and-sell.",
   },
   {
     title: "Downsizing Sellers",
     href: "/sellers/downsizing",
-    description: "Extract equity and transition to low-maintenance living in 55+ communities.",
+    description:
+      "Extract equity and transition to low-maintenance living in 55+ communities.",
   },
   {
     title: "Divorce & Probate Sales",
     href: "/sellers/divorce-probate",
-    description: "Sensitive situations handled with discretion, fairness, and legal coordination.",
+    description:
+      "Sensitive situations handled with discretion, fairness, and legal coordination.",
   },
   {
     title: "Relocation Sellers",
     href: "/sellers/relocation",
-    description: "Selling from out of state? Remote coordination with referral network support.",
+    description:
+      "Selling from out of state? Remote coordination with referral network support.",
   },
 ];
 
@@ -175,14 +222,13 @@ export default function ServicesPage() {
       <Navbar />
       <PageHero
         title={"Las Vegas Real Estate Services"}
-        subtitle={"Comprehensive real estate solutions from Dr. Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Whether you're buying your first home, selling a luxury estate, or relocating…"}
+        subtitle={
+          "Comprehensive real estate solutions from Dr. Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas. Whether you're buying your first home, selling a luxury estate, or relocating…"
+        }
         image={getHero("contact")}
       />
       <main className="pb-16">
         <div className="container mx-auto px-4">
-          
-
-
           <RealScoutListings />
 
           {/* Core Services Section */}
@@ -191,8 +237,10 @@ export default function ServicesPage() {
               Core Real Estate Services
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              These foundational services cover the majority of real estate transactions in Las Vegas. 
-              Each service is delivered with the professionalism, resources, and ethical standards Dr. Jan Duffy has brought to clients since 2008.
+              These foundational services cover the majority of real estate
+              transactions in Las Vegas. Each service is delivered with the
+              professionalism, resources, and ethical standards Dr. Jan Duffy
+              has brought to clients since 2008.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               {coreServices.map((service) => {
@@ -216,7 +264,9 @@ export default function ServicesPage() {
                             {service.stats.value} {service.stats.label}
                           </span>
                         </div>
-                        <p className="text-slate-600 mb-4 text-sm">{service.description}</p>
+                        <p className="text-slate-600 mb-4 text-sm">
+                          {service.description}
+                        </p>
                         <div className="flex flex-wrap gap-2">
                           {service.highlights.map((highlight) => (
                             <span
@@ -241,11 +291,12 @@ export default function ServicesPage() {
               Specialized Real Estate Services
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Beyond traditional buying and selling, Dr. Jan Duffy offers specialized services 
-              for unique situations. Whether you're an investor building a rental portfolio, 
-              a California family relocating for tax savings, or a retiree seeking the perfect 
-              55+ community, these focused services ensure you receive expert guidance tailored 
-              to your specific needs.
+              Beyond traditional buying and selling, Dr. Jan Duffy offers
+              specialized services for unique situations. Whether you're an
+              investor building a rental portfolio, a California family
+              relocating for tax savings, or a retiree seeking the perfect 55+
+              community, these focused services ensure you receive expert
+              guidance tailored to your specific needs.
             </p>
             <div className="grid md:grid-cols-2 gap-6">
               {specializedServices.map((service) => {
@@ -264,7 +315,9 @@ export default function ServicesPage() {
                         <h3 className="font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
                           {service.title}
                         </h3>
-                        <p className="text-slate-600 text-sm mb-3">{service.description}</p>
+                        <p className="text-slate-600 text-sm mb-3">
+                          {service.description}
+                        </p>
                         <div className="flex flex-wrap gap-2">
                           {service.highlights.map((highlight) => (
                             <span
@@ -289,10 +342,11 @@ export default function ServicesPage() {
               Services for Every Type of Buyer
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Different buyers have different needs. A first-time buyer needs education and 
-              hand-holding through the process. A California relocator needs tax guidance and 
-              neighborhood matching. A luxury buyer needs discretion and access. Dr. Jan Duffy 
-              tailors her approach to match your specific situation and goals.
+              Different buyers have different needs. A first-time buyer needs
+              education and hand-holding through the process. A California
+              relocator needs tax guidance and neighborhood matching. A luxury
+              buyer needs discretion and access. Dr. Jan Duffy tailors her
+              approach to match your specific situation and goals.
             </p>
             <div className="grid md:grid-cols-3 gap-6">
               {buyerTypes.map((type) => (
@@ -304,7 +358,9 @@ export default function ServicesPage() {
                   <h3 className="font-bold text-slate-900 mb-2 group-hover:text-blue-600">
                     {type.title}
                   </h3>
-                  <p className="text-slate-600 text-sm mb-3">{type.description}</p>
+                  <p className="text-slate-600 text-sm mb-3">
+                    {type.description}
+                  </p>
                   <span className="text-blue-600 text-sm font-semibold flex items-center">
                     Learn More <ArrowRight className="h-4 w-4 ml-1" />
                   </span>
@@ -319,10 +375,11 @@ export default function ServicesPage() {
               Services for Every Type of Seller
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Selling a home involves more than just listing it on the MLS. Your situation—whether 
-              you're upgrading, downsizing, dealing with a life change, or relocating—determines 
-              the best strategy. Dr. Jan provides customized selling solutions that address your 
-              specific timeline, financial goals, and circumstances.
+              Selling a home involves more than just listing it on the MLS. Your
+              situation—whether you're upgrading, downsizing, dealing with a
+              life change, or relocating—determines the best strategy. Dr. Jan
+              provides customized selling solutions that address your specific
+              timeline, financial goals, and circumstances.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
               {sellerTypes.map((type) => (
@@ -334,8 +391,12 @@ export default function ServicesPage() {
                   <h3 className="font-bold text-slate-900 mb-2 group-hover:text-blue-600 text-sm">
                     {type.title}
                   </h3>
-                  <p className="text-slate-600 text-xs mb-2">{type.description}</p>
-                  <span className="text-blue-600 text-xs font-semibold">Learn More →</span>
+                  <p className="text-slate-600 text-xs mb-2">
+                    {type.description}
+                  </p>
+                  <span className="text-blue-600 text-xs font-semibold">
+                    Learn More →
+                  </span>
                 </Link>
               ))}
             </div>
@@ -347,37 +408,57 @@ export default function ServicesPage() {
               The Dr. Jan Duffy Difference
             </h2>
             <p className="text-lg text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              When you work with Dr. Jan Duffy, you get trust, ethical standards, and a commitment to putting your interests first.
+              When you work with Dr. Jan Duffy, you get trust, ethical
+              standards, and a commitment to putting your interests first.
             </p>
             <div className="grid md:grid-cols-3 gap-6 text-center mb-8">
               <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">Since 2008</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">
+                  Since 2008
+                </div>
                 <div className="text-slate-300 text-sm">Licensed</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">$127M+</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">
+                  $127M+
+                </div>
                 <div className="text-slate-300 text-sm">Team Career Sales</div>
               </div>
               <div>
-                <div className="text-3xl font-bold text-blue-400 mb-2">5.0★</div>
-                <div className="text-slate-300 text-sm">Realtor.com (50 reviews)</div>
+                <div className="text-3xl font-bold text-blue-400 mb-2">
+                  5.0★
+                </div>
+                <div className="text-slate-300 text-sm">
+                  Realtor.com (50 reviews)
+                </div>
               </div>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
               <div className="text-center">
                 <Shield className="h-10 w-10 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">Proven Experience</h3> <p className="text-slate-400 text-sm"> Licensed since 2008 · 35 years in Las Vegas, with 500+ transactions closed </p>
+                <h3 className="font-bold mb-2">Proven Experience</h3>{" "}
+                <p className="text-slate-400 text-sm">
+                  {" "}
+                  Licensed since 2008 · 35 years in Las Vegas, with 500+
+                  transactions closed{" "}
+                </p>
               </div>
               <div className="text-center">
                 <Award className="h-10 w-10 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-2">Ethical Standards</h3>
                 <p className="text-slate-400 text-sm">
-                  Rigorous ethical guidelines ensure your interests always come first
+                  Rigorous ethical guidelines ensure your interests always come
+                  first
                 </p>
               </div>
               <div className="text-center">
                 <Users className="h-10 w-10 text-blue-400 mx-auto mb-3" />
-                <h3 className="font-bold mb-2">Referral Network</h3> <p className="text-slate-400 text-sm"> Access to listings and referrals through a nationwide agent network </p>
+                <h3 className="font-bold mb-2">Referral Network</h3>{" "}
+                <p className="text-slate-400 text-sm">
+                  {" "}
+                  Access to listings and referrals through a nationwide agent
+                  network{" "}
+                </p>
               </div>
             </div>
           </section>
@@ -388,9 +469,10 @@ export default function ServicesPage() {
               How Our Real Estate Services Work
             </h2>
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Whether you're buying or selling, the process begins with a free consultation 
-              to understand your goals, timeline, and unique circumstances. From there, 
-              Dr. Jan creates a customized strategy designed to achieve the best possible outcome.
+              Whether you're buying or selling, the process begins with a free
+              consultation to understand your goals, timeline, and unique
+              circumstances. From there, Dr. Jan creates a customized strategy
+              designed to achieve the best possible outcome.
             </p>
             <div className="space-y-6">
               <div className="flex items-start">
@@ -398,10 +480,13 @@ export default function ServicesPage() {
                   1
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Free Consultation</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Free Consultation
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Discuss your goals, timeline, and situation. No pressure, no obligation—just 
-                    honest conversation about how Dr. Jan can help you achieve your real estate goals.
+                    Discuss your goals, timeline, and situation. No pressure, no
+                    obligation—just honest conversation about how Dr. Jan can
+                    help you achieve your real estate goals.
                   </p>
                 </div>
               </div>
@@ -410,10 +495,13 @@ export default function ServicesPage() {
                   2
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Customized Strategy</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Customized Strategy
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Based on your consultation, receive a tailored plan that addresses your specific 
-                    needs—whether that's finding the right neighborhood, pricing your home, or both.
+                    Based on your consultation, receive a tailored plan that
+                    addresses your specific needs—whether that's finding the
+                    right neighborhood, pricing your home, or both.
                   </p>
                 </div>
               </div>
@@ -422,10 +510,13 @@ export default function ServicesPage() {
                   3
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Expert Execution</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Expert Execution
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Dr. Jan handles every detail—marketing, negotiations, paperwork, coordination—
-                    while keeping you informed and in control throughout the process.
+                    Dr. Jan handles every detail—marketing, negotiations,
+                    paperwork, coordination— while keeping you informed and in
+                    control throughout the process.
                   </p>
                 </div>
               </div>
@@ -434,10 +525,13 @@ export default function ServicesPage() {
                   4
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-1">Successful Closing & Beyond</h3>
+                  <h3 className="font-bold text-slate-900 mb-1">
+                    Successful Closing & Beyond
+                  </h3>
                   <p className="text-slate-600 text-sm">
-                    Close your transaction with confidence. Dr. Jan remains available for questions, 
-                    referrals, and future real estate needs long after the closing table.
+                    Close your transaction with confidence. Dr. Jan remains
+                    available for questions, referrals, and future real estate
+                    needs long after the closing table.
                   </p>
                 </div>
               </div>
@@ -446,10 +540,14 @@ export default function ServicesPage() {
 
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready to Get Started?</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Ready to Get Started?
+            </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Contact Dr. Jan Duffy for a free consultation about any of our real estate services. 
-              Whether you're buying, selling, investing, or relocating, you'll receive expert guidance from a REALTOR® licensed since 2008 · 35 years in Las Vegas.
+              Contact Dr. Jan Duffy for a free consultation about any of our
+              real estate services. Whether you're buying, selling, investing,
+              or relocating, you'll receive expert guidance from a REALTOR®
+              licensed since 2008 · 35 years in Las Vegas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -472,7 +570,9 @@ export default function ServicesPage() {
         </div>
 
         {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: January 2026
+        </div>
       </main>
 
       <Footer />

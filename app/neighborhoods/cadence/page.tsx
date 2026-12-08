@@ -11,7 +11,9 @@ export const metadata: Metadata = {
     "new construction Cadence Henderson",
     "Cadence vs Madeira Canyon",
   ],
-  alternates: { canonical: "https://www.madeiracanyonhomes.com/neighborhoods/cadence" },
+  alternates: {
+    canonical: "https://www.madeiracanyonhomes.com/neighborhoods/cadence",
+  },
 };
 
 export default function CadencePage() {
@@ -75,7 +77,10 @@ export default function CadencePage() {
         { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon" },
         { href: "/neighborhoods/inspirada", label: "Inspirada" },
         { href: "/new-construction", label: "New construction" },
-        { href: "/buyers/california-relocator", label: "California relocators" },
+        {
+          href: "/buyers/california-relocator",
+          label: "California relocators",
+        },
       ]}
       quote="Cadence incentives look flashy until you price Club Madeira views on a five-year hold. I run both numbers so the relocator decides with math, not a model-home soundtrack."
     />

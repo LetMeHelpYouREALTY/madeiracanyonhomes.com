@@ -57,7 +57,7 @@ export default function CompareGuide({
       datePublished: "2026-07-01",
       dateModified: "2026-07-19",
     }),
-    generateFAQSchema(faqs)
+    generateFAQSchema(faqs),
   );
 
   const hero = getHeroForRoute(path);
@@ -69,7 +69,10 @@ export default function CompareGuide({
       <PageHero title={h1} subtitle={intro} image={hero} />
       <main className="pb-16">
         <div className="container mx-auto px-4 max-w-5xl">
-          <nav className="text-sm text-slate-500 mb-6 mt-8" aria-label="Breadcrumb">
+          <nav
+            className="text-sm text-slate-500 mb-6 mt-8"
+            aria-label="Breadcrumb"
+          >
             <Link href="/" className="hover:text-blue-600">
               Home
             </Link>
@@ -99,7 +102,9 @@ export default function CompareGuide({
                       {row.factor}
                     </th>
                     <td className="p-4 text-slate-600 align-top">{row.left}</td>
-                    <td className="p-4 text-slate-600 align-top">{row.right}</td>
+                    <td className="p-4 text-slate-600 align-top">
+                      {row.right}
+                    </td>
                   </tr>
                 ))}
               </tbody>
@@ -122,7 +127,9 @@ export default function CompareGuide({
             <div className="space-y-5">
               {faqs.map((faq) => (
                 <div key={faq.question} className="border border-slate-200 p-5">
-                  <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                  <h3 className="font-bold text-slate-900 mb-2">
+                    {faq.question}
+                  </h3>
                   <p className="text-slate-600">{faq.answer}</p>
                 </div>
               ))}

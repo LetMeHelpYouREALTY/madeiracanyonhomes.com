@@ -105,13 +105,17 @@ export default function ReviewsSection({
           </div>
         </div>
 
+        {/*
+          Testimonials are visual-only. Do NOT emit Review / AggregateRating
+          microdata or JSON-LD here — Google forbids self-serving LocalBusiness
+          ratings, and orphan Review nodes caused "multiple aggregate ratings"
+          when combined with prior sitewide AggregateRating markup.
+        */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {reviews.map((review) => (
             <div
               key={review.id}
               className="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow"
-              itemScope
-              itemType="https://schema.org/Review"
             >
               <div className="flex items-center mb-4">
                 <div className="relative w-16 h-16 rounded-full overflow-hidden mr-4 flex-shrink-0">
@@ -124,26 +128,29 @@ export default function ReviewsSection({
                     />
                   ) : (
                     <div className="w-full h-full bg-slate-200 flex items-center justify-center">
-                      <span className="text-slate-400 text-sm">{review.name[0]}</span>
+                      <span className="text-slate-400 text-sm">
+                        {review.name[0]}
+                      </span>
                     </div>
                   )}
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900" itemProp="author">
-                    {review.name}
-                  </h3>
+                  <h3 className="font-bold text-slate-900">{review.name}</h3>
                   <p className="text-sm text-slate-600">{review.location}</p>
                 </div>
               </div>
 
-              <div className="flex items-center mb-4" itemProp="reviewRating" itemScope itemType="https://schema.org/Rating">
-                <meta itemProp="ratingValue" content={review.rating.toString()} />
-                <meta itemProp="bestRating" content="5" />
+              <div
+                className="flex items-center mb-4"
+                aria-label={`${review.rating} out of 5 stars`}
+              >
                 {[...Array(5)].map((_, i) => (
                   <Star
                     key={i}
                     className={`h-5 w-5 ${
-                      i < review.rating ? "text-yellow-400 fill-yellow-400" : "text-slate-300"
+                      i < review.rating
+                        ? "text-yellow-400 fill-yellow-400"
+                        : "text-slate-300"
                     }`}
                   />
                 ))}
@@ -151,7 +158,7 @@ export default function ReviewsSection({
 
               <div className="relative">
                 <Quote className="absolute -top-2 -left-2 h-8 w-8 text-blue-100" />
-                <p className="text-slate-700 relative z-10 pl-4" itemProp="reviewBody">
+                <p className="text-slate-700 relative z-10 pl-4">
                   {review.text}
                 </p>
               </div>
@@ -177,8 +184,9 @@ export default function ReviewsSection({
 }
 
 /**
- * Helper to convert reviews to schema format for ReviewSchema component
- * Use with: <ReviewSchema reviews={getReviewSchemaData(reviews)} aggregateRating={aggregateRating} />
+ * Helper to convert reviews for display tooling.
+ * Do not wire into AggregateRating / Review JSON-LD for LocalBusiness —
+ * Google disallows self-serving agent ratings in review snippets.
  */
 export function getReviewSchemaData(reviews: Review[]) {
   return reviews.map((review) => ({

@@ -60,28 +60,32 @@ export const heroImages = {
   clubMadeira: {
     src: `${H}/las-vegas-strip-skyline-blue-diamond-hill-nv.jpg`,
     alt: "Las Vegas Strip skyline views from elevated Henderson ridges near Club Madeira and Madeira Canyon",
-    caption: "Club Madeira buyers searching Madeira Canyon Homes often pay a premium for valley and Strip views",
+    caption:
+      "Club Madeira buyers searching Madeira Canyon Homes often pay a premium for valley and Strip views",
     width: 1920,
     height: 1280,
   },
   anthem: {
     src: `${H}/suburban-neighborhood-street-southwest.jpg`,
     alt: "Anthem Highlands Henderson NV residential street near Madeira Canyon and Club Madeira",
-    caption: "Anthem corridor living — Madeira Canyon, Club Madeira, and nearby Henderson villages",
+    caption:
+      "Anthem corridor living — Madeira Canyon, Club Madeira, and nearby Henderson villages",
     width: 1920,
     height: 1280,
   },
   henderson: {
     src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
     alt: "Henderson Nevada real estate — Madeira Canyon area home exterior for sale",
-    caption: "Henderson homes with Dr. Jan Duffy — Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+    caption:
+      "Henderson homes with Dr. Jan Duffy — Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
     width: 2070,
     height: 1380,
   },
   summerlin: {
     src: `${H}/red-rock-canyon-calico-hills-summerlin-nv.jpg`,
     alt: "Red Rock Canyon Calico Hills near Summerlin Las Vegas Nevada — outdoor lifestyle for home buyers",
-    caption: "Summerlin real estate near Red Rock Canyon National Conservation Area",
+    caption:
+      "Summerlin real estate near Red Rock Canyon National Conservation Area",
     width: 1920,
     height: 1536,
   },
@@ -109,7 +113,8 @@ export const heroImages = {
   pool: {
     src: `${H}/resort-community-pool-henderson-lifestyle.jpg`,
     alt: "Resort-style community pool lifestyle in Henderson NV — Inspirada and master-planned amenities",
-    caption: "Resort amenities compared with Club Madeira and Madeira Canyon living",
+    caption:
+      "Resort amenities compared with Club Madeira and Madeira Canyon living",
     width: 1920,
     height: 1280,
   },
@@ -130,7 +135,8 @@ export const heroImages = {
   desert: {
     src: `${H}/mojave-desert-sunset-southern-nevada.jpg`,
     alt: "Mojave Desert sunset over Southern Nevada mountains near Henderson and Madeira Canyon",
-    caption: "Relocating to Henderson NV — desert lifestyle near Madeira Canyon",
+    caption:
+      "Relocating to Henderson NV — desert lifestyle near Madeira Canyon",
     width: 1920,
     height: 1280,
   },
@@ -144,7 +150,8 @@ export const heroImages = {
   interior: {
     src: `${H}/modern-kitchen-home-buyer-nevada.jpg`,
     alt: "Modern white kitchen with island — buyer expectations for Henderson and Madeira Canyon homes",
-    caption: "Home buying and selling guidance — Madeira Canyon | Homes by Dr Jan Duffy",
+    caption:
+      "Home buying and selling guidance — Madeira Canyon | Homes by Dr Jan Duffy",
     width: 2400,
     height: 3600,
   },
@@ -158,7 +165,8 @@ export const heroImages = {
   sellers: {
     src: `${H}/staged-home-interior-open-house-nevada.jpg`,
     alt: "Staged living room ready for open house — selling in Henderson and Madeira Canyon Nevada",
-    caption: "Sell your Madeira Canyon or Club Madeira home — listing preparation",
+    caption:
+      "Sell your Madeira Canyon or Club Madeira home — listing preparation",
     width: 2400,
     height: 1266,
   },
@@ -172,7 +180,8 @@ export const heroImages = {
   fiftyPlus: {
     src: `${H}/active-adult-community-living-room-light.jpg`,
     alt: "Bright active-adult community living space — 55+ homes near Summerlin and Anthem Nevada",
-    caption: "55+ communities in Las Vegas and Henderson — Sun City, Del Webb, and more",
+    caption:
+      "55+ communities in Las Vegas and Henderson — Sun City, Del Webb, and more",
     width: 1920,
     height: 1280,
   },
@@ -274,6 +283,13 @@ export function getHero(key: HeroImageKey): HeroImage {
   return withCredit(heroImages[key]);
 }
 
+const PHOTO_CREDITS_URL = `${SITE}/photo-credits`;
+const BRAND_LICENSE_URL = `${PHOTO_CREDITS_URL}#brand-license`;
+
+function isHttpUrl(value: string | undefined): value is string {
+  return Boolean(value && /^https?:\/\//i.test(value));
+}
+
 /** ImageObject JSON-LD for AEO / GEO image understanding + author credit */
 export function generateImageObjectSchema(image: HeroImage) {
   const credited = withCredit(image);
@@ -282,11 +298,26 @@ export function generateImageObjectSchema(image: HeroImage) {
     ? credited.src
     : `${SITE}${credited.src}`;
 
-  const authorName = credited.author || "Madeira Canyon | Homes by Dr Jan Duffy";
+  const authorName =
+    credited.author || "Madeira Canyon | Homes by Dr Jan Duffy";
   const isBrand = credit?.kind === "brand" || !credited.author;
   const creditText = credited.author
     ? `Photo by ${credited.author}${credited.license ? ` · ${credited.license}` : ""}`
     : "Madeira Canyon | Homes by Dr Jan Duffy";
+
+  // Google Image metadata requires `license` to be a URL (not plain text).
+  // Brand assets → photo-credits rights statement; CC/Unsplash → licenseUrl.
+  const licenseUrl = isHttpUrl(credited.licenseUrl)
+    ? credited.licenseUrl
+    : isBrand
+      ? BRAND_LICENSE_URL
+      : undefined;
+
+  const acquireLicensePage = isBrand
+    ? BRAND_LICENSE_URL
+    : isHttpUrl(credited.sourceUrl)
+      ? credited.sourceUrl
+      : PHOTO_CREDITS_URL;
 
   const creatorEntity = isBrand
     ? {
@@ -311,10 +342,8 @@ export function generateImageObjectSchema(image: HeroImage) {
     ...(credited.caption && { caption: credited.caption }),
     ...(credited.width && { width: credited.width }),
     ...(credited.height && { height: credited.height }),
-    ...(credited.license && {
-      license: credited.licenseUrl || credited.license,
-    }),
-    ...(credited.sourceUrl && { acquireLicensePage: credited.sourceUrl }),
+    ...(licenseUrl && { license: licenseUrl }),
+    acquireLicensePage,
     creator: creatorEntity,
     author: creatorEntity,
     copyrightHolder: isBrand

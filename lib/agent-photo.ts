@@ -54,6 +54,8 @@ export function getDrJanPhotoAbsoluteUrl(baseUrl: string): string {
   return `${base}${photo.startsWith("/") ? photo : `/${photo}`}`;
 }
 
-export function isCloudflareImagesPhoto(url: string = getDrJanPhotoUrl()): boolean {
+export function isCloudflareImagesPhoto(
+  url: string = getDrJanPhotoUrl(),
+): boolean {
   return url.includes("imagedelivery.net");
 }

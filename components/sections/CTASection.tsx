@@ -11,11 +11,16 @@ export default function CTASection() {
             Ready for Madeira Canyon Real Estate Help?
           </h2>
           <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
-            Schedule a buyer consult, listing appointment, or private showing with Dr. Jan Duffy.
+            Schedule a buyer consult, listing appointment, or private showing
+            with Dr. Jan Duffy.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
-            <Button asChild size="lg" className="bg-white text-blue-600 hover:bg-blue-50">
+            <Button
+              asChild
+              size="lg"
+              className="bg-white text-blue-600 hover:bg-blue-50"
+            >
               <a
                 href="http://drjanduffy.realscout.com/"
                 target="_blank"
@@ -48,7 +53,9 @@ export default function CTASection() {
           <div className="flex flex-wrap justify-center gap-6 text-blue-100 text-sm">
             <span className="font-semibold text-white">Free Consultation</span>
             <span className="font-semibold text-white">Calendly Booking</span>
-            <span className="font-semibold text-white">Madeira Canyon Expert</span>
+            <span className="font-semibold text-white">
+              Madeira Canyon Expert
+            </span>
           </div>
         </div>
       </div>

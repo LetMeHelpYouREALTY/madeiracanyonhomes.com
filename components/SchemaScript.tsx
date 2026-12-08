@@ -22,7 +22,11 @@ interface SchemaScriptProps {
  * Server component for injecting JSON-LD structured data
  * Can accept either a single schema or multiple schemas
  */
-export default function SchemaScript({ schema, schemas, id }: SchemaScriptProps) {
+export default function SchemaScript({
+  schema,
+  schemas,
+  id,
+}: SchemaScriptProps) {
   // Determine the final schema to render
   let finalSchema: Record<string, unknown>;
 
@@ -109,10 +113,6 @@ export function ReviewSchema({
     text: string;
     date?: string;
   }>;
-  aggregateRating?: {
-    ratingValue: number;
-    reviewCount: number;
-  };
 }) {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",

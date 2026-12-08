@@ -11,7 +11,10 @@ export const metadata: Metadata = {
     "waterfront homes Henderson NV",
     "Lake Las Vegas realtor",
   ],
-  alternates: { canonical: "https://www.madeiracanyonhomes.com/neighborhoods/lake-las-vegas" },
+  alternates: {
+    canonical:
+      "https://www.madeiracanyonhomes.com/neighborhoods/lake-las-vegas",
+  },
 };
 
 export default function LakeLasVegasPage() {
@@ -73,7 +76,10 @@ export default function LakeLasVegasPage() {
       ]}
       relatedLinks={[
         { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon" },
-        { href: "/55-plus-communities/del-webb-lake-las-vegas", label: "Del Webb Lake Las Vegas" },
+        {
+          href: "/55-plus-communities/del-webb-lake-las-vegas",
+          label: "Del Webb Lake Las Vegas",
+        },
         { href: "/luxury-homes", label: "Luxury homes" },
         { href: "/neighborhoods/henderson", label: "Henderson neighborhoods" },
       ]}

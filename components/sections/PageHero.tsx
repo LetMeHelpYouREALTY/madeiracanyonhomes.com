@@ -2,10 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import { agentInfo, siteConfig } from "@/lib/site-config";
-import {
-  generateImageObjectSchema,
-  type HeroImage,
-} from "@/lib/hero-images";
+import { generateImageObjectSchema, type HeroImage } from "@/lib/hero-images";
 
 export type PageHeroProps = {
   title: string;
@@ -54,6 +51,8 @@ export default function PageHero({
           alt={image.alt}
           fill
           priority
+          fetchPriority="high"
+          quality={70}
           className="object-cover object-center"
           sizes="100vw"
           title={image.caption || image.alt}

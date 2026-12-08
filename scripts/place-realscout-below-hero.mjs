@@ -54,7 +54,11 @@ function ensureImport(text) {
       inImport = true;
     }
     if (inImport) {
-      if (/;\s*$/.test(line) || (/^import\s.+from\s+["'].+["']\s*;?\s*$/.test(line) && !line.includes("{"))) {
+      if (
+        /;\s*$/.test(line) ||
+        (/^import\s.+from\s+["'].+["']\s*;?\s*$/.test(line) &&
+          !line.includes("{"))
+      ) {
         lastImportEnd = i;
         inImport = false;
       } else if (inImport && line.includes("}") && /from\s+["']/.test(line)) {
