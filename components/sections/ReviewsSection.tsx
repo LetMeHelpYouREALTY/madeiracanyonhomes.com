@@ -77,7 +77,7 @@ export default function ReviewsSection({
                   key={i}
                   className={`h-5 w-5 ${
                     i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-[var(--mc-copper)] fill-[var(--mc-copper)]"
+                      ? "text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
                       : "text-slate-300"
                   }`}
                 />
@@ -134,7 +134,7 @@ export default function ReviewsSection({
                     key={i}
                     className={`h-4 w-4 ${
                       i < review.rating
-                        ? "text-[var(--mc-copper)] fill-[var(--mc-copper)]"
+                        ? "text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
                         : "text-slate-300"
                     }`}
                   />
@@ -142,7 +142,7 @@ export default function ReviewsSection({
               </div>
 
               <div className="relative">
-                <Quote className="absolute -top-1 -left-1 h-6 w-6 text-[var(--mc-copper)]/30" />
+                <Quote className="absolute -top-1 -left-1 h-6 w-6 text-[var(--mc-copper-text)]/30" />
                 <p className="text-[var(--mc-ink-muted)] relative z-10 pl-4 text-sm leading-relaxed">
                   {review.text}
                 </p>
@@ -156,10 +156,10 @@ export default function ReviewsSection({
             href={googleReviewsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-[var(--mc-copper)] hover:text-[var(--mc-ink)] font-semibold no-underline"
+            className="inline-flex items-center gap-2 text-[var(--mc-copper-text)] hover:text-[var(--mc-ink)] font-semibold no-underline"
           >
             Read more reviews on Google
-            <Star className="h-4 w-4 fill-[var(--mc-copper)] text-[var(--mc-copper)]" />
+            <Star className="h-4 w-4 fill-[var(--mc-copper)] text-[var(--mc-copper-text)]" />
           </a>
         </div>
       </div>

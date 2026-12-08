@@ -78,12 +78,13 @@ export default async function Home() {
             fill
             priority
             fetchPriority="high"
-            quality={72}
-            className="object-cover object-center scale-105 motion-safe:animate-[heroDrift_28s_ease-in-out_infinite_alternate]"
+            quality={70}
+            // Static LCP frame — no scale/drift until after paint (was ~4s render delay)
+            className="object-cover object-center"
             sizes="100vw"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-[var(--mc-ink)] via-[var(--mc-ink)]/70 to-[var(--mc-ink)]/25"
+            className="absolute inset-0 bg-gradient-to-t from-[var(--mc-ink)] via-[var(--mc-ink)]/55 to-[var(--mc-ink)]/15"
             aria-hidden="true"
           />
           <div className="relative z-10 w-full px-4 pb-16 md:pb-24 pt-28">
@@ -158,7 +159,7 @@ export default async function Home() {
 
         <section className="bg-[var(--mc-paper)] py-20 md:py-28">
           <div className="container mx-auto px-4 max-w-6xl">
-            <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper)] mb-3 font-semibold">
+            <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper-text)] mb-3 font-semibold">
               Madeira Canyon realtor services
             </p>
             <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4 max-w-3xl">
@@ -191,7 +192,7 @@ export default async function Home() {
                 </p>
                 <Link
                   href="/buyers"
-                  className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-ink)]"
+                  className="inline-flex items-center gap-2 text-[var(--mc-copper-text)] font-semibold no-underline hover:text-[var(--mc-ink)]"
                 >
                   Madeira Canyon buyer guide
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -218,7 +219,7 @@ export default async function Home() {
                 </p>
                 <Link
                   href="/sellers"
-                  className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-ink)]"
+                  className="inline-flex items-center gap-2 text-[var(--mc-copper-text)] font-semibold no-underline hover:text-[var(--mc-ink)]"
                 >
                   Madeira Canyon seller guide
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -314,7 +315,7 @@ export default async function Home() {
             <div className="text-center mt-10">
               <Link
                 href="/home-valuation"
-                className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-champagne)]"
+                className="inline-flex items-center gap-2 text-[var(--mc-champagne)] font-semibold no-underline hover:text-white"
               >
                 Request a Madeira Canyon CMA
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />

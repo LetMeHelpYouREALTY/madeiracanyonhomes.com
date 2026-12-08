@@ -67,10 +67,11 @@ export default function RealScoutScript({
     }
 
     const afterLoad = () => {
+      // Keep RealScout off the LCP critical path; hero search can wait.
       if ("requestIdleCallback" in window) {
-        idleId = window.requestIdleCallback(run, { timeout: 2500 });
+        idleId = window.requestIdleCallback(run, { timeout: 8000 });
       } else {
-        timeoutId = setTimeout(run, 2000);
+        timeoutId = setTimeout(run, 5000);
       }
     };
 

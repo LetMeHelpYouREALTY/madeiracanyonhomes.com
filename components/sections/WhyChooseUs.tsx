@@ -51,7 +51,7 @@ export default function WhyChooseUs() {
     <section className="py-20 md:py-28 bg-[var(--mc-paper)]">
       <div className="container mx-auto px-4 max-w-6xl">
         <div className="max-w-3xl mb-14">
-          <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper)] mb-3 font-semibold">
+          <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper-text)] mb-3 font-semibold">
             Why Madeira Canyon Homes
           </p>
           <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4">
@@ -68,7 +68,7 @@ export default function WhyChooseUs() {
             const Icon = feature.icon;
             return (
               <div key={feature.title}>
-                <div className="mb-4 text-[var(--mc-copper)]">
+                <div className="mb-4 text-[var(--mc-copper-text)]">
                   <Icon className="h-7 w-7" aria-hidden="true" />
                 </div>
                 <h3 className="font-display text-xl text-[var(--mc-ink)] mb-2">

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig } from "@/lib/domain-config";
@@ -103,10 +102,10 @@ export async function generateMetadata(): Promise<Metadata> {
       locale: "en_US",
       images: [
         {
-          url: "/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg",
-          width: 1920,
-          height: 1280,
-          alt: "Madeira Canyon homes for sale in Henderson NV near Club Madeira",
+          url: "/images/hero/club-madeira-luxury-estate-pool-hero.jpg",
+          width: 1280,
+          height: 720,
+          alt: "Club Madeira luxury estate infinity pool at blue hour — Madeira Canyon Homes Henderson NV",
         },
       ],
     },
@@ -116,7 +115,7 @@ export async function generateMetadata(): Promise<Metadata> {
         ? "Madeira Canyon | Homes by Dr Jan Duffy"
         : config.heroHeadline,
       description: config.description,
-      images: ["/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg"],
+      images: ["/images/hero/club-madeira-luxury-estate-pool-hero.jpg"],
     },
   };
 }
@@ -154,14 +153,7 @@ export default function RootLayout({
         />
         <AutoBreadcrumbJsonLd />
         {children}
-        {/* Google Favorites library — manual control so Footer remounts re-bind */}
-        <Script
-          src="https://news.google.com/swg/js/v1/publisher.js"
-          strategy="lazyOnload"
-          {...({
-            "preferred-sources-control": "manual",
-          } as Record<string, string>)}
-        />
+        {/* Favorites publisher.js loads from GoogleFavoritesButton near footer (LCP-safe) */}
         <GoogleAnalytics />
         <CalendlyProvider />
         <DeferredWidgetTracker />
