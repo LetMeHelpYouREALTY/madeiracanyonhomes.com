@@ -21,23 +21,33 @@ export default function Navbar() {
   const mainNavLinks = [
     { href: "/", label: "Home", external: false },
     {
-      href: "https://drjanduffy.realscout.com/",
+      href: "/listings",
       label: "Homes for Sale",
-      external: true,
+      external: false,
     },
-    { href: "/neighborhoods", label: "Neighborhoods", external: false },
-    { href: "/about", label: "About", external: false },
+    {
+      href: "/neighborhoods/madeira-canyon",
+      label: "Madeira Canyon",
+      external: false,
+    },
+    {
+      href: "/neighborhoods/club-madeira",
+      label: "Club Madeira",
+      external: false,
+    },
+    { href: "/buyers", label: "Buy", external: false },
+    { href: "/sellers", label: "Sell", external: false },
     { href: "/contact", label: "Contact", external: false },
   ];
 
   const serviceLinks = [
-    { href: "/buyers", label: "Home Buying" },
-    { href: "/sellers", label: "Home Selling" },
-    { href: "/luxury-homes", label: "Luxury Homes" },
-    { href: "/55-plus-communities", label: "55+ Communities" },
-    { href: "/new-construction", label: "New Construction" },
-    { href: "/market-report", label: "Market Report" },
-    { href: "/market-insights", label: "Market Insights" },
+    { href: "/buyers", label: "Buy in Madeira Canyon" },
+    { href: "/sellers", label: "Sell in Madeira Canyon" },
+    { href: "/home-valuation", label: "Madeira Canyon CMA" },
+    { href: "/guides/buying-madeira-canyon-homes", label: "Buying Guide" },
+    { href: "/guides/selling-madeira-canyon", label: "Selling Guide" },
+    { href: "/guides/club-madeira-hoa", label: "Club Madeira HOA" },
+    { href: "/guides", label: "All Guides" },
   ];
 
   return (
@@ -50,12 +60,15 @@ export default function Navbar() {
         <div className="flex justify-between items-center">
           {/* Brand Logo */}
           <Link href="/" className="flex flex-col min-w-0">
-            <span className="text-base md:text-lg lg:text-xl font-bold text-slate-900 hover:text-blue-600 transition-colors leading-tight">
+            <span className="font-display text-lg md:text-xl lg:text-2xl font-semibold text-[var(--mc-ink)] leading-tight no-underline">
               Madeira Canyon
-              <span className="text-blue-600"> | Homes by Dr Jan Duffy</span>
+              <span className="text-[var(--mc-copper)]">
+                {" "}
+                | Homes by Dr Jan Duffy
+              </span>
             </span>
-            <span className="text-xs text-slate-500 hidden sm:block">
-              Madeira Canyon Homes
+            <span className="text-xs text-[var(--mc-ink-muted)] hidden sm:block tracking-wide">
+              Luxury Madeira Canyon Homes
             </span>
           </Link>
 
@@ -127,8 +140,14 @@ export default function Navbar() {
               )}
             </div>
 
-            <Button asChild className="bg-blue-600 hover:bg-blue-700">
-              <Link href="tel:+17025001955" className="flex items-center gap-2">
+            <Button
+              asChild
+              className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white"
+            >
+              <Link
+                href="tel:+17025001955"
+                className="flex items-center gap-2 no-underline"
+              >
                 <Phone className="h-4 w-4" />
                 <span className="hidden xl:inline">(702) 500-1955</span>
                 <span className="xl:hidden">Call</span>
@@ -138,7 +157,11 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <div className="lg:hidden flex items-center gap-3">
-            <Button asChild size="sm" className="bg-blue-600 hover:bg-blue-700">
+            <Button
+              asChild
+              size="sm"
+              className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white"
+            >
               <Link
                 href="tel:+17025001955"
                 aria-label="Call Dr. Jan Duffy at (702) 500-1955"
@@ -209,11 +232,11 @@ export default function Navbar() {
               <div className="pt-4">
                 <Button
                   asChild
-                  className="bg-blue-600 hover:bg-blue-700 w-full"
+                  className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white w-full"
                 >
                   <Link
                     href="tel:+17025001955"
-                    className="flex items-center justify-center gap-2"
+                    className="flex items-center justify-center gap-2 no-underline"
                   >
                     <Phone className="h-4 w-4" />
                     Call Dr. Jan: (702) 500-1955

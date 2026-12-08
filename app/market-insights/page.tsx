@@ -19,17 +19,14 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 
 export const metadata: Metadata = {
-  title:
-    "Las Vegas Real Estate Market Insights 2026 | Dr. Jan Duffy, REALTOR®",
+  title: "Madeira Canyon Market Insights 2026 | Dr. Jan Duffy",
   description:
-    "Technology trends, economic forecasts, and market analysis shaping Las Vegas real estate in 2026. AI, data centers, California migration, and what it means for buyers and sellers. Call (702) 500-1955.",
+    "Madeira Canyon and Club Madeira market insights for Henderson NV 89044 — pricing, demand, and luxury inventory. Call (702) 500-1955.",
   keywords: [
-    "Las Vegas real estate trends 2026",
-    "Las Vegas market forecast",
-    "Nevada economic outlook",
-    "California to Las Vegas migration",
-    "Las Vegas tech hub",
-    "Berkshire Hathaway market insights",
+    "Madeira Canyon market insights",
+    "Club Madeira home prices 2026",
+    "Henderson 89044 real estate trends",
+    "Madeira Canyon Homes market",
   ],
 };
 
@@ -58,11 +55,9 @@ export default function MarketInsightsPage() {
       />
       <Navbar />
       <PageHero
-        title={"Las Vegas Market Insights"}
-        subtitle={
-          "Technology trends, economic forces, and market dynamics shaping Las Vegas real estate in 2026 and beyond."
-        }
-        image={getHero("skyline")}
+        title="Madeira Canyon market insights"
+        subtitle="Hyperlocal Club Madeira and open Madeira demand, pricing, and luxury inventory in Henderson NV 89044."
+        image={getHero("market")}
       />
       <main className="pb-16">
         <div className="container mx-auto px-4">

@@ -35,12 +35,12 @@ export default function CalendlyCTASection({
     >
       <div className="container mx-auto px-4 py-14 md:py-16">
         <div className="mx-auto max-w-3xl text-center mb-8">
-          <p className="text-blue-300 text-sm font-semibold tracking-wide uppercase mb-2">
+          <p className="text-[var(--mc-champagne)] text-sm font-semibold tracking-wide uppercase mb-2">
             Madeira Canyon | Homes by Dr Jan Duffy
           </p>
           <h2
             id="calendly-cta-heading"
-            className="text-2xl md:text-3xl font-bold mb-3"
+            className="font-display text-2xl md:text-3xl font-semibold mb-3"
           >
             {title}
           </h2>
@@ -49,16 +49,16 @@ export default function CalendlyCTASection({
             <CalendlyButton
               url={url}
               text="Schedule now"
-              className="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors"
+              className="inline-flex items-center justify-center bg-[var(--mc-copper)] hover:bg-[var(--mc-champagne)] text-[var(--mc-ink)] px-6 py-3 font-semibold transition-colors no-underline"
             />
             <CalendlyButton
               url={CALENDLY_EVENTS.showing}
               text="Book a showing"
-              className="inline-flex items-center justify-center bg-slate-700 hover:bg-slate-600 text-white px-6 py-3 rounded-md font-semibold transition-colors"
+              className="inline-flex items-center justify-center bg-white/10 hover:bg-white/20 text-white px-6 py-3 font-semibold transition-colors no-underline"
             />
             <a
               href="tel:+17025001955"
-              className="inline-flex items-center justify-center border border-slate-500 hover:bg-slate-800 text-white px-6 py-3 rounded-md font-semibold transition-colors"
+              className="inline-flex items-center justify-center border border-slate-500 hover:bg-slate-800 text-white px-6 py-3 font-semibold transition-colors no-underline"
             >
               <Phone className="h-4 w-4 mr-2" aria-hidden />
               (702) 500-1955

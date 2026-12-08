@@ -8,16 +8,18 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 
 export const metadata: Metadata = {
-  title: "Las Vegas Neighborhoods | Dr. Jan Duffy, REALTOR®",
+  title: "Madeira Canyon & Nearby Neighborhoods | Dr. Jan Duffy",
   description:
-    "Explore Las Vegas and Henderson neighborhoods with Dr. Jan Duffy. Summerlin, Henderson, The Ridges, Southern Highlands & more.",
+    "Madeira Canyon Homes hub — Club Madeira, Videiras, and comparisons to Anthem, Inspirada, Cadence, and Summerlin. Call (702) 500-1955.",
   keywords: [
-    "Las Vegas neighborhoods",
-    "Henderson communities",
-    "Summerlin real estate",
-    "best neighborhoods Las Vegas",
-    "where to live Las Vegas",
+    "Madeira Canyon Homes",
+    "Club Madeira Henderson",
+    "Madeira Canyon vs Anthem",
+    "Henderson neighborhoods 89044",
   ],
+  alternates: {
+    canonical: "https://www.madeiracanyonhomes.com/neighborhoods",
+  },
 };
 
 const neighborhoods = [
@@ -212,11 +214,9 @@ export default function NeighborhoodsPage() {
     <>
       <Navbar />
       <PageHero
-        title={"Las Vegas & Henderson Neighborhoods"}
-        subtitle={
-          "Explore the best communities in Southern Nevada with Dr. Jan Duffy, your neighborhood expert"
-        }
-        image={getHero("henderson")}
+        title="Madeira Canyon & nearby comparisons"
+        subtitle="Start with Madeira Canyon Homes and Club Madeira — then compare Anthem, Inspirada, Cadence, and Summerlin only as funnel guides."
+        image={getHero("madeiraCanyon")}
       />
       <main className="pb-16">
         <div className="container mx-auto px-4">
@@ -271,12 +271,10 @@ export default function NeighborhoodsPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether
-                you want Madeira Canyon and Club Madeira, the parks of
-                Summerlin, the established streets of Green Valley, or The
-                Ridges, I'll help you match square footage and amenities to how
-                you live. That's the difference—local guidance with a clear
-                village-level CMA."
+                "Madeira Canyon is the hub. Nearby neighborhood pages exist to
+                help you decide for Madeira Canyon Homes — Club Madeira,
+                Videiras, and open Madeira — with village-level CMAs from Suite
+                A, 2721 Bonaparte Ln, Henderson, NV 89044."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -323,8 +321,8 @@ export default function NeighborhoodsPage() {
               Need Help Choosing a Neighborhood?
             </h2>
             <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy knows every Las Vegas community inside and out. Call
-              for personalized neighborhood recommendations.
+              Dr. Jan Duffy focuses on Madeira Canyon and Club Madeira. Call for
+              a village-matched tour plan.
             </p>
             <a
               href="tel:+17025001955"

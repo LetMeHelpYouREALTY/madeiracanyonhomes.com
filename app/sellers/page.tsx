@@ -2,135 +2,67 @@ import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import Link from "next/link";
-import {
-  Phone,
-  Camera,
-  Globe,
-  DollarSign,
-  TrendingUp,
-  CheckCircle,
-  BarChart,
-  Users,
-  Home,
-  Clock,
-  Shield,
-  ArrowRight,
-  Award,
-} from "lucide-react";
+import { Phone, ArrowRight, CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import { marketStats } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Sell Your Las Vegas Home | Dr. Jan Duffy, REALTOR®",
+  title: "Sell Your Madeira Canyon Home | Luxury Listing Agent Dr. Jan Duffy",
   description:
-    "Sell your Las Vegas or Henderson home for top dollar with Dr. Jan Duffy. Free home valuation. World-class marketing. Call (702) 500-1955.",
+    "Sell Madeira Canyon Homes for top net — Club Madeira, Videiras, open Madeira. Village CMA, staging, HOA packages. Call (702) 500-1955.",
   keywords: [
-    "sell home Las Vegas",
-    "Las Vegas listing agent",
-    "Berkshire Hathaway sell house",
-    "Henderson home selling",
-    "what is my home worth Las Vegas",
-    "Las Vegas real estate agent",
-    "Summerlin home selling",
+    "Sell Madeira Canyon home",
+    "Madeira Canyon listing agent",
+    "Club Madeira home for sale",
+    "Madeira Canyon home value",
+    "Videiras Henderson sell",
   ],
+  alternates: { canonical: "https://www.madeiracanyonhomes.com/sellers" },
 };
 
 const sellerSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Home Selling Services Las Vegas",
+  name: "Madeira Canyon Home Selling Services",
   provider: {
     "@type": "RealEstateAgent",
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
+    name: "Madeira Canyon | Homes by Dr Jan Duffy",
     telephone: "+17025001955",
   },
-  areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",
+  areaServed: "Madeira Canyon, Club Madeira, Videiras, Henderson NV 89044",
   serviceType: "Seller Representation",
 };
 
-const sellingBenefits = [
+const steps = [
   {
-    icon: Globe,
-    title: "World-Class Marketing",
-    description:
-      "Your home gets exposure through the most recognized real estate brand in the world. Professional photography, virtual tours, drone video, and syndication to 100+ websites ensures maximum visibility to qualified buyers.",
+    title: "Order a village-level CMA",
+    body: "Price against Club Madeira, Videiras, or open Madeira solds — not a single Henderson average. Start at the home valuation page or call (702) 500-1955.",
   },
   {
-    icon: Users,
-    title: "Global Buyer Network",
-    description:
-      "A broad referral network means your listing reaches qualified buyers from across the country—especially important for Las Vegas's strong relocation and international buyer markets.",
+    title: "Pull the HOA resale package early",
+    body: "Club Madeira and Madeira Canyon documents take time. Early order keeps buyer review periods from stalling escrow.",
   },
   {
-    icon: BarChart,
-    title: "Expert Pricing Strategy",
-    description:
-      "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, which means accurate pricing that attracts buyers without leaving money on the table. Overpriced homes sit and lose value; well-priced homes generate competition and sell for more.",
+    title: "Prep elevation and outdoor living photos",
+    body: "Patio, pool, and dusk view corridors sell Madeira Canyon. Staging ROI is highest in rooms buyers photograph first.",
   },
   {
-    icon: DollarSign,
-    title: "Skilled Negotiation",
-    description:
-      "From offer review to closing negotiations, Dr. Jan protects your interests and maximizes your net proceeds. $127M+ in closed transactions means she knows how to handle any situation and close deals successfully.",
-  },
-];
-
-const sellingProcess = [
-  {
-    step: 1,
-    title: "Free Home Valuation",
-    description:
-      "Dr. Jan analyzes comparable sales, market conditions, and your home's unique features to determine optimal pricing. You'll understand exactly what your home could sell for before making any decisions.",
+    title: "Launch on the MLS with Madeira Canyon intent",
+    body: "Marketing leads with gate, clubhouse access, or trail proximity — then square footage — so Madeira Canyon shoppers self-select.",
   },
   {
-    step: 2,
-    title: "Preparation & Staging",
-    description:
-      "Receive a customized preparation checklist to maximize your home's appeal. Dr. Jan provides staging consultations and can recommend contractors for any needed repairs or updates.",
+    title: "Negotiate repairs and protect your net",
+    body: "Inspection responses and credits are mapped to your payoff and HOA transfer fees so the list price supports the walk-away number you need.",
   },
-  {
-    step: 3,
-    title: "Professional Marketing",
-    description:
-      "Your home is photographed professionally, with virtual tours and drone video. It's listed on the MLS and syndicated to 100+ websites, plus promoted through referral networks and targeted digital advertising.",
-  },
-  {
-    step: 4,
-    title: "Showings & Open Houses",
-    description:
-      "Dr. Jan coordinates all showings and open houses, gathering feedback from every visit. You'll receive regular updates on activity and market response.",
-  },
-  {
-    step: 5,
-    title: "Offer Review & Negotiation",
-    description:
-      "When offers come in, Dr. Jan analyzes each one for price, terms, contingencies, and buyer qualification. She negotiates on your behalf to get the best possible outcome.",
-  },
-  {
-    step: 6,
-    title: "Contract to Close",
-    description:
-      "Dr. Jan manages every detail from accepted offer to closing—inspections, appraisals, repairs, and coordination with title, escrow, and the buyer's agent. You'll close with confidence.",
-  },
-];
-
-const includedServices = [
-  "Professional photography & virtual tour",
-  "Drone video for properties with views or large lots",
-  "Comprehensive market analysis & pricing strategy",
-  "MLS listing syndicated to 100+ websites",
-  "Nationwide referral network exposure",
-  "Social media marketing campaign",
-  "Targeted digital advertising",
-  "Open house coordination",
-  "Showing feedback & regular updates",
-  "Expert negotiation on all offers",
-  "Transaction coordination through closing",
-  "Staging consultation with recommendations",
 ];
 
 export default function SellersPage() {
+  const hero = getHero("madeiraCanyonSell");
+  const mc = marketStats.madeiraCanyon;
+  const club = marketStats.clubMadeira;
+
   return (
     <>
       <script
@@ -139,356 +71,131 @@ export default function SellersPage() {
       />
       <Navbar />
       <PageHero
-        title={"Sell Your Las Vegas Home for Top Dollar"}
-        subtitle={
-          "When you list with Dr. Jan Duffy, you get world-class marketing, expert pricing, and a REALTOR® buyers trust. She has been licensed since 2008 · 35 years in Las Vegas—helping sellers achieve top-dollar…"
-        }
-        image={getHero("sellers")}
+        title="Sell your Madeira Canyon home"
+        subtitle="Luxury listing strategy for Madeira Canyon Homes — priced to your village, marketed to Club Madeira and open Madeira buyers."
+        image={hero}
       />
-      <main className="pb-16">
-        <div className="container mx-auto px-4">
-          <RealScoutListings />
-
-          {/* Market Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-4 text-center">
-              Las Vegas Seller Market Statistics | January 2026
-            </h2>
-            <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
-              The Las Vegas housing market remains favorable for sellers with
-              low inventory and steady demand. Well-priced homes are selling
-              quickly, and appreciation continues to outpace national averages.
-              Here's what sellers need to know about current conditions.
-            </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">
-                  +4.2%
-                </div>
-                <div className="text-slate-300 text-sm">
-                  Year-Over-Year Appreciation
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">28 Days</div>
-                <div className="text-slate-300 text-sm">
-                  Avg. Days on Market
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">2.1 Mo</div>
-                <div className="text-slate-300 text-sm">
-                  Inventory (Seller's Market)
-                </div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold mb-1">98.5%</div>
-                <div className="text-slate-300 text-sm">
-                  List-to-Sale Price Ratio
-                </div>
-              </div>
+      <main className="pb-16 bg-[var(--mc-paper)]">
+        <section className="container mx-auto px-4 max-w-5xl -mt-6 mb-16 relative z-10">
+          <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-3 gap-6">
+            <div>
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+                Madeira median
+              </p>
+              <p className="font-display text-3xl">{mc.medianPriceFormatted}</p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                Public 12-mo summaries · {mc.yearOverYearChange}
+              </p>
             </div>
-          </section>
-
-          {/* Benefits */}
-          <section className="mb-16 max-w-6xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Dr. Jan Duffy Selling Advantage
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Not all real estate agents can deliver the same results. When you
-              choose Dr. Jan Duffy, you're choosing world-class marketing, a
-              broad network of buyers, and a Las Vegas REALTOR® licensed since
-              2008 · 35 years in Las Vegas.
-            </p>
-            <div className="grid md:grid-cols-2 gap-8">
-              {sellingBenefits.map((benefit) => {
-                const Icon = benefit.icon;
-                return (
-                  <div
-                    key={benefit.title}
-                    className="bg-white border border-slate-200 rounded-xl p-8 hover:shadow-lg transition-shadow"
-                  >
-                    <div className="bg-blue-100 rounded-full p-4 w-16 h-16 flex items-center justify-center mb-6">
-                      <Icon className="h-8 w-8 text-blue-600" />
-                    </div>
-                    <h3 className="text-xl font-bold text-slate-900 mb-3">
-                      {benefit.title}
-                    </h3>
-                    <p className="text-slate-600">{benefit.description}</p>
-                  </div>
-                );
-              })}
+            <div>
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+                Club Madeira median
+              </p>
+              <p className="font-display text-3xl">
+                {club.medianPriceFormatted}
+              </p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                {club.priceBand}
+              </p>
             </div>
-          </section>
-
-          {/* Selling Process */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              The Home Selling Process
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Selling a home involves many steps, but you don't have to navigate
-              them alone. Dr. Jan Duffy manages every detail from initial
-              valuation to closing day, keeping you informed and in control
-              throughout the process.
-            </p>
-            <div className="space-y-6">
-              {sellingProcess.map((item) => (
-                <div
-                  key={item.step}
-                  className="flex gap-6 items-start bg-white rounded-lg p-6 border border-slate-200"
-                >
-                  <div className="bg-blue-600 text-white w-10 h-10 rounded-full flex items-center justify-center font-bold flex-shrink-0">
-                    {item.step}
-                  </div>
-                  <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-slate-600 text-sm">{item.description}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Seller Types */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Specialized Services for Every Seller
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Every seller's situation is unique. Whether you're upgrading,
-              downsizing, dealing with a life change, or relocating for work,
-              Dr. Jan provides customized strategies that address your specific
-              needs and timeline.
-            </p>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="flex flex-col justify-center gap-3">
               <Link
-                href="/sellers/move-up"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
+                href="/home-valuation"
+                className="inline-flex justify-center bg-[var(--mc-copper)] text-[var(--mc-ink)] px-5 py-3 font-semibold no-underline hover:bg-[var(--mc-ink)] hover:text-white"
               >
-                <div className="text-3xl mb-4">🏡</div>
-                <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
-                  Move-Up Sellers
-                </h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Leverage your equity into your dream home. Coordinated buy &
-                  sell strategies.
-                </p>
-                <span className="text-blue-600 font-semibold text-sm">
-                  Learn More →
-                </span>
+                Free Madeira Canyon CMA
               </Link>
-              <Link
-                href="/sellers/downsizing"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
-              >
-                <div className="text-3xl mb-4">🌴</div>
-                <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
-                  Downsizing
-                </h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Extract equity, simplify life. 55+ communities and
-                  low-maintenance options.
-                </p>
-                <span className="text-blue-600 font-semibold text-sm">
-                  Learn More →
-                </span>
-              </Link>
-              <Link
-                href="/sellers/divorce-probate"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
-              >
-                <div className="text-3xl mb-4">⚖️</div>
-                <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
-                  Divorce & Probate
-                </h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Sensitive situations handled with discretion and
-                  professionalism.
-                </p>
-                <span className="text-blue-600 font-semibold text-sm">
-                  Learn More →
-                </span>
-              </Link>
-              <Link
-                href="/sellers/relocation"
-                className="bg-white border border-slate-200 rounded-xl p-6 hover:shadow-lg transition-shadow group"
-              >
-                <div className="text-3xl mb-4">✈️</div>
-                <h3 className="font-bold text-lg text-slate-900 mb-2 group-hover:text-blue-600">
-                  Relocation
-                </h3>
-                <p className="text-slate-600 text-sm mb-3">
-                  Moving for work? A nationwide referral network coordinates
-                  both ends.
-                </p>
-                <span className="text-blue-600 font-semibold text-sm">
-                  Learn More →
-                </span>
-              </Link>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Expert Selling Advice
-            </h2>
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Pricing your home correctly from day one is the single most
-                important factor in getting top dollar. Overpriced homes sit on
-                the market, and every day on market costs you money—both in
-                carrying costs and buyer perception. That's why I use
-                comprehensive market analysis and my experience licensed since
-                2008 · 35 years in Las Vegas to price homes right the first
-                time. The result? My listings typically sell within 2% of asking
-                price."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR® | Licensed Since 2008
-              </cite>
-            </div>
-          </section>
-
-          {/* What's Included */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              What's Included When You List with Dr. Jan
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              When you list with Dr. Jan Duffy, you receive comprehensive
-              marketing and support services designed to maximize your home's
-              exposure and sale price.
-            </p>
-            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-              {includedServices.map((item) => (
-                <div
-                  key={item}
-                  className="flex items-center bg-white p-4 rounded-lg border border-slate-200"
-                >
-                  <CheckCircle className="h-5 w-5 text-green-500 mr-3 flex-shrink-0" />
-                  <span className="text-slate-700 text-sm">{item}</span>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Home Valuation CTA */}
-          <section className="mb-16 bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <div className="grid md:grid-cols-2 gap-8 items-center">
-              <div>
-                <h2 className="text-3xl font-bold mb-4">
-                  What's Your Home Worth?
-                </h2>
-                <p className="text-blue-100 mb-6">
-                  Get a free, no-obligation home valuation from Dr. Jan Duffy.
-                  Using current MLS data and expertise as a REALTOR® licensed
-                  since 2008 · 35 years in Las Vegas, you'll know exactly what
-                  your home could sell for in today's market. No algorithms—just
-                  real analysis from a local expert.
-                </p>
-                <Link
-                  href="/home-valuation"
-                  className="inline-block bg-white text-blue-600 px-8 py-3 rounded-md font-bold hover:bg-blue-50 transition-colors"
-                >
-                  Get Free Valuation
-                </Link>
-              </div>
-              <div className="text-center">
-                <TrendingUp className="h-24 w-24 text-blue-200 mx-auto mb-4" />
-                <p className="text-2xl font-bold">$450,000</p>
-                <p className="text-blue-200">Median Home Price (Jan 2026)</p>
-                <p className="text-blue-300 text-sm mt-2">
-                  Up 4.2% from last year
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* FAQ */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-4 text-center">
-              Frequently Asked Questions About Selling in Las Vegas
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Selling your home raises many questions. Here are answers to the
-              most common concerns from Las Vegas home sellers.
-            </p>
-            <div className="space-y-4">
-              {[
-                {
-                  q: "How long will it take to sell my Las Vegas home?",
-                  a: "Well-priced Las Vegas homes are selling in an average of 28 days. Luxury homes ($1M+) may take 45+ days. The key is pricing correctly from day one—overpriced homes can sit for months, losing both time and money.",
-                },
-                {
-                  q: "What do I need to do to prepare my home for sale?",
-                  a: "Dr. Jan provides a personalized preparation checklist for every listing. Generally, decluttering, minor repairs, fresh paint, and professional staging consultation yield the highest ROI. She'll walk through your home and identify exactly what improvements will generate the best return.",
-                },
-                {
-                  q: "How will Dr. Jan market my home?",
-                  a: "Your home gets professional photography, virtual tours, drone video (when appropriate), MLS syndication to 100+ websites, referral network exposure, social media promotion, and targeted digital advertising. It's the most comprehensive marketing available in Las Vegas real estate.",
-                },
-                {
-                  q: "What are your commission rates?",
-                  a: "Commission structures are negotiable and competitive with other full-service brokerages. Dr. Jan offers transparent pricing and will walk you through all costs during your listing consultation. The value of strong marketing and negotiation typically results in higher sale prices that more than offset commission.",
-                },
-                {
-                  q: "Should I wait for prices to go higher?",
-                  a: "Current appreciation of 4.2% year-over-year suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis to help you decide.",
-                },
-                {
-                  q: "Do I need to be moved out before listing?",
-                  a: "Not necessarily. Many homes sell while occupied. However, vacant homes are easier to show and stage. Dr. Jan will help you develop a strategy based on your specific situation and timeline.",
-                },
-              ].map((faq, index) => (
-                <div key={index} className="bg-slate-50 rounded-lg p-6">
-                  <h3 className="font-bold text-slate-900 mb-2">{faq.q}</h3>
-                  <p className="text-slate-600">{faq.a}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* CTA */}
-          <section className="text-center bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Ready to Sell Your Las Vegas Home?
-            </h2>
-            <p className="text-xl text-slate-300 mb-8">
-              Schedule a free listing consultation with Dr. Jan Duffy and
-              discover what your home could sell for. No obligation, no
-              pressure—just honest advice and expert analysis.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
                 href="tel:+17025001955"
-                className="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors"
+                className="inline-flex justify-center items-center gap-2 border border-[var(--mc-ink)] px-5 py-3 font-semibold no-underline"
               >
-                <Phone className="h-5 w-5 mr-2" />
-                Call (702) 500-1955
-              </a>
-              <a
-                href="https://calendly.com/drjanduffy/appointment"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center bg-slate-700 hover:bg-slate-600 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors"
-              >
-                Schedule Consultation
+                <Phone className="h-4 w-4" /> (702) 500-1955
               </a>
             </div>
-          </section>
-        </div>
+          </div>
+        </section>
 
-        {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
-        </div>
+        <section className="container mx-auto px-4 max-w-5xl mb-20">
+          <h2 className="font-display text-3xl md:text-4xl mb-4">
+            How we sell Madeira Canyon Homes
+          </h2>
+          <p className="text-[var(--mc-ink-muted)] mb-10 max-w-2xl">
+            Typical Madeira Canyon marketing time recently averages near{" "}
+            {mc.daysOnMarket} days in public summaries — your timeline varies by
+            price and condition.
+          </p>
+          <ol className="space-y-8">
+            {steps.map((step, i) => (
+              <li
+                key={step.title}
+                className="grid md:grid-cols-[4rem_1fr] gap-4"
+              >
+                <div className="font-display text-3xl text-[var(--mc-copper)]">
+                  {String(i + 1).padStart(2, "0")}
+                </div>
+                <div>
+                  <h3 className="font-display text-2xl mb-2">{step.title}</h3>
+                  <p className="text-[var(--mc-ink-muted)] leading-relaxed">
+                    {step.body}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="container mx-auto px-4 max-w-5xl mb-20">
+          <h2 className="font-display text-3xl md:text-4xl mb-6">
+            Seller resources
+          </h2>
+          <ul className="grid md:grid-cols-2 gap-4">
+            {[
+              {
+                href: "/guides/selling-madeira-canyon",
+                label: "Full Madeira Canyon selling guide",
+              },
+              { href: "/home-valuation", label: "Request your village CMA" },
+              {
+                href: "/guides/club-madeira-hoa",
+                label: "Club Madeira HOA notes for sellers",
+              },
+              {
+                href: "/neighborhoods/club-madeira",
+                label: "Club Madeira market context",
+              },
+            ].map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="flex items-center gap-3 border border-[var(--mc-stone)]/30 bg-white p-4 no-underline hover:border-[var(--mc-copper)]"
+                >
+                  <CheckCircle className="h-5 w-5 text-[var(--mc-copper)] shrink-0" />
+                  <span className="font-medium">{item.label}</span>
+                  <ArrowRight className="h-4 w-4 ml-auto text-[var(--mc-ink-muted)]" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <RealScoutListings />
+
+        <section className="container mx-auto px-4 max-w-3xl text-center py-16">
+          <h2 className="font-display text-3xl md:text-4xl mb-4">
+            List with a Madeira Canyon specialist
+          </h2>
+          <p className="text-[var(--mc-ink-muted)] mb-8">
+            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 ·
+            DrDuffy@MadeiraCanyonHomes.com
+          </p>
+          <a
+            href="tel:+17025001955"
+            className="inline-flex items-center gap-2 bg-[var(--mc-ink)] text-white px-8 py-4 font-semibold no-underline"
+          >
+            <Phone className="h-5 w-5" /> Call (702) 500-1955
+          </a>
+        </section>
       </main>
-
       <Footer />
     </>
   );

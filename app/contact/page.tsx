@@ -1,36 +1,27 @@
 import Navbar from "@/components/layouts/Navbar";
 import Footer from "@/components/layouts/Footer";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
-import {
-  Phone,
-  Mail,
-  MapPin,
-  Clock,
-  Calendar,
-  CheckCircle,
-  Star,
-  Users,
-  Shield,
-} from "lucide-react";
+import { Phone, Mail, MapPin, Clock, Calendar } from "lucide-react";
 import CalendlyWidget from "@/components/calendly/CalendlyWidget";
 import MadeiraCanyonMap from "@/components/maps/MadeiraCanyonMap";
 import Link from "next/link";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import { officeInfo, agentInfo } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title:
-    "Contact | Madeira Canyon | Homes by Dr Jan Duffy | Madeira Canyon Homes",
+  title: "Contact Madeira Canyon Realtor | Dr. Jan Duffy | (702) 500-1955",
   description:
-    "Contact Madeira Canyon | Homes by Dr Jan Duffy. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Club Madeira & Madeira Canyon real estate.",
+    "Contact Dr. Jan Duffy for Madeira Canyon Homes — buy or sell Club Madeira and open Madeira. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
   keywords: [
-    "Madeira Canyon Homes",
-    "contact Dr Jan Duffy",
-    "Madeira Canyon realtor contact",
-    "Club Madeira Henderson",
+    "contact Madeira Canyon realtor",
+    "Dr Jan Duffy phone",
+    "Madeira Canyon Homes contact",
+    "Club Madeira realtor Henderson",
     "2721 Bonaparte Ln Henderson",
   ],
+  alternates: { canonical: "https://www.madeiracanyonhomes.com/contact" },
 };
 
 const contactSchema = {
@@ -39,27 +30,36 @@ const contactSchema = {
   mainEntity: {
     "@type": "RealEstateAgent",
     name: "Madeira Canyon | Homes by Dr Jan Duffy",
-    alternateName: ["Madeira Canyon Homes", "MadeiraCanyonHomes.com"],
     telephone: "+17025001955",
     email: "DrDuffy@MadeiraCanyonHomes.com",
     url: "https://www.madeiracanyonhomes.com/contact",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "Suite A, 2721 Bonaparte Ln",
-      addressLocality: "Henderson",
-      addressRegion: "NV",
-      postalCode: "89044",
+      streetAddress: officeInfo.address.street,
+      addressLocality: officeInfo.address.city,
+      addressRegion: officeInfo.address.state,
+      postalCode: officeInfo.address.zip,
       addressCountry: "US",
     },
     geo: {
       "@type": "GeoCoordinates",
-      latitude: 35.927504,
-      longitude: -115.090006,
+      latitude: officeInfo.coordinates.lat,
+      longitude: officeInfo.coordinates.lng,
     },
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "09:00",
+        closes: "18:00",
+      },
+    ],
   },
 };
 
 export default function ContactPage() {
+  const hero = getHero("contact");
+
   return (
     <>
       <script
@@ -68,276 +68,138 @@ export default function ContactPage() {
       />
       <Navbar />
       <PageHero
-        title={"Contact Dr. Jan Duffy"}
-        subtitle={
-          "Questions about Las Vegas real estate? Dr. Jan Duffy is here to help. Schedule an appointment or reach out directly."
-        }
-        image={getHero("contact")}
+        title="Contact your Madeira Canyon realtor"
+        subtitle="Buy or sell Madeira Canyon Homes with Dr. Jan Duffy — Club Madeira, Videiras, and open Madeira from Suite A on Bonaparte Lane."
+        image={hero}
       />
-      <main className="pb-16">
+      <main className="pb-16 bg-[var(--mc-paper)]">
         <div className="container mx-auto px-4">
           <RealScoutListings />
 
-          <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
-            {/* Contact Info & Map */}
+          <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mt-10">
             <div>
-              <h2 className="text-2xl font-bold text-slate-900 mb-6">
-                Get In Touch
+              <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4">
+                Madeira Canyon office hours & NAP
               </h2>
-              <p className="text-slate-700 mb-8">
-                Whether you're buying your first home, selling a luxury
-                property, or exploring investment opportunities, I'm here to
-                provide expert guidance as a Las Vegas REALTOR®. Licensed since
-                2008 · 35 years in Las Vegas with $127M+ in Dr. Duffy Group
-                career sales.
+              <p className="text-[var(--mc-ink-muted)] mb-8 leading-relaxed">
+                One community focus: Madeira Canyon. Call for private Club
+                Madeira tours, listing CMAs, or HOA packet walkthroughs before
+                you write.
               </p>
 
-              {/* NAP Information */}
               <div className="space-y-4 mb-8">
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
-                  <Phone className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
+                <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
+                  <Phone className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-slate-900 mb-1">
-                      Phone (Call or Text)
+                    <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
+                      Call
                     </h3>
                     <a
-                      href="tel:+17025001955"
-                      className="text-2xl font-bold text-blue-600 hover:text-blue-700"
+                      href={agentInfo.phoneTel}
+                      className="text-[var(--mc-copper)] font-semibold text-lg no-underline"
                     >
-                      (702) 500-1955
+                      {agentInfo.phone}
                     </a>
-                    <p className="text-sm text-slate-500 mt-1">
-                      Mon–Fri 9am–6pm · Sat 10am–4pm · Sun by appointment
-                    </p>
                   </div>
                 </div>
-
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
-                  <Mail className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
+                <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
+                  <Mail className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-slate-900 mb-1">Email</h3>
+                    <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
+                      Email
+                    </h3>
                     <a
-                      href="mailto:DrDuffy@MadeiraCanyonHomes.com"
-                      className="text-blue-600 hover:text-blue-700 font-medium"
+                      href={`mailto:${agentInfo.email}`}
+                      className="text-[var(--mc-copper)] no-underline break-all"
                     >
-                      DrDuffy@MadeiraCanyonHomes.com
+                      {agentInfo.email}
                     </a>
-                    <p className="text-sm text-slate-500 mt-1">
-                      Typically respond within 2 hours
-                    </p>
                   </div>
                 </div>
-
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
-                  <MapPin className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
+                <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
+                  <MapPin className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-slate-900 mb-1">
-                      Office Address
+                    <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
+                      Office
                     </h3>
-                    <address className="not-italic text-slate-700">
-                      Suite A, 2721 Bonaparte Ln
-                      <br />
-                      Henderson, NV 89044
-                    </address>
+                    <p className="text-[var(--mc-ink-muted)]">
+                      {officeInfo.address.full}
+                    </p>
+                    <div className="flex flex-wrap gap-3 mt-2 text-sm">
+                      <a
+                        href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(officeInfo.address.full)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[var(--mc-copper)] font-medium"
+                      >
+                        Directions
+                      </a>
+                      <a
+                        href="https://www.google.com/maps/search/?api=1&query=Madeira+Canyon+Homes+Dr+Jan+Duffy+Henderson"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[var(--mc-copper)] font-medium"
+                      >
+                        View Google Reviews
+                      </a>
+                    </div>
                   </div>
                 </div>
-
-                <div className="flex items-start bg-slate-50 rounded-lg p-4">
-                  <Clock className="h-6 w-6 text-blue-600 mr-4 flex-shrink-0 mt-1" />
+                <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
+                  <Clock className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-slate-900 mb-1">
-                      Office Hours
+                    <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
+                      Hours
                     </h3>
-                    <p className="text-slate-700">
-                      Monday - Friday: 9:00 AM - 6:00 PM
-                      <br />
-                      Saturday: 10:00 AM - 4:00 PM
-                      <br />
-                      Sunday: By appointment
+                    <p className="text-[var(--mc-ink-muted)]">
+                      Mon–Fri 9:00 AM – 6:00 PM (America/Los_Angeles)
                     </p>
-                    <p className="text-sm text-slate-500 mt-1">
-                      Available by appointment outside these hours
+                    <p className="text-sm text-[var(--mc-ink-muted)] mt-1">
+                      Evenings and weekends by appointment for Madeira Canyon
+                      showings.
                     </p>
                   </div>
                 </div>
               </div>
 
               <div className="mb-8">
-                <MadeiraCanyonMap
-                  focus="office"
-                  compact
-                  height={300}
-                  title="Madeira Canyon office"
-                  subtitle="Suite A, 2721 Bonaparte Ln — in Madeira Canyon / Club Madeira, Henderson NV 89044"
-                />
+                <h3 className="font-display text-xl text-[var(--mc-ink)] mb-3">
+                  Map to Madeira Canyon Homes
+                </h3>
+                <MadeiraCanyonMap />
               </div>
 
-              {/* Credentials */}
-              <div className="p-4 bg-blue-50 rounded-lg">
-                <p className="text-sm text-slate-700">
-                  <strong>Dr. Jan Duffy, REALTOR®</strong>
-                  <br /> Licensed since 2008 · 35 years in Las Vegas
-                </p>
+              <div className="flex flex-wrap gap-3">
+                <Link
+                  href="/buyers"
+                  className="inline-flex items-center bg-[var(--mc-copper)] text-[var(--mc-ink)] px-5 py-3 font-semibold no-underline"
+                >
+                  Buy in Madeira Canyon
+                </Link>
+                <Link
+                  href="/sellers"
+                  className="inline-flex items-center border border-[var(--mc-ink)] text-[var(--mc-ink)] px-5 py-3 font-semibold no-underline"
+                >
+                  Sell your Madeira home
+                </Link>
               </div>
             </div>
 
-            {/* Schedule Appointment - Calendly Widget */}
             <div>
-              <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
-                <div className="bg-blue-600 text-white p-6 text-center">
-                  <Calendar className="h-10 w-10 mx-auto mb-3" />
-                  <h2 className="text-2xl font-bold mb-2">
-                    Schedule an Appointment
-                  </h2>
-                  <p className="text-blue-100">
-                    Book a time that works for you—phone consultation, property
-                    showing, or in-person meeting at our office.
-                  </p>
-                </div>
-                <CalendlyWidget url="appointment" height="600px" />
-              </div>
-
-              {/* Why Contact Dr. Jan */}
-              <div className="mt-6 bg-slate-900 text-white rounded-xl p-6">
-                <h3 className="font-bold text-lg mb-4">
-                  Why Contact Dr. Jan Duffy?
-                </h3>
-                <div className="space-y-3">
-                  <div className="flex items-start">
-                    <Shield className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
-                    <p className="text-slate-300 text-sm">
-                      <strong className="text-white">Trusted Advisor:</strong> A
-                      Las Vegas REALTOR®.
-                    </p>
-                  </div>
-                  <div className="flex items-start">
-                    <Star className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
-                    <p className="text-slate-300 text-sm">
-                      <strong className="text-white">Proven Results:</strong>{" "}
-                      $127M+ in closed transactions; licensed since 2008 · 35
-                      years in Las Vegas.
-                    </p>
-                  </div>
-                  <div className="flex items-start">
-                    <Users className="h-5 w-5 text-blue-400 mr-3 mt-0.5 flex-shrink-0" />
-                    <p className="text-slate-300 text-sm">
-                      <strong className="text-white">Referral Network:</strong>{" "}
-                      Trusted agents nationwide for seamless relocations and
-                      referrals.
-                    </p>
-                  </div>
-                </div>
-              </div>
+              <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4 flex items-center gap-2">
+                <Calendar className="h-7 w-7 text-[var(--mc-copper)]" />
+                Book a Madeira Canyon consult
+              </h2>
+              <p className="text-[var(--mc-ink-muted)] mb-6">
+                Pick a time for buyer strategy, seller pricing, or a Club
+                Madeira walkthrough. Same NAP on every page:{" "}
+                {officeInfo.address.full}.
+              </p>
+              <CalendlyWidget />
             </div>
           </div>
-
-          {/* Service Areas Section */}
-          <section className="max-w-5xl mx-auto mt-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Areas We Serve
-            </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              Dr. Jan Duffy provides expert real estate services throughout the
-              Las Vegas Valley. Whether you're buying, selling, or investing in
-              any of these communities, contact us for personalized guidance.
-            </p>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-              {[
-                "Las Vegas",
-                "Henderson",
-                "Summerlin",
-                "Green Valley",
-                "North Las Vegas",
-                "Southern Highlands",
-                "Skye Canyon",
-                "Centennial Hills",
-                "The Ridges",
-                "Inspirada",
-                "Mountains Edge",
-                "Spring Valley",
-              ].map((area) => (
-                <div
-                  key={area}
-                  className="bg-slate-50 rounded-lg p-3 text-center hover:bg-blue-50 transition-colors"
-                >
-                  <span className="text-slate-700 font-medium text-sm">
-                    {area}
-                  </span>
-                </div>
-              ))}
-            </div>
-          </section>
-
-          {/* Quick Contact Options */}
-          <section className="max-w-4xl mx-auto mt-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
-              Prefer to Reach Out Directly?
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              <a
-                href="tel:+17025001955"
-                className="flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white p-6 rounded-xl transition-colors"
-              >
-                <Phone className="h-8 w-8 mr-4" />
-                <div className="text-left">
-                  <div className="font-bold text-lg">Call Now</div>
-                  <div className="text-blue-100">(702) 500-1955</div>
-                </div>
-              </a>
-              <a
-                href="mailto:DrDuffy@MadeiraCanyonHomes.com"
-                className="flex items-center justify-center bg-slate-700 hover:bg-slate-800 text-white p-6 rounded-xl transition-colors"
-              >
-                <Mail className="h-8 w-8 mr-4" />
-                <div className="text-left">
-                  <div className="font-bold text-lg">Send Email</div>
-                  <div className="text-slate-300">
-                    DrDuffy@MadeiraCanyonHomes.com
-                  </div>
-                </div>
-              </a>
-            </div>
-          </section>
-
-          {/* FAQ Section */}
-          <section className="max-w-4xl mx-auto mt-16">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
-              Frequently Asked Questions
-            </h2>
-            <div className="space-y-4">
-              {[
-                {
-                  q: "What should I expect during my first consultation?",
-                  a: "Your consultation is a no-pressure conversation about your real estate goals. We'll discuss your timeline, budget, preferences, and answer any questions you have about the Las Vegas market. Whether you're buying, selling, or exploring options, I'll provide honest guidance tailored to your situation.",
-                },
-                {
-                  q: "Do I need to be pre-approved before scheduling a showing?",
-                  a: "For buyers, having a pre-approval letter strengthens your position, but it's not required for an initial consultation. I can connect you with trusted local lenders during our first meeting if you haven't started the financing process yet.",
-                },
-                {
-                  q: "How quickly can you respond to inquiries?",
-                  a: "I typically respond to calls, texts, and emails within 2 hours during business hours (Mon–Fri 9am–6pm, Sat 10am–4pm). For urgent matters, calling or texting (702) 500-1955 is the fastest way to reach me.",
-                },
-                {
-                  q: "Do you charge for consultations?",
-                  a: "No. Initial consultations are always free and without obligation. Whether you're ready to move forward or just exploring your options, there's never any pressure.",
-                },
-              ].map((faq, index) => (
-                <div key={index} className="bg-slate-50 rounded-lg p-6">
-                  <h3 className="font-bold text-slate-900 mb-2">{faq.q}</h3>
-                  <p className="text-slate-600">{faq.a}</p>
-                </div>
-              ))}
-            </div>
-          </section>
-        </div>
-
-        {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
         </div>
       </main>
-
       <Footer />
     </>
   );

@@ -2,19 +2,37 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  /* Obsidian & Canyon Copper — luxury Madeira Canyon brand */
+  --mc-ink: #141210;
+  --mc-ink-muted: #5c564e;
+  --mc-paper: #f3f0ea;
+  --mc-stone: #a39a8c;
+  --mc-copper: #c4874a;
+  --mc-champagne: #e8d5b5;
+  --mc-slate: #2a2622;
+}
+
 @layer base {
-  a,
+  a {
+    @apply text-[var(--mc-copper)] underline-offset-2 transition;
+  }
+
+  a:hover {
+    @apply underline;
+  }
+
+  a:focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-[var(--mc-copper)];
+  }
+
   button {
     @apply transition;
   }
 
-  a {
-    @apply text-emerald-500 underline hover:bg-emerald-100
-        outline-0 focus:ring-2 focus:ring-offset-1 focus:ring-emerald-500;
-  }
-
   ::selection {
-    @apply bg-emerald-200 text-emerald-950;
+    background: color-mix(in srgb, var(--mc-copper) 35%, white);
+    color: var(--mc-ink);
   }
 
   label,
@@ -33,27 +51,66 @@
   p {
     @apply text-pretty;
   }
+
+  body {
+    color: var(--mc-ink);
+    background: var(--mc-paper);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display), ui-serif, Georgia, serif;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroDrift {
+  from {
+    transform: scale(1.05) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.12) translate3d(-1.5%, -1%, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-safe\:animate-\[fadeUp_0\.8s_ease-out\],
+  .motion-safe\:animate-\[fadeUp_0\.9s_ease-out\],
+  .motion-safe\:animate-\[fadeUp_1s_ease-out\],
+  .motion-safe\:animate-\[fadeUp_1\.1s_ease-out\],
+  .motion-safe\:animate-\[fadeUp_1\.2s_ease-out\],
+  .motion-safe\:animate-\[heroDrift_28s_ease-in-out_infinite_alternate\] {
+    animation: none !important;
+  }
 }
 
 /* ===== RealScout Widget Styling ===== */
 
-/* RealScout Simple Search - Desktop */
 realscout-simple-search {
   --rs-ss-font-primary-color: #1e293b;
   --rs-ss-searchbar-border-color: #e2e8f0;
   --rs-ss-box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
   --rs-ss-widget-width: 600px !important;
-  --rs-ss-border-radius: 9999px;
+  --rs-ss-border-radius: 2px;
   --rs-ss-background-color: rgba(255, 255, 255, 0.95);
 }
 
-/* RealScout Office Listings */
 realscout-office-listings {
-  --rs-listing-divider-color: #2563eb;
+  --rs-listing-divider-color: #c4874a;
   width: 100%;
 }
 
-/* RealScout container wrapper */
 .realscout-wrapper {
   display: flex;
   justify-content: center;
@@ -62,7 +119,6 @@ realscout-office-listings {
   padding: 0 1rem;
 }
 
-/* Mobile Responsive: Tablet */
 @media (max-width: 768px) {
   realscout-simple-search {
     --rs-ss-widget-width: 100% !important;
@@ -74,14 +130,8 @@ realscout-office-listings {
   }
 }
 
-/* Mobile Responsive: Phone */
 @media (max-width: 480px) {
   realscout-simple-search {
     --rs-ss-widget-width: 100% !important;
-    max-width: 100%;
-  }
-
-  .realscout-wrapper {
-    padding: 0 1rem;
   }
 }

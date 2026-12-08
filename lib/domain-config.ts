@@ -1274,26 +1274,27 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     neighborhood: "Madeira Canyon",
     tagline: "Madeira Canyon | Homes by Dr Jan Duffy",
     description:
-      "Buy or sell Madeira Canyon and Club Madeira homes in Henderson, NV. Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas. Suite A, 2721 Bonaparte Ln, 89044.",
-    heroHeadline: "Madeira Canyon | Homes by Dr Jan Duffy",
+      "Luxury Madeira Canyon Homes for sale and sold — Club Madeira, Videiras, and open Madeira. Buy or sell with Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
+    heroHeadline: "Madeira Canyon Homes",
     heroSubheadline:
-      "Club Madeira and Madeira Canyon homes in Henderson — clear local guidance from Dr. Jan Duffy. Looking for Madeira Canyon Homes? Start by searching homes for sale with her below.",
+      "Exclusive buy-and-sell representation for Madeira Canyon and Club Madeira — village-level pricing, HOA clarity, and showings that start on Bonaparte Lane.",
     keywords: [
       "Madeira Canyon Homes",
-      "Club Madeira HOA",
-      "Club Madeira Henderson",
-      "Madeira Canyon homes",
-      "Madeira Canyon Henderson",
       "Madeira Canyon Homes for Sale",
+      "Buy Madeira Canyon home",
+      "Sell Madeira Canyon home",
+      "Club Madeira homes",
+      "Club Madeira Henderson",
+      "Videiras Henderson",
+      "Madeira Canyon realtor",
       "Homes by Dr Jan Duffy",
-      "Henderson NV real estate",
     ],
     pageType: "community",
     realscoutAgentId: REALSCOUT_AGENT_ID,
-    ctaBadge: "Madeira Canyon Expert",
-    ctaHeadline: "Find Your Madeira Canyon Home",
+    ctaBadge: "Madeira Canyon Specialist",
+    ctaHeadline: "Ready to buy or sell in Madeira Canyon?",
     ctaSubheadline:
-      "Call or text Dr. Jan at (702) 500-1955 — I answer my own phone.",
+      "Call Dr. Jan at (702) 500-1955 — Madeira Canyon Homes representation only.",
   },
 };
 
@@ -1321,6 +1322,24 @@ export const DEFAULT_CONFIG: DomainConfig = {
 };
 
 export function getDomainConfig(hostname: string): DomainConfig {
-  const clean = hostname.replace(/^www\./, "").toLowerCase();
-  return DOMAIN_CONFIGS[clean] ?? DEFAULT_CONFIG;
+  const clean = hostname
+    .replace(/^www\./, "")
+    .toLowerCase()
+    .split(":")[0]
+    .trim();
+
+  // This repo’s primary brand is Madeira Canyon Homes — use it for
+  // localhost, preview hosts, and any unknown host so we never fall back
+  // to valley-wide “Las Vegas Homes for Sale” copy on this site.
+  if (
+    !clean ||
+    clean === "localhost" ||
+    clean === "127.0.0.1" ||
+    clean.endsWith(".vercel.app") ||
+    clean.endsWith(".local")
+  ) {
+    return DOMAIN_CONFIGS["madeiracanyonhomes.com"];
+  }
+
+  return DOMAIN_CONFIGS[clean] ?? DOMAIN_CONFIGS["madeiracanyonhomes.com"];
 }

@@ -1,70 +1,82 @@
-import { Shield, TrendingUp, Users, Award, Clock, Home } from "lucide-react";
+import {
+  MapPin,
+  FileText,
+  Home,
+  KeyRound,
+  BarChart3,
+  Shield,
+} from "lucide-react";
 
 const features = [
   {
-    icon: Shield,
-    title: "Trusted Expertise",
+    icon: MapPin,
+    title: "Madeira Canyon only",
     description:
-      "Licensed since 2008 · 35 years in Las Vegas with proven results across Las Vegas and Henderson.",
+      "Club Madeira, Videiras, Vareda, and open Madeira streets — village comps, not valley averages.",
   },
   {
-    icon: TrendingUp,
-    title: "Market Knowledge",
+    icon: BarChart3,
+    title: "Village-level CMA",
     description:
-      "Deep understanding of local market trends and neighborhood insights.",
+      "Price and buy against the right pocket of 89044. Elevation, view corridor, and updates drive value here.",
   },
   {
-    icon: Users,
-    title: "Personalized Service",
+    icon: FileText,
+    title: "HOA package clarity",
     description:
-      "Dedicated attention to every client with customized solutions.",
+      "Club Madeira and Madeira Canyon documents ordered early so escrow does not stall on rules or dues.",
   },
   {
-    icon: Award,
-    title: "Proven Results",
-    description: "500+ successful transactions and satisfied clients.",
-  },
-  {
-    icon: Clock,
-    title: "Responsive",
-    description: "Quick response times and seamless communication throughout.",
+    icon: KeyRound,
+    title: "Bonaparte Lane access",
+    description:
+      "Office at Suite A, 2721 Bonaparte Ln — showings and strategy meetings steps from Club Madeira.",
   },
   {
     icon: Home,
-    title: "Full Service",
-    description: "Complete support from search to closing and beyond.",
+    title: "Buy and sell under one roof",
+    description:
+      "Offer strategy, listing prep, and move-up timing for Madeira Canyon Homes clients who need both sides.",
+  },
+  {
+    icon: Shield,
+    title: "Licensed since 2008",
+    description:
+      "Dr. Jan Duffy, REALTOR® — BHHS Nevada Properties. $127M+ career volume with local Madeira focus.",
   },
 ];
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-16 md:py-24 bg-white">
-      <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
-            Why Choose Us
+    <section className="py-20 md:py-28 bg-[var(--mc-paper)]">
+      <div className="container mx-auto px-4 max-w-6xl">
+        <div className="max-w-3xl mb-14">
+          <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper)] mb-3 font-semibold">
+            Why Madeira Canyon Homes
+          </p>
+          <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4">
+            Hyperlocal representation for one community
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Experience the difference of working with a trusted real estate
-            professional
+          <p className="text-lg text-[var(--mc-ink-muted)]">
+            If you are buying or selling in Madeira Canyon, you need a realtor
+            who works this map daily — not a valley-wide desk.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-12">
           {features.map((feature) => {
             const Icon = feature.icon;
             return (
-              <div
-                key={feature.title}
-                className="flex flex-col items-center text-center p-6 rounded-lg hover:bg-slate-50 transition-colors"
-              >
-                <div className="bg-blue-100 rounded-full p-4 mb-4">
-                  <Icon className="h-8 w-8 text-blue-600" />
+              <div key={feature.title}>
+                <div className="mb-4 text-[var(--mc-copper)]">
+                  <Icon className="h-7 w-7" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 mb-2">
+                <h3 className="font-display text-xl text-[var(--mc-ink)] mb-2">
                   {feature.title}
                 </h3>
-                <p className="text-slate-600">{feature.description}</p>
+                <p className="text-[var(--mc-ink-muted)] text-sm leading-relaxed">
+                  {feature.description}
+                </p>
               </div>
             );
           })}

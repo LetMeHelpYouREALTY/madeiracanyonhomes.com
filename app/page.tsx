@@ -7,76 +7,38 @@ import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  Phone,
-  Home as HomeIcon,
-  TrendingUp,
-  Shield,
-  Users,
-} from "lucide-react";
-import { getPageDomainConfig } from "@/lib/get-domain-config";
+import { Phone, ArrowRight } from "lucide-react";
+import { getDomainConfig } from "@/lib/domain-config";
 import { madeiraCanyonHomeFaqs } from "@/lib/madeira-canyon-home-faqs";
 import { generateImageObjectSchema, getHero } from "@/lib/hero-images";
-import { siteConfig } from "@/lib/site-config";
+import { marketStats, siteConfig } from "@/lib/site-config";
 import CalendlyButton from "@/components/calendly/CalendlyButton";
 import RealScoutHeroSearch from "@/components/realscout/RealScoutHeroSearch";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 import { getDrJanPhotoUrl } from "@/lib/agent-photo";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 export const metadata: Metadata = {
+  title: "Madeira Canyon Homes for Sale | Luxury Realtor Dr. Jan Duffy",
+  description:
+    "Buy or sell Madeira Canyon Homes in Henderson, NV — Club Madeira, Videiras, and open Madeira. Luxury hyperlocal representation by Dr. Jan Duffy. Call (702) 500-1955.",
   alternates: {
     canonical: siteConfig.url,
   },
-};
-
-// Maps pageType → human-readable FAQ section title/subtitle
-const FAQ_SECTION_COPY: Record<string, { title: string; subtitle: string }> = {
-  community: {
-    title: "Community Real Estate FAQ",
-    subtitle: "Common questions from buyers and sellers in this neighborhood",
-  },
-  luxury: {
-    title: "Luxury Las Vegas Real Estate FAQ",
-    subtitle: "What high-end buyers and sellers ask Dr. Jan most",
-  },
-  "55plus": {
-    title: "55+ Community FAQ",
-    subtitle: "Everything active-adult buyers need to know before moving",
-  },
-  search: {
-    title: "Las Vegas Home Search FAQ",
-    subtitle: "Straight answers from a 30-year Las Vegas market expert",
-  },
-  lifestyle: {
-    title: "Moving to Las Vegas FAQ",
-    subtitle: "What relocating buyers ask Dr. Jan most often",
-  },
-  investment: {
-    title: "Las Vegas Investment Property FAQ",
-    subtitle: "Numbers, strategy, and market insight for investors",
-  },
+  keywords: siteConfig.keywords,
 };
 
 export default async function Home() {
-  const config = await getPageDomainConfig();
+  // This host is Madeira Canyon–only — never mix other DOMAIN_CONFIGS into the homepage.
+  const config = getDomainConfig("www.madeiracanyonhomes.com");
   const homeHero = getHero("madeiraCanyon");
-
-  // ── Domain-aware FAQs ────────────────────────────────────────────────────
+  const buyHero = getHero("madeiraCanyonBuy");
+  const sellHero = getHero("madeiraCanyonSell");
+  const clubHero = getHero("clubMadeiraClubhouse");
   const faqs = madeiraCanyonHomeFaqs;
-  const faqCopy =
-    FAQ_SECTION_COPY[config.pageType] ?? FAQ_SECTION_COPY["search"];
+  const mc = marketStats.madeiraCanyon;
+  const club = marketStats.clubMadeira;
 
-  // Personalise the FAQ title with the neighborhood name for community/55+ pages
-  const faqTitle =
-    config.pageType === "community" || config.pageType === "55plus"
-      ? `${config.neighborhood} FAQ`
-      : faqCopy.title;
-
-  // LocalBusiness / RealEstateAgent JSON-LD lives in root layout only.
-  // Do not emit a second agent node here — duplicate entities previously
-  // carried AggregateRating and triggered GSC "multiple aggregate ratings".
-
-  // ── Schema: FAQPage ──────────────────────────────────────────────────────
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -98,14 +60,14 @@ export default async function Home() {
       />
       <Navbar />
       <main>
-        {/* Domain-Aware full-bleed hero */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(generateImageObjectSchema(homeHero)),
           }}
         />
-        <section className="relative min-h-[70vh] md:min-h-[78vh] flex items-center overflow-hidden text-white pt-20">
+
+        <section className="relative min-h-[78vh] md:min-h-[88vh] flex items-end overflow-hidden text-white pt-20">
           <Image
             src={homeHero.src}
             alt={homeHero.alt}
@@ -113,84 +75,77 @@ export default async function Home() {
             fill
             priority
             fetchPriority="high"
-            quality={70}
-            className="object-cover object-center"
+            quality={72}
+            className="object-cover object-center scale-105 motion-safe:animate-[heroDrift_28s_ease-in-out_infinite_alternate]"
             sizes="100vw"
           />
           <div
-            className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/60 to-slate-900/40"
+            className="absolute inset-0 bg-gradient-to-t from-[var(--mc-ink)] via-[var(--mc-ink)]/70 to-[var(--mc-ink)]/25"
             aria-hidden="true"
           />
-          <div className="relative z-10 container mx-auto px-4 py-20 md:py-24 text-center">
-            {/* Headshot is not priority — LCP hero image must win bandwidth */}
-            <div className="mb-5 flex justify-center">
-              <Image
-                src={getDrJanPhotoUrl({ variant: "hero" })}
-                alt="Dr. Jan Duffy, REALTOR® — Madeira Canyon | Homes by Dr Jan Duffy"
-                width={168}
-                height={168}
-                className="h-28 w-28 md:h-36 md:w-36 lg:h-40 lg:w-40 rounded-md object-cover shadow-lg shadow-black/40"
-                sizes="(max-width: 768px) 112px, (max-width: 1024px) 144px, 160px"
-              />
-            </div>
-            <p className="text-sm md:text-base font-semibold tracking-wide text-sky-200 mb-3">
-              {siteConfig.brandLine}
-            </p>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-5 leading-tight">
-              {config.heroHeadline}
-            </h1>
-            <p className="text-xl md:text-2xl text-white mb-8 max-w-3xl mx-auto">
-              {config.heroSubheadline}
-            </p>
+          <div className="relative z-10 w-full px-4 pb-16 md:pb-24 pt-28">
+            <div className="container mx-auto max-w-5xl">
+              <div className="mb-6 flex items-center gap-4 motion-safe:animate-[fadeUp_0.8s_ease-out]">
+                <Image
+                  src={getDrJanPhotoUrl({ variant: "hero" })}
+                  alt="Dr. Jan Duffy, REALTOR® — Madeira Canyon | Homes by Dr Jan Duffy"
+                  width={88}
+                  height={88}
+                  className="h-16 w-16 md:h-20 md:w-20 rounded-sm object-cover ring-1 ring-white/30"
+                  sizes="80px"
+                />
+                <div>
+                  <p className="font-display text-lg md:text-xl tracking-wide text-[var(--mc-champagne)]">
+                    {siteConfig.brandLine}
+                  </p>
+                  <p className="text-sm text-white/70">
+                    Suite A, 2721 Bonaparte Ln · Henderson, NV 89044
+                  </p>
+                </div>
+              </div>
 
-            <div className="mb-8 flex justify-center">
-              <RealScoutHeroSearch agentEncodedId={config.realscoutAgentId} />
-            </div>
+              <h1 className="font-display text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.05] mb-5 max-w-4xl motion-safe:animate-[fadeUp_0.9s_ease-out]">
+                {config.heroHeadline}
+              </h1>
+              <p className="text-lg md:text-xl text-white/85 mb-8 max-w-2xl leading-relaxed motion-safe:animate-[fadeUp_1s_ease-out]">
+                {config.heroSubheadline}
+              </p>
 
-            <div className="flex flex-col sm:flex-row gap-3 justify-center items-center">
-              <a
-                href={REALSCOUT_SEARCH_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center bg-white text-slate-900 px-7 py-3.5 font-bold hover:bg-blue-50 transition-colors"
-              >
-                Search Homes for Sale
-              </a>
-              <a
-                href="tel:+17025001955"
-                className="inline-flex items-center border border-white/80 text-white px-7 py-3.5 font-bold hover:bg-white/10 transition-colors"
-              >
-                <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
-                Call (702) 500-1955
-              </a>
+              <div className="mb-8 max-w-xl motion-safe:animate-[fadeUp_1.1s_ease-out]">
+                <RealScoutHeroSearch agentEncodedId={config.realscoutAgentId} />
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center motion-safe:animate-[fadeUp_1.2s_ease-out]">
+                <a
+                  href={REALSCOUT_SEARCH_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center bg-[var(--mc-copper)] text-[var(--mc-ink)] px-7 py-3.5 font-semibold tracking-wide hover:bg-[var(--mc-champagne)] transition-colors no-underline"
+                >
+                  Search Madeira Canyon Homes
+                </a>
+                <a
+                  href="tel:+17025001955"
+                  className="inline-flex items-center justify-center border border-white/50 text-white px-7 py-3.5 font-semibold hover:bg-white/10 transition-colors no-underline"
+                >
+                  <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
+                  Call (702) 500-1955
+                </a>
+              </div>
             </div>
           </div>
         </section>
-        {/* Author credit below hero (not overlaid) — matches PageHero pattern */}
-        <div className="bg-slate-950 text-slate-400 text-xs px-4 py-2">
-          <div className="container mx-auto max-w-4xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-            {homeHero.caption && <p className="sr-only">{homeHero.caption}</p>}
+
+        <div className="bg-[var(--mc-ink)] text-[var(--mc-stone)] text-xs px-4 py-2">
+          <div className="container mx-auto max-w-5xl">
             <p>
-              Photo by{" "}
-              {homeHero.authorUrl ? (
-                <a
-                  href={homeHero.authorUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-300 hover:text-white underline-offset-2 hover:underline"
-                >
-                  {homeHero.author}
-                </a>
-              ) : (
-                <span className="text-slate-300">{homeHero.author}</span>
-              )}
-              {homeHero.license ? ` · ${homeHero.license}` : ""}
-              {" · "}
+              Illustrative brand imagery inspired by Madeira Canyon luxury
+              living ·{" "}
               <Link
                 href="/photo-credits"
-                className="text-slate-300 hover:text-white underline-offset-2 hover:underline"
+                className="text-[var(--mc-champagne)] hover:text-white no-underline"
               >
-                All credits
+                Credits
               </Link>
             </p>
           </div>
@@ -198,128 +153,214 @@ export default async function Home() {
 
         <RealScoutListings />
 
-        {/* Value Proposition */}
-        <section className="py-16 md:py-20 bg-white">
-          <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
-                Why Work With Dr. Jan Duffy?
-              </h2>
-              <p className="text-lg text-slate-600">
-                A Las Vegas REALTOR®, licensed since 2008 · 35 years in Las
-                Vegas.
-              </p>
-            </div>
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
-              {[
-                {
-                  icon: Shield,
-                  title: "Licensed Since 2008",
-                  desc: "35 years in Las Vegas — unmatched integrity and experience",
-                },
-                {
-                  icon: Users,
-                  title: "Referral Network",
-                  desc: "Nationwide referral network for seamless moves to or from any market",
-                },
-                {
-                  icon: TrendingUp,
-                  title: "$127M+ Sold",
-                  desc: "Proven results across every Las Vegas neighborhood",
-                },
-                {
-                  icon: HomeIcon,
-                  title: "Full Service",
-                  desc: "Buying, selling, 55+, luxury, investment — one expert handles it all",
-                },
-              ].map(({ icon: Icon, title, desc }) => (
-                <div key={title} className="text-center p-6">
-                  <div className="bg-blue-100 rounded-full p-4 w-16 h-16 mx-auto mb-4 flex items-center justify-center">
-                    <Icon className="h-8 w-8 text-blue-600" />
-                  </div>
-                  <h3 className="font-bold text-lg mb-2">{title}</h3>
-                  <p className="text-slate-600 text-sm">{desc}</p>
+        <section className="bg-[var(--mc-paper)] py-20 md:py-28">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper)] mb-3 font-semibold">
+              Madeira Canyon realtor services
+            </p>
+            <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4 max-w-3xl">
+              Everything you need to buy or sell a home in Madeira Canyon
+            </h2>
+            <p className="text-lg text-[var(--mc-ink-muted)] mb-14 max-w-2xl">
+              Village-level CMAs, Club Madeira HOA packages, Videiras comps, and
+              offer strategy — not a valley-wide generic listing pitch.
+            </p>
+
+            <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
+              <article className="group">
+                <div className="relative aspect-[16/10] overflow-hidden mb-6">
+                  <Image
+                    src={buyHero.src}
+                    alt={buyHero.alt}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
                 </div>
-              ))}
+                <h3 className="font-display text-2xl md:text-3xl text-[var(--mc-ink)] mb-3">
+                  Buy a home in Madeira Canyon
+                </h3>
+                <p className="text-[var(--mc-ink-muted)] mb-5 leading-relaxed">
+                  Tour Club Madeira, Videiras, and open Madeira streets with
+                  elevation, square footage, and HOA rules matched before you
+                  write. Pre-approval, private showings, and offer timing for
+                  ZIP 89044.
+                </p>
+                <Link
+                  href="/buyers"
+                  className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-ink)]"
+                >
+                  Madeira Canyon buyer guide
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </article>
+
+              <article className="group">
+                <div className="relative aspect-[16/10] overflow-hidden mb-6">
+                  <Image
+                    src={sellHero.src}
+                    alt={sellHero.alt}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                  />
+                </div>
+                <h3 className="font-display text-2xl md:text-3xl text-[var(--mc-ink)] mb-3">
+                  Sell your Madeira Canyon home
+                </h3>
+                <p className="text-[var(--mc-ink-muted)] mb-5 leading-relaxed">
+                  Price against your village solds — not a Henderson average.
+                  Staging for patio and view corridors, early HOA packages, and
+                  MLS marketing that reaches Madeira Canyon shoppers first.
+                </p>
+                <Link
+                  href="/sellers"
+                  className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-ink)]"
+                >
+                  Madeira Canyon seller guide
+                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </article>
             </div>
           </div>
         </section>
 
-        {/* Market Stats */}
-        <section className="py-16 bg-slate-900 text-white">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-10">
-              <h2 className="text-3xl font-bold mb-3">
-                {config.neighborhood} Real Estate Market
-              </h2>
-              <p className="text-slate-400">Current data — updated regularly</p>
+        <section className="relative py-24 md:py-32 text-white overflow-hidden">
+          <Image
+            src={clubHero.src}
+            alt={clubHero.alt}
+            fill
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div
+            className="absolute inset-0 bg-[var(--mc-ink)]/75"
+            aria-hidden="true"
+          />
+          <div className="relative z-10 container mx-auto px-4 max-w-4xl">
+            <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-champagne)] mb-3 font-semibold">
+              Club Madeira Homes
+            </p>
+            <h2 className="font-display text-4xl md:text-5xl mb-5">
+              The Club at Madeira Canyon — gated resort living inside Madeira
+            </h2>
+            <p className="text-lg text-white/85 mb-8 max-w-2xl leading-relaxed">
+              Guard-gated village of roughly 546 homes with clubhouse, pool, and
+              valley night views. Public Q2 2026 summaries show Club Madeira
+              medians near {club.medianPriceFormatted} with typical marketing
+              near {club.daysOnMarket} days — confirm every address with a live
+              CMA.
+            </p>
+            <div className="flex flex-wrap gap-4">
+              <Link
+                href="/neighborhoods/club-madeira"
+                className="inline-flex items-center bg-white text-[var(--mc-ink)] px-6 py-3 font-semibold no-underline hover:bg-[var(--mc-champagne)] transition-colors"
+              >
+                Club Madeira homes guide
+              </Link>
+              <Link
+                href="/guides/club-madeira-hoa"
+                className="inline-flex items-center border border-white/40 px-6 py-3 font-semibold no-underline hover:bg-white/10 transition-colors"
+              >
+                Club Madeira HOA FAQ
+              </Link>
             </div>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+          </div>
+        </section>
+
+        <section className="py-20 md:py-24 bg-[var(--mc-ink)] text-white">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="font-display text-3xl md:text-4xl mb-3 text-center">
+              Madeira Canyon real estate market snapshot
+            </h2>
+            <p className="text-center text-white/60 mb-12 text-sm">
+              Public summaries · {marketStats.lastUpdated} · verify before offer
+            </p>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {[
-                { value: "$450K", label: "Median Price", sub: "+4.2% YoY" },
-                { value: "28", label: "Avg Days on Market", sub: "" },
-                { value: "4,850", label: "Active Listings", sub: "" },
-                { value: "2.1", label: "Months Inventory", sub: "" },
+                {
+                  value: mc.medianPriceFormatted,
+                  label: "Madeira median sale",
+                  sub: mc.yearOverYearChange + " YoY",
+                },
+                {
+                  value: String(mc.daysOnMarket),
+                  label: "Typical days on market",
+                  sub: "Neighborhood average",
+                },
+                {
+                  value: club.medianPriceFormatted,
+                  label: "Club Madeira median",
+                  sub: club.priceBand,
+                },
+                {
+                  value: `$${mc.pricePerSqFt}`,
+                  label: "Approx. $/sq ft",
+                  sub: "Public summaries",
+                },
               ].map(({ value, label, sub }) => (
                 <div key={label} className="text-center">
-                  <div className="text-4xl font-bold text-blue-400 mb-1">
+                  <div className="font-display text-3xl md:text-4xl text-[var(--mc-champagne)] mb-2">
                     {value}
                   </div>
-                  <div className="text-slate-300 text-sm">{label}</div>
-                  {sub && (
-                    <div className="text-green-400 text-xs mt-1">{sub}</div>
-                  )}
+                  <div className="text-sm text-white/80">{label}</div>
+                  <div className="text-xs text-white/50 mt-1">{sub}</div>
                 </div>
               ))}
             </div>
-            <div className="text-center mt-8">
+            <div className="text-center mt-10">
               <Link
-                href="/market-report"
-                className="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md font-semibold transition-colors"
+                href="/home-valuation"
+                className="inline-flex items-center gap-2 text-[var(--mc-copper)] font-semibold no-underline hover:text-[var(--mc-champagne)]"
               >
-                Full Market Report
+                Request a Madeira Canyon CMA
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </div>
         </section>
 
         <WhyChooseUs />
-        <ReviewsSection />
+        <ReviewsSection
+          title="What Madeira Canyon clients say"
+          subtitle="Real feedback from buyers and sellers who worked Madeira Canyon and Club Madeira with Dr. Jan Duffy"
+        />
 
-        {/* Domain-Aware FAQ with FAQPage schema already injected above */}
-        <FAQSection faqs={faqs} title={faqTitle} subtitle={faqCopy.subtitle} />
+        <FAQSection
+          faqs={faqs}
+          title="Madeira Canyon Homes FAQ"
+          subtitle="Straight answers on villages, gates, parks, and how to buy or sell in ZIP 89044"
+        />
 
-        {/* Domain-Specific CTA */}
-        <section className="py-16 md:py-20 bg-blue-600 text-white">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/" title="Madeira Canyon hub links" />
+        </div>
+
+        <section className="py-20 md:py-24 bg-[var(--mc-copper)] text-[var(--mc-ink)]">
+          <div className="container mx-auto px-4 text-center max-w-3xl">
+            <h2 className="font-display text-3xl md:text-5xl mb-4">
               {config.ctaHeadline}
             </h2>
-            <p className="text-xl text-white mb-8 max-w-2xl mx-auto">
+            <p className="text-lg mb-8 text-[var(--mc-ink)]/80">
               {config.ctaSubheadline}
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-3 justify-center">
               <a
                 href="tel:+17025001955"
-                className="inline-flex items-center justify-center bg-white text-blue-600 px-8 py-4 rounded-md font-bold text-lg hover:bg-blue-50 transition-colors"
+                className="inline-flex items-center justify-center bg-[var(--mc-ink)] text-white px-8 py-4 font-semibold no-underline hover:bg-black transition-colors"
               >
-                <Phone className="h-5 w-5 mr-2" />
+                <Phone className="h-5 w-5 mr-2" aria-hidden="true" />
                 Call (702) 500-1955
               </a>
               <CalendlyButton
-                url="appointment"
-                text="Schedule consultation"
-                className="inline-block bg-blue-700 hover:bg-blue-800 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors"
-              />
-              <CalendlyButton
                 url="showing"
-                text="Book a showing"
-                className="inline-block bg-slate-800 hover:bg-slate-700 text-white px-8 py-4 rounded-md font-bold text-lg transition-colors"
+                text="Book a Madeira Canyon showing"
+                className="inline-block bg-white text-[var(--mc-ink)] px-8 py-4 font-semibold transition-colors hover:bg-[var(--mc-champagne)]"
               />
             </div>
-            <p className="mt-6 text-white text-sm">
-              Dr. Jan Duffy, REALTOR® | Licensed since 2008 · 35 years in Las
-              Vegas
+            <p className="mt-6 text-sm text-[var(--mc-ink)]/70">
+              Dr. Jan Duffy, REALTOR® · Madeira Canyon | Homes by Dr Jan Duffy
+              · Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
             </p>
           </div>
         </section>

@@ -186,11 +186,11 @@ export default function PhotoCreditsPage() {
               Brand image license
             </h2>
             <p className="text-sm text-slate-700 leading-relaxed mb-3">
-              Site-original photography credited to Madeira Canyon | Homes by Dr
-              Jan Duffy is all rights reserved. Images may be viewed on this
-              website for marketing Madeira Canyon and Club Madeira real estate
-              services. Republication, redistribution, or commercial reuse
-              requires written permission.
+              Site-original and Madeira Canyon–inspired brand photography
+              credited to Madeira Canyon | Homes by Dr Jan Duffy is all rights
+              reserved. Images may be viewed on this website for marketing
+              Madeira Canyon and Club Madeira real estate services.
+              Republication or commercial reuse requires written permission.
             </p>
             <p className="text-sm text-slate-600">
               Licensing inquiries:{" "}

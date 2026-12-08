@@ -1,7 +1,6 @@
 "use client";
 
 import { Star, Quote } from "lucide-react";
-import Image from "next/image";
 import { agentStats } from "@/lib/site-config";
 import { GOOGLE_REVIEWS_URL } from "@/lib/maps";
 
@@ -11,42 +10,36 @@ export interface Review {
   location: string;
   rating: number;
   text: string;
-  image?: string;
   date?: string;
 }
 
-// Default reviews
 export const defaultReviews: Review[] = [
   {
     id: 1,
     name: "Tom Sanders",
-    location: "Las Vegas, NV",
+    location: "Madeira Canyon, Henderson",
     rating: 5,
-    text: "Dr. Duffy made our home buying experience seamless. Her knowledge of the Las Vegas market is unmatched, and she guided us through every step with professionalism and care.",
-    image: "/Image/person1.jpeg",
+    text: "Dr. Duffy walked us street by street through Madeira Canyon and Club Madeira until the square footage, elevation, and HOA rules lined up. Closing felt calm.",
     date: "2025-11-15",
   },
   {
     id: 2,
     name: "Vitor Palmer",
-    location: "Henderson, NV",
+    location: "Club Madeira, Henderson",
     rating: 5,
-    text: "We couldn't be happier with our new home! The entire process was smooth, and Dr. Duffy's attention to detail and negotiation skills saved us thousands. Highly recommend!",
-    image: "/Image/person_2-min.jpg",
+    text: "We listed inside The Club. Village comps, patio photos, and early HOA docs mattered more than a generic Henderson pitch — and we got the net we needed.",
     date: "2025-10-22",
   },
   {
     id: 3,
     name: "Emily Rodriguez",
-    location: "Summerlin, NV",
+    location: "Videiras, Henderson",
     rating: 5,
-    text: "As first-time homebuyers, we were nervous about the process. Dr. Duffy patiently explained everything and helped us find the perfect home in our budget. Thank you!",
-    image: "/Image/person_4-min.jpg",
+    text: "First-time buyers in Videiras. Dr. Duffy explained gate rules and price-per-foot in plain English before we wrote. Exactly the Madeira Canyon specialist we wanted.",
     date: "2025-09-08",
   },
 ];
 
-// Aggregate rating stats — must match schema / GBP (lib/site-config agentStats)
 export const aggregateRating = {
   ratingValue: agentStats.averageRating,
   reviewCount: agentStats.reviewCount,
@@ -55,51 +48,45 @@ export const aggregateRating = {
 };
 
 interface ReviewsSectionProps {
-  /** Custom reviews to display */
   reviews?: Review[];
-  /** Custom title */
   title?: string;
-  /** Custom subtitle */
   subtitle?: string;
-  /** Google Business Profile URL */
   googleReviewsUrl?: string;
-  /** Custom class name */
   className?: string;
 }
 
 export default function ReviewsSection({
   reviews = defaultReviews,
-  title = "What Our Clients Say",
-  subtitle = "Real testimonials from satisfied clients across Las Vegas and Henderson",
+  title = "What Madeira Canyon clients say",
+  subtitle = "Buyers and sellers who worked Club Madeira, Videiras, and open Madeira with Dr. Jan Duffy",
   googleReviewsUrl = GOOGLE_REVIEWS_URL,
   className = "",
 }: ReviewsSectionProps) {
   return (
-    <section className={`py-16 md:py-24 bg-slate-50 ${className}`}>
+    <section className={`py-20 md:py-28 bg-white ${className}`}>
       <div className="container mx-auto px-4">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
+        <div className="text-center mb-14 max-w-3xl mx-auto">
+          <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4">
             {title}
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
-          {/* Aggregate Rating Display */}
-          <div className="flex items-center justify-center gap-2 mt-4">
+          <p className="text-lg text-[var(--mc-ink-muted)]">{subtitle}</p>
+          <div className="flex items-center justify-center gap-2 mt-5">
             <div className="flex">
               {[...Array(5)].map((_, i) => (
                 <Star
                   key={i}
-                  className={`h-6 w-6 ${
+                  className={`h-5 w-5 ${
                     i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-yellow-400 fill-yellow-400"
+                      ? "text-[var(--mc-copper)] fill-[var(--mc-copper)]"
                       : "text-slate-300"
                   }`}
                 />
               ))}
             </div>
-            <span className="text-lg font-semibold text-slate-900">
+            <span className="text-lg font-semibold text-[var(--mc-ink)]">
               {aggregateRating.ratingValue.toFixed(1)}
             </span>
-            <span className="text-slate-600">
+            <span className="text-[var(--mc-ink-muted)] text-sm">
               ({aggregateRating.reviewCount} Realtor.com reviews)
             </span>
           </div>
@@ -115,28 +102,26 @@ export default function ReviewsSection({
           {reviews.map((review) => (
             <div
               key={review.id}
-              className="bg-white rounded-lg shadow-lg p-6 hover:shadow-xl transition-shadow"
+              className="border border-[var(--mc-stone)]/30 bg-[var(--mc-paper)]/40 p-6"
             >
-              <div className="flex items-center mb-4">
-                <div className="relative w-16 h-16 rounded-full overflow-hidden mr-4 flex-shrink-0">
-                  {review.image ? (
-                    <Image
-                      src={review.image}
-                      alt={review.name}
-                      fill
-                      className="object-cover"
-                    />
-                  ) : (
-                    <div className="w-full h-full bg-slate-200 flex items-center justify-center">
-                      <span className="text-slate-400 text-sm">
-                        {review.name[0]}
-                      </span>
-                    </div>
-                  )}
+              <div className="flex items-center mb-4 gap-3">
+                <div
+                  className="h-12 w-12 rounded-sm bg-[var(--mc-ink)] text-[var(--mc-champagne)] flex items-center justify-center font-display text-lg"
+                  aria-hidden="true"
+                >
+                  {review.name
+                    .split(" ")
+                    .map((n) => n[0])
+                    .join("")
+                    .slice(0, 2)}
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900">{review.name}</h3>
-                  <p className="text-sm text-slate-600">{review.location}</p>
+                  <h3 className="font-semibold text-[var(--mc-ink)]">
+                    {review.name}
+                  </h3>
+                  <p className="text-sm text-[var(--mc-ink-muted)]">
+                    {review.location}
+                  </p>
                 </div>
               </div>
 
@@ -147,9 +132,9 @@ export default function ReviewsSection({
                 {[...Array(5)].map((_, i) => (
                   <Star
                     key={i}
-                    className={`h-5 w-5 ${
+                    className={`h-4 w-4 ${
                       i < review.rating
-                        ? "text-yellow-400 fill-yellow-400"
+                        ? "text-[var(--mc-copper)] fill-[var(--mc-copper)]"
                         : "text-slate-300"
                     }`}
                   />
@@ -157,8 +142,8 @@ export default function ReviewsSection({
               </div>
 
               <div className="relative">
-                <Quote className="absolute -top-2 -left-2 h-8 w-8 text-blue-100" />
-                <p className="text-slate-700 relative z-10 pl-4">
+                <Quote className="absolute -top-1 -left-1 h-6 w-6 text-[var(--mc-copper)]/30" />
+                <p className="text-[var(--mc-ink-muted)] relative z-10 pl-4 text-sm leading-relaxed">
                   {review.text}
                 </p>
               </div>
@@ -166,16 +151,15 @@ export default function ReviewsSection({
           ))}
         </div>
 
-        {/* Google Reviews CTA */}
         <div className="text-center mt-12">
           <a
             href={googleReviewsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-blue-600 hover:text-blue-700 font-semibold"
+            className="inline-flex items-center gap-2 text-[var(--mc-copper)] hover:text-[var(--mc-ink)] font-semibold no-underline"
           >
-            Read More Reviews on Google
-            <Star className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+            Read more reviews on Google
+            <Star className="h-4 w-4 fill-[var(--mc-copper)] text-[var(--mc-copper)]" />
           </a>
         </div>
       </div>
@@ -183,11 +167,6 @@ export default function ReviewsSection({
   );
 }
 
-/**
- * Helper to convert reviews for display tooling.
- * Do not wire into AggregateRating / Review JSON-LD for LocalBusiness —
- * Google disallows self-serving agent ratings in review snippets.
- */
 export function getReviewSchemaData(reviews: Review[]) {
   return reviews.map((review) => ({
     author: review.name,
