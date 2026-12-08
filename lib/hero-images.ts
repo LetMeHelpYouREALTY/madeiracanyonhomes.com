@@ -98,7 +98,7 @@ export const heroImages = {
     src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
     alt: "Henderson Nevada real estate — Madeira Canyon area home exterior for sale",
     caption:
-      "Henderson homes with Dr. Jan Duffy — Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+      "Henderson homes with Dr. Jan Duffy — Madeira Canyon, Henderson, NV",
     width: 2070,
     height: 1380,
   },
@@ -209,7 +209,7 @@ export const heroImages = {
   contact: {
     src: `${H}/madeira-canyon-realtor-consultation-hero.jpg`,
     alt: "Contact Madeira Canyon realtor Dr. Jan Duffy — luxury consultation desk with canyon views in Henderson NV 89044",
-    caption: "Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · (702) 500-1955",
+    caption: "Madeira Canyon, Henderson, NV · (702) 500-1955",
     width: 1280,
     height: 720,
   },

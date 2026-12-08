@@ -28,9 +28,9 @@ const features = [
   },
   {
     icon: KeyRound,
-    title: "Bonaparte Lane access",
+    title: "Same-day Madeira tours",
     description:
-      "Office at Suite A, 2721 Bonaparte Ln — showings and strategy meetings steps from Club Madeira.",
+      "Showings and strategy meetings that start inside the Madeira Canyon footprint — not across the valley.",
   },
   {
     icon: Home,
@@ -40,9 +40,9 @@ const features = [
   },
   {
     icon: Shield,
-    title: "Licensed since 2008",
+    title: "Career depth in Henderson",
     description:
-      "Dr. Jan Duffy, REALTOR® — BHHS Nevada Properties. $127M+ career volume with local Madeira focus.",
+      "Dr. Jan Duffy, REALTOR® — $127M+ career volume with a local Madeira Canyon focus.",
   },
 ];
 

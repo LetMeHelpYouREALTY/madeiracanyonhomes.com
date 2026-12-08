@@ -33,7 +33,7 @@ const faqCategories = [
     faqs: [
       {
         q: "Why choose Dr. Jan Duffy for Madeira Canyon?",
-        a: "Dr. Jan Duffy focuses this brand exclusively on Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira — from Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Licensed since 2008 with deep Henderson transaction experience.",
+        a: "Dr. Jan Duffy focuses this brand exclusively on Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira. Licensed since 2008 with deep Henderson transaction experience.",
       },
       {
         q: "What areas does this site cover?",

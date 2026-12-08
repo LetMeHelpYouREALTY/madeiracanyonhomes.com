@@ -9,7 +9,6 @@ import {
   Home,
   TrendingUp,
   CheckCircle,
-  MapPin,
   Star,
   Clock,
   ArrowRight,
@@ -22,7 +21,7 @@ import { getDrJanPhotoAbsoluteUrl, getDrJanPhotoUrl } from "@/lib/agent-photo";
 export const metadata: Metadata = {
   title: "About Dr. Jan Duffy | Madeira Canyon | Homes by Dr Jan Duffy",
   description:
-    "Meet Dr. Jan Duffy — Madeira Canyon | Homes by Dr Jan Duffy. Club Madeira & Madeira Canyon specialist (Madeira Canyon Homes), licensed since 2008 · 35 years in Las Vegas. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
+    "Meet Dr. Jan Duffy — Madeira Canyon | Homes by Dr Jan Duffy. Club Madeira & Madeira Canyon specialist (Madeira Canyon Homes), licensed since 2008 · 35 years in Las Vegas. Call (702) 500-1955.",
   keywords: [
     "Madeira Canyon Homes",
     "Dr. Jan Duffy",
@@ -155,24 +154,23 @@ export default function AboutPage() {
                   <p>
                     This brand is exclusively Madeira Canyon. If you are buying
                     or selling Club Madeira or open Madeira, you get
-                    village-level comps, HOA clarity, and tours that start from
-                    Bonaparte Lane — not a valley-wide feed.
+                    village-level comps, HOA clarity, and tours that start
+                    inside the community — not a valley-wide feed.
                   </p>
                   <p>
-                    Licensed since 2008 with 35 years in Las Vegas, I bring
-                    Berkshire Hathaway HomeServices Nevada Properties resources
-                    to one master plan: Madeira Canyon Homes. Club Madeira
-                    luxury, remodeled mid-villages, and relocators into 89044
-                    are the work.
+                    Licensed since 2008 with 35 years in Las Vegas, I focus
+                    brokerage resources on one master plan: Madeira Canyon
+                    Homes. Club Madeira luxury, remodeled mid-villages, and
+                    relocators into 89044 are the work.
                   </p>
                   <p>
                     You get honest pricing against same-pocket solds, discreet
-                    Club Madeira showings, and a single NAP on every page: Suite
-                    A, 2721 Bonaparte Ln, Henderson, NV 89044 · (702) 500-1955.
+                    Club Madeira showings, and a clear next step — call (702)
+                    500-1955 or book a tour.
                   </p>
                 </div>
 
-                {/* Contact Info */}
+                {/* Contact Info — street address lives in the site footer */}
                 <div className="bg-slate-50 rounded-lg p-6 mb-8">
                   <h3 className="font-bold text-slate-900 mb-4">
                     Contact Dr. Jan Duffy
@@ -192,14 +190,6 @@ export default function AboutPage() {
                       <Mail className="h-5 w-5 mr-3 text-blue-600" />
                       DrDuffy@MadeiraCanyonHomes.com
                     </a>
-                    <div className="flex items-start text-slate-700">
-                      <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />
-                      <address className="not-italic">
-                        Suite A, 2721 Bonaparte Ln
-                        <br />
-                        Henderson, NV 89044
-                      </address>
-                    </div>
                     <div className="flex items-center text-slate-700">
                       <Clock className="h-5 w-5 mr-3 text-blue-600" />
                       Mon-Fri 9am-6pm, Sat 10am-4pm, Sun by appointment

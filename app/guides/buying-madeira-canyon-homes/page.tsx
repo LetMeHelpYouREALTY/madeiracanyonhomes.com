@@ -70,7 +70,7 @@ export default function BuyingMadeiraCanyonGuidePage() {
         },
         {
           title: "Relocating from out of state",
-          body: "California and out-of-state buyers often start with Madeira Canyon Homes, then need help finding homes for sale and writing a strong offer. Virtual tours plus a two-day in-person tour from Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 keep the trip efficient.",
+          body: "California and out-of-state buyers often start with Madeira Canyon Homes, then need help finding homes for sale and writing a strong offer. Virtual tours plus a two-day in-person tour with a Madeira Canyon specialist keep the trip efficient.",
         },
       ]}
       faqs={[

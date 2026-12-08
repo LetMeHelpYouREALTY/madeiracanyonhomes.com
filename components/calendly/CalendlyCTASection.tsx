@@ -72,9 +72,6 @@ export default function CalendlyCTASection({
           </div>
         ) : null}
 
-        <p className="mt-6 text-center text-slate-400 text-xs">
-          Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
-        </p>
       </div>
     </section>
   );

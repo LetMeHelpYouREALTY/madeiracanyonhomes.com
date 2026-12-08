@@ -72,7 +72,7 @@ export default function MadeiraVsAnthemPage() {
         {
           question: "Where is your office?",
           answer:
-            "Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 — in the Madeira Canyon / Anthem area. Madeira Canyon | Homes by Dr Jan Duffy.",
+            "Madeira Canyon — in the Madeira Canyon / Anthem area. Madeira Canyon | Homes by Dr Jan Duffy.",
         },
       ]}
       relatedLinks={[

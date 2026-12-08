@@ -64,7 +64,7 @@ export default function SellingMadeiraCanyonGuidePage() {
       sections={[
         {
           title: "Net sheet before you pick a list price",
-          body: "Sellers often anchor to a neighbor’s ask. We start from your mortgage payoff, HOA transfer fees, concessions, and likely buyer credits so the list price supports the net you need at Suite A, 2721 Bonaparte Ln strategy meetings.",
+          body: "Sellers often anchor to a neighbor’s ask. We start from your mortgage payoff, HOA transfer fees, concessions, and likely buyer credits so the list price supports the net you need in strategy meetings.",
         },
         {
           title: "Club Madeira marketing angle",

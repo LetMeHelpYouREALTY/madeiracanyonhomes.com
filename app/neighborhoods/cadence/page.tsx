@@ -21,7 +21,7 @@ export default function CadencePage() {
       whyMadeira={[
         "Elevated Anthem Highlands setting with Madeira Canyon Park",
         "Club Madeira gated option inside the same master plan story",
-        "Office nearby on Bonaparte Lane for same-day Club Madeira tours",
+        "Office nearby in Madeira Canyon for same-day Club Madeira tours",
         "Dedicated compare: Madeira Canyon vs Cadence",
       ]}
       faqs={[

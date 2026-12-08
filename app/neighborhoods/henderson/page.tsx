@@ -21,7 +21,7 @@ export default function HendersonPage() {
       whyMadeira={[
         "Street-level expertise in one master-plan village, not 100+ Henderson HOAs",
         "Club Madeira luxury without diluting into unrelated zip codes",
-        "Office inside the footprint: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+        "Local office inside the Madeira Canyon footprint",
         "Buyer and seller guides written only for Madeira Canyon",
       ]}
       faqs={[

@@ -185,8 +185,8 @@ export default function SellersPage() {
             List with a Madeira Canyon specialist
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-8">
-            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 ·
-            DrDuffy@MadeiraCanyonHomes.com
+            Email DrDuffy@MadeiraCanyonHomes.com or call (702) 500-1955 for a
+            Madeira Canyon listing plan.
           </p>
           <a
             href="tel:+17025001955"

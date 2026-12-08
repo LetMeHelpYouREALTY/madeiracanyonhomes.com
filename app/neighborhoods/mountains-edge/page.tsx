@@ -21,7 +21,7 @@ export default function Page() {
       contrast="Mountain's Edge sits outside this site's exclusive Madeira Canyon focus. Use this page to decide whether Madeira Canyon Homes and Club Madeira in Henderson 89044 fit better — then tour with Dr. Jan Duffy."
       whyMadeira={[
         "Exclusive Madeira Canyon and Club Madeira representation",
-        "Village-level CMAs from Suite A, 2721 Bonaparte Ln",
+        "Village-level CMAs with a Madeira Canyon specialist",
         "Buyer and seller guides written only for ZIP 89044 Madeira",
         "Live listings scoped to Madeira Canyon Homes for Sale",
       ]}

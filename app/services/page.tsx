@@ -72,7 +72,7 @@ const services = [
     icon: Plane,
     title: "Relocate into Madeira Canyon",
     href: "/relocation",
-    body: "California and out-of-state buyers: schools, commute to the Strip/airport, and HOA rules before you tour from Bonaparte Lane.",
+    body: "California and out-of-state buyers: schools, commute to the Strip/airport, and HOA rules before you tour from Madeira Canyon.",
   },
 ];
 

@@ -64,7 +64,7 @@ export default function ClubMadeiraHoaGuidePage() {
         {
           question: "Who helps me interpret HOA documents?",
           answer:
-            "Your agent and, when needed, your title/escrow team and a Nevada real estate attorney. Dr. Jan Duffy flags deal-breaking clauses early. Office: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
+            "Your agent and, when needed, your title/escrow team and a Nevada real estate attorney. Dr. Jan Duffy flags deal-breaking clauses early. Local Madeira Canyon representation.",
         },
       ]}
       relatedLinks={[
