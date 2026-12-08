@@ -12,7 +12,7 @@ describe("generateImageObjectSchema", () => {
   });
 
   it("keeps Creative Commons license URLs for Wikimedia heroes", () => {
-    const schema = generateImageObjectSchema(getHero("clubMadeira"));
+    const schema = generateImageObjectSchema(getHero("skyline"));
 
     expect(schema.license).toMatch(/^https:\/\/creativecommons\.org\//);
     expect(isHttpUrl(schema.acquireLicensePage as string)).toBe(true);
