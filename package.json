@@ -84,8 +84,6 @@
     "typescript": "5.4.2",
     "vitest": "^4.0.18",
     "webpack-bundle-analyzer": "^4.10.2",
-    "wrangler": "^3.78.12",
-    "@vitest/coverage-v8": "4.0.18",
-    "@testing-library/dom": "^10.4.0"
+    "wrangler": "^3.78.12"
   }
 }

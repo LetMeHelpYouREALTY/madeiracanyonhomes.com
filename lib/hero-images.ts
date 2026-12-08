@@ -199,12 +199,12 @@ export const heroImages = {
     height: 720,
   },
   fiftyPlus: {
-    src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
-    alt: "Club Madeira clubhouse terrace — active adult and resort living in Madeira Canyon Henderson",
+    src: `${H}/active-adult-community-living-room-light.jpg`,
+    alt: "Active adult community living room — 55+ lifestyle compared with Madeira Canyon Homes",
     caption:
-      "Club Madeira and Madeira Canyon lifestyle — Homes by Dr Jan Duffy",
-    width: 1280,
-    height: 720,
+      "Comparing 55+ communities with Madeira Canyon and Club Madeira living",
+    width: 1920,
+    height: 1280,
   },
   contact: {
     src: `${H}/madeira-canyon-realtor-consultation-hero.jpg`,

@@ -8,7 +8,7 @@ import Footer from "@/components/layouts/Footer";
 import Image from "next/image";
 import Link from "next/link";
 import { Phone, ArrowRight } from "lucide-react";
-import { getPageDomainConfig } from "@/lib/get-domain-config";
+import { getDomainConfig } from "@/lib/domain-config";
 import { madeiraCanyonHomeFaqs } from "@/lib/madeira-canyon-home-faqs";
 import { generateImageObjectSchema, getHero } from "@/lib/hero-images";
 import { marketStats, siteConfig } from "@/lib/site-config";
@@ -29,7 +29,8 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const config = await getPageDomainConfig();
+  // This host is Madeira Canyon–only — never mix other DOMAIN_CONFIGS into the homepage.
+  const config = getDomainConfig("www.madeiracanyonhomes.com");
   const homeHero = getHero("madeiraCanyon");
   const buyHero = getHero("madeiraCanyonBuy");
   const sellHero = getHero("madeiraCanyonSell");

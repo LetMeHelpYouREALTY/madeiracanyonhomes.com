@@ -16,7 +16,7 @@ export default function FiftyPlusPage() {
       name="55+ Communities"
       slug="55-plus-communities"
       path="/55-plus-communities"
-      heroKey="fiftyPlus"
+      heroKey="clubMadeiraClubhouse"
       contrast="Sun City and Del Webb communities serve age-qualified buyers. Madeira Canyon Homes — including Club Madeira — are not marketed here as 55+ products; this page exists to route you into Madeira Canyon when Anthem Highlands elevation and Club amenities fit better."
       whyMadeira={[
         "Club Madeira resort clubhouse without requiring a 55+ deed restriction narrative on this brand",

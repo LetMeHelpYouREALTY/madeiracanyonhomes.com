@@ -14,7 +14,18 @@
 }
 
 @layer base {
-  a,
+  a {
+    @apply text-[var(--mc-copper)] underline-offset-2 transition;
+  }
+
+  a:hover {
+    @apply underline;
+  }
+
+  a:focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-[var(--mc-copper)];
+  }
+
   button {
     @apply transition;
   }
