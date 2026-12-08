@@ -109,10 +109,6 @@ export function ReviewSchema({
     text: string;
     date?: string;
   }>;
-  aggregateRating?: {
-    ratingValue: number;
-    reviewCount: number;
-  };
 }) {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",

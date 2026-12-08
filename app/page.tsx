@@ -68,36 +68,9 @@ export default async function Home() {
       ? `${config.neighborhood} FAQ`
       : faqCopy.title;
 
-  // ── Schema: RealEstateAgent ──────────────────────────────────────────────
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    name:
-      config.domain === "madeiracanyonhomes.com" || config.domain === "default"
-        ? "Madeira Canyon | Homes by Dr Jan Duffy"
-        : `Dr. Jan Duffy - ${config.neighborhood} Real Estate`,
-    alternateName: ["Madeira Canyon Homes", "MadeiraCanyonHomes.com", "Club Madeira Homes Henderson"],
-    url:
-      config.domain === "madeiracanyonhomes.com" || config.domain === "default"
-        ? siteConfig.url
-        : `https://www.${config.domain.replace(/^www\./, "")}`,
-    telephone: "+17025001955",
-    email: "DrDuffy@MadeiraCanyonHomes.com",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Suite A, 2721 Bonaparte Ln",
-      addressLocality: "Henderson",
-      addressRegion: "NV",
-      postalCode: "89044",
-      addressCountry: "US",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: 35.927504,
-      longitude: -115.090006,
-    },
-    areaServed: ["Madeira Canyon", "Club Madeira", "Henderson, NV"],
-  };
+  // LocalBusiness / RealEstateAgent JSON-LD lives in root layout only.
+  // Do not emit a second agent node here — duplicate entities previously
+  // carried AggregateRating and triggered GSC "multiple aggregate ratings".
 
   // ── Schema: FAQPage ──────────────────────────────────────────────────────
   const faqSchema = {
@@ -115,10 +88,6 @@ export default async function Home() {
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

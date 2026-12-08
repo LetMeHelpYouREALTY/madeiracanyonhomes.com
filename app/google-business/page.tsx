@@ -20,7 +20,6 @@ import {
   businessInfo,
   gbpDescription,
   gbpFAQs,
-  generateLocalBusinessSchema,
   generateFAQSchema,
 } from "@/lib/gbp-schema";
 import { gbpPostTemplates } from "@/lib/gbp-posts";
@@ -70,17 +69,13 @@ const EXTENDED_SERVICE_AREAS = [
 ];
 
 export default function GoogleBusinessPage() {
-  const localBusinessSchema = generateLocalBusinessSchema();
+  // LocalBusiness JSON-LD is sitewide in root layout — do not duplicate here.
   const faqSchema = generateFAQSchema();
   const directionsUrl = getGoogleMapsDirectionsUrl();
   const postsForGbp = gbpPostTemplates.slice(0, 4);
 
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
-      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

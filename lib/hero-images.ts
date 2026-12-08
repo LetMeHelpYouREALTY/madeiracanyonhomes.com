@@ -274,6 +274,13 @@ export function getHero(key: HeroImageKey): HeroImage {
   return withCredit(heroImages[key]);
 }
 
+const PHOTO_CREDITS_URL = `${SITE}/photo-credits`;
+const BRAND_LICENSE_URL = `${PHOTO_CREDITS_URL}#brand-license`;
+
+function isHttpUrl(value: string | undefined): value is string {
+  return Boolean(value && /^https?:\/\//i.test(value));
+}
+
 /** ImageObject JSON-LD for AEO / GEO image understanding + author credit */
 export function generateImageObjectSchema(image: HeroImage) {
   const credited = withCredit(image);
@@ -287,6 +294,20 @@ export function generateImageObjectSchema(image: HeroImage) {
   const creditText = credited.author
     ? `Photo by ${credited.author}${credited.license ? ` · ${credited.license}` : ""}`
     : "Madeira Canyon | Homes by Dr Jan Duffy";
+
+  // Google Image metadata requires `license` to be a URL (not plain text).
+  // Brand assets → photo-credits rights statement; CC/Unsplash → licenseUrl.
+  const licenseUrl = isHttpUrl(credited.licenseUrl)
+    ? credited.licenseUrl
+    : isBrand
+      ? BRAND_LICENSE_URL
+      : undefined;
+
+  const acquireLicensePage = isBrand
+    ? BRAND_LICENSE_URL
+    : isHttpUrl(credited.sourceUrl)
+      ? credited.sourceUrl
+      : PHOTO_CREDITS_URL;
 
   const creatorEntity = isBrand
     ? {
@@ -311,10 +332,8 @@ export function generateImageObjectSchema(image: HeroImage) {
     ...(credited.caption && { caption: credited.caption }),
     ...(credited.width && { width: credited.width }),
     ...(credited.height && { height: credited.height }),
-    ...(credited.license && {
-      license: credited.licenseUrl || credited.license,
-    }),
-    ...(credited.sourceUrl && { acquireLicensePage: credited.sourceUrl }),
+    ...(licenseUrl && { license: licenseUrl }),
+    acquireLicensePage,
     creator: creatorEntity,
     author: creatorEntity,
     copyrightHolder: isBrand

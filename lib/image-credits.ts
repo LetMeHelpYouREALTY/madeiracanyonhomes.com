@@ -23,7 +23,7 @@ const U = "https://unsplash.com/photos";
 const C = "https://commons.wikimedia.org/wiki/File:";
 
 export const imageCredits: ImageCredit[] = [
-  // Brand / site originals
+  // Brand / site originals — license MUST be a URL for Google Image metadata
   {
     file: "madeira-canyon-henderson-nv-home-exterior-1.jpg",
     title: "Madeira Canyon Henderson home exterior",
@@ -32,6 +32,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-1.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -42,6 +43,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -52,6 +54,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-3.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -62,6 +65,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-area-single-family-home-nv.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
 
