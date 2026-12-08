@@ -487,9 +487,9 @@ export default function CaliforniaRelocatorPage() {
                 Las Vegas. The most common reaction? 'Why didn't we do this
                 sooner?' Between the tax savings, the space, and the lifestyle,
                 most clients can't believe what their California equity buys
-                here. As a REALTOR®, I coordinate with our California offices to
-                make the transition seamless—you don't have to figure this out
-                alone."
+                here. As a REALTOR®, I coordinate with our California offices
+                to make the transition seamless—you don't have to figure this
+                out alone."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
