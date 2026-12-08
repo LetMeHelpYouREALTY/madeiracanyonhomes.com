@@ -12,7 +12,7 @@ import {
 } from "@/lib/schema";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes FAQ | Buy & Sell | Dr. Jan Duffy",
@@ -148,7 +148,7 @@ export default function FAQPage() {
               Still have a Madeira Canyon question?
             </h2>
             <p className="text-[var(--mc-ink-muted)] mb-4">
-              {officeInfo.address.full}
+              Call (702) 500-1955 or book a consult on the contact page.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <a

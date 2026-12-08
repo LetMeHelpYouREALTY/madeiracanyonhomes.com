@@ -13,7 +13,7 @@ import {
   type FAQItem,
 } from "@/lib/schema";
 import { getHeroForRoute } from "@/lib/hero-images";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 
 export type CompareRow = {
   factor: string;
@@ -153,7 +153,10 @@ export default function CompareGuide({
 
           <section className="bg-blue-600 text-white p-8 text-center">
             <h2 className="text-2xl font-bold mb-3">Tour both in one day</h2>
-            <p className="text-blue-100 mb-4">{officeInfo.address.full}</p>
+            <p className="text-blue-100 mb-4">
+              Call {agentInfo.phone} to tour Madeira Canyon and nearby villages
+              in one day.
+            </p>
             <a
               href={agentInfo.phoneTel}
               className="inline-flex items-center bg-white text-blue-600 px-8 py-4 font-bold"

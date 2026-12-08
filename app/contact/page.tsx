@@ -79,7 +79,7 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mt-10">
             <div>
               <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4">
-                Madeira Canyon office hours & NAP
+                Madeira Canyon office hours
               </h2>
               <p className="text-[var(--mc-ink-muted)] mb-8 leading-relaxed">
                 One community focus: Madeira Canyon. Call for private Club
@@ -192,7 +192,7 @@ export default function ContactPage() {
               </h2>
               <p className="text-[var(--mc-ink-muted)] mb-6">
                 Pick a time for buyer strategy, seller pricing, or a Club
-                Madeira walkthrough. Full office details are in the site footer.
+                Madeira walkthrough.
               </p>
               <CalendlyWidget />
             </div>

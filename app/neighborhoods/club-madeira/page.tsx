@@ -89,7 +89,7 @@ export default function ClubMadeiraPage() {
         {
           question: "Can Dr. Jan Duffy list my Club Madeira home?",
           answer:
-            "Yes. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Call or email for hours and next steps.",
+            "Yes. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com.",
         },
       ]}
       relatedLinks={[

@@ -53,7 +53,7 @@ export default function MadeiraCanyonPage() {
       sections={[
         {
           title: "Where Madeira Canyon sits in Henderson",
-          body: "Madeira Canyon sits in southeast Henderson within the broader Anthem Highlands area, in southeast Henderson. Buyers often compare it with Inspirada, Cadence, and Lake Las Vegas for commute time to the Las Vegas Strip (about 20–30 minutes depending on traffic) and outdoor access to Black Mountain trails.",
+          body: "Madeira Canyon sits in southeast Henderson within the broader Anthem Highlands area. Buyers often compare it with Inspirada, Cadence, and Lake Las Vegas for commute time to the Las Vegas Strip (about 20–30 minutes depending on traffic) and outdoor access to Black Mountain trails.",
         },
         {
           title: "Home types and price bands (2026)",
@@ -83,7 +83,7 @@ export default function MadeiraCanyonPage() {
         {
           question: "Who should I call to tour Madeira Canyon homes?",
           answer:
-            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Local Madeira Canyon representation.",
+            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com.",
         },
       ]}
       relatedLinks={[

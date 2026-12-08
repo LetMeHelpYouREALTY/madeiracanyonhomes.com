@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Phone } from "lucide-react";
 import type { Metadata } from "next";
 import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 
@@ -104,7 +104,9 @@ export default function GuidesHubPage() {
 
           <section className="bg-slate-900 text-white p-8 text-center">
             <h2 className="text-2xl font-bold mb-3">Need a human answer?</h2>
-            <p className="text-slate-300 mb-4">{officeInfo.address.full}</p>
+            <p className="text-slate-300 mb-4">
+              Call {agentInfo.phone} for Madeira Canyon answers.
+            </p>
             <a
               href={agentInfo.phoneTel}
               className="inline-flex items-center bg-blue-600 px-6 py-3 font-bold hover:bg-blue-500"

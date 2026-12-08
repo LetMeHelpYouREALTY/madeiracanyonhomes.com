@@ -33,7 +33,7 @@ export default function FiftyPlusPage() {
         {
           question: "I live in Sun City — can you help me move to Madeira?",
           answer:
-            "Yes. We price your Madeira Canyon or Club Madeira purchase against your timeline and coordinate the Madeira side from Madeira Canyon.",
+            "Yes. We price your Madeira Canyon or Club Madeira purchase against your timeline and coordinate both sides of the move.",
         },
       ]}
     />

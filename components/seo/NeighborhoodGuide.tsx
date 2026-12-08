@@ -13,7 +13,7 @@ import {
   type FAQItem,
 } from "@/lib/schema";
 import { getHeroForRoute } from "@/lib/hero-images";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 export type NeighborhoodStat = {
@@ -220,7 +220,7 @@ export default function NeighborhoodGuide({
               Tour {name} With Dr. Jan Duffy
             </h2>
             <p className="text-xl text-blue-100 mb-6">
-              Madeira Canyon | Homes by Dr Jan Duffy — {officeInfo.address.full}
+              Madeira Canyon | Homes by Dr Jan Duffy · Call {agentInfo.phone}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a

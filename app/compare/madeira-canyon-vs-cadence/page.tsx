@@ -68,7 +68,7 @@ export default function MadeiraVsCadencePage() {
         {
           question: "Who helps compare them?",
           answer:
-            "Dr. Jan Duffy, Madeira Canyon | Homes by Dr Jan Duffy, Madeira Canyon.",
+            "Dr. Jan Duffy at Madeira Canyon | Homes by Dr Jan Duffy. Call (702) 500-1955.",
         },
       ]}
       relatedLinks={[

@@ -98,9 +98,8 @@ export default function GoogleBusinessPage() {
                 {businessInfo.name}
               </h1>
               <p className="text-slate-700 mb-4 leading-relaxed">
-                Call, get directions, or read reviews. Street address, license,
-                and brokerage details are listed in the site footer on every
-                page.
+                Call, get directions, or read Google reviews for Madeira Canyon
+                | Homes by Dr Jan Duffy.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
                 <a
@@ -178,7 +177,7 @@ export default function GoogleBusinessPage() {
             <MadeiraCanyonMap
               focus="office"
               title="Office Location — Google Map Pin"
-              subtitle={`${businessInfo.address.streetAddress}, ${businessInfo.address.addressLocality}, ${businessInfo.address.addressRegion} ${businessInfo.address.postalCode}`}
+              subtitle="Madeira Canyon | Homes by Dr Jan Duffy · Henderson, NV 89044"
               height={400}
             />
           </section>
@@ -420,10 +419,7 @@ export default function GoogleBusinessPage() {
                 </a>
               </div>
               <p className="text-slate-400 text-sm mt-6">
-                {businessInfo.address.streetAddress},{" "}
-                {businessInfo.address.addressLocality},{" "}
-                {businessInfo.address.addressRegion}{" "}
-                {businessInfo.address.postalCode}
+                Madeira Canyon · Henderson, NV 89044 · (702) 500-1955
               </p>
             </div>
           </section>

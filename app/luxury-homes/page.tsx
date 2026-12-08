@@ -6,7 +6,7 @@ import { Phone, Shield, Eye, CheckCircle } from "lucide-react";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 export const metadata: Metadata = {
@@ -142,7 +142,7 @@ export default function LuxuryHomesPage() {
             List or tour a Club Madeira estate
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-6">
-            {officeInfo.address.full}
+            Call (702) 500-1955 to list or tour a Club Madeira estate.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a

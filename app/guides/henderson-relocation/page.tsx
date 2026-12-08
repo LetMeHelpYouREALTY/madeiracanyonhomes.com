@@ -84,7 +84,7 @@ export default function HendersonRelocationGuidePage() {
         {
           question: "Who should I contact first?",
           answer:
-            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Madeira Canyon | Homes by Dr Jan Duffy, Madeira Canyon.",
+            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com.",
         },
       ]}
       relatedLinks={[

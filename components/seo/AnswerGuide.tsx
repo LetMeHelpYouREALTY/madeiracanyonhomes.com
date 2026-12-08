@@ -14,7 +14,7 @@ import {
   type FAQItem,
 } from "@/lib/schema";
 import { getHeroForRoute } from "@/lib/hero-images";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 
 export type AnswerGuideProps = {
   title: string;
@@ -181,9 +181,7 @@ export default function AnswerGuide({
               <h2 className="text-2xl md:text-3xl font-bold mb-3">
                 Talk with a Madeira Canyon specialist
               </h2>
-              <p className="text-blue-100 mb-6">
-                {officeInfo.address.full} · {agentInfo.email}
-              </p>
+              <p className="text-blue-100 mb-6">{agentInfo.email}</p>
               <a
                 href={agentInfo.phoneTel}
                 className="inline-flex items-center bg-white text-blue-600 px-8 py-4 font-bold text-lg hover:bg-blue-50"

@@ -7,7 +7,7 @@ import { Phone, CheckCircle, Calculator } from "lucide-react";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Home Valuation | Free CMA | Dr. Jan Duffy",
@@ -134,14 +134,14 @@ export default function HomeValuationPage() {
               ))}
             </ul>
             <p className="text-[var(--mc-ink-muted)] mb-6">
-              Office: {officeInfo.address.full}. Call{" "}
+              Call{" "}
               <a
                 href="tel:+17025001955"
                 className="text-[var(--mc-copper)] font-semibold"
               >
                 (702) 500-1955
               </a>{" "}
-              or book below.
+              or book below for a Madeira Canyon CMA.
             </p>
             <Link
               href="/sellers"

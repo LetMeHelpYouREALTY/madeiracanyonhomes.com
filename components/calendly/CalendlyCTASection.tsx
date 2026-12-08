@@ -71,7 +71,6 @@ export default function CalendlyCTASection({
             <CalendlyWidget url={url} height="680px" />
           </div>
         ) : null}
-
       </div>
     </section>
   );
