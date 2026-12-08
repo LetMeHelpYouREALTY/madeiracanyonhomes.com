@@ -6,33 +6,99 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const ROOT = path.resolve(
+  path.dirname(new URL(import.meta.url).pathname),
+  "..",
+);
 const APP = path.join(ROOT, "app");
 
 /** Inline copy of heroByRoute keys → src/alt (keep in sync with lib/hero-images.ts) */
 const H = "/images/hero";
 const IMAGES = {
-  default: { src: `${H}/henderson-home-1.jpg`, alt: "Henderson Nevada home exterior at golden hour" },
-  madeiraCanyon: { src: `${H}/desert-canyon.jpg`, alt: "Desert canyon landscape near Madeira Canyon Henderson Nevada" },
-  clubMadeira: { src: `${H}/luxury-estate.jpg`, alt: "Luxury estate home similar to Club Madeira Henderson living" },
-  anthem: { src: `${H}/suburban-street.jpg`, alt: "Anthem Highlands style residential street in Henderson" },
-  henderson: { src: `${H}/henderson-home-2.jpg`, alt: "Residential homes in Henderson Nevada" },
-  summerlin: { src: `${H}/red-rock.jpg`, alt: "Red Rock Canyon scenery near Summerlin Las Vegas" },
-  luxury: { src: `${H}/luxury-estate.jpg`, alt: "Luxury home exterior with modern architecture" },
-  golf: { src: `${H}/golf-community.jpg`, alt: "Golf community fairway at sunrise" },
-  lake: { src: `${H}/mountain-lake.jpg`, alt: "Lake and mountain landscape near Lake Las Vegas" },
-  pool: { src: `${H}/resort-pool.jpg`, alt: "Resort-style community pool and cabanas" },
-  courtyard: { src: `${H}/pool-courtyard.jpg`, alt: "Modern home pool courtyard in Southern Nevada" },
-  skyline: { src: `${H}/las-vegas-skyline.jpg`, alt: "Las Vegas skyline at dusk" },
-  desert: { src: `${H}/desert-sunset.jpg`, alt: "Nevada desert sunset over mountains" },
-  newConstruction: { src: `${H}/new-construction.jpg`, alt: "New construction home framing on a building site" },
-  interior: { src: `${H}/kitchen-interior.jpg`, alt: "Bright modern kitchen interior in a Nevada home" },
-  buyers: { src: `${H}/keys-closing.jpg`, alt: "House keys at closing for a home purchase" },
-  sellers: { src: `${H}/open-house.jpg`, alt: "Open house ready living room staged for buyers" },
-  modern: { src: `${H}/modern-home-exterior.jpg`, alt: "Modern single-family home exterior with landscaping" },
-  fiftyPlus: { src: `${H}/active-adult.jpg`, alt: "Bright active-adult style living room and patio light" },
-  contact: { src: `${H}/contact-office.jpg`, alt: "Professional real estate office workspace" },
-  services: { src: `${H}/henderson-home-3.jpg`, alt: "Southern Nevada home exterior representing full-service real estate" },
+  default: {
+    src: `${H}/henderson-home-1.jpg`,
+    alt: "Henderson Nevada home exterior at golden hour",
+  },
+  madeiraCanyon: {
+    src: `${H}/desert-canyon.jpg`,
+    alt: "Desert canyon landscape near Madeira Canyon Henderson Nevada",
+  },
+  clubMadeira: {
+    src: `${H}/luxury-estate.jpg`,
+    alt: "Luxury estate home similar to Club Madeira Henderson living",
+  },
+  anthem: {
+    src: `${H}/suburban-street.jpg`,
+    alt: "Anthem Highlands style residential street in Henderson",
+  },
+  henderson: {
+    src: `${H}/henderson-home-2.jpg`,
+    alt: "Residential homes in Henderson Nevada",
+  },
+  summerlin: {
+    src: `${H}/red-rock.jpg`,
+    alt: "Red Rock Canyon scenery near Summerlin Las Vegas",
+  },
+  luxury: {
+    src: `${H}/luxury-estate.jpg`,
+    alt: "Luxury home exterior with modern architecture",
+  },
+  golf: {
+    src: `${H}/golf-community.jpg`,
+    alt: "Golf community fairway at sunrise",
+  },
+  lake: {
+    src: `${H}/mountain-lake.jpg`,
+    alt: "Lake and mountain landscape near Lake Las Vegas",
+  },
+  pool: {
+    src: `${H}/resort-pool.jpg`,
+    alt: "Resort-style community pool and cabanas",
+  },
+  courtyard: {
+    src: `${H}/pool-courtyard.jpg`,
+    alt: "Modern home pool courtyard in Southern Nevada",
+  },
+  skyline: {
+    src: `${H}/las-vegas-skyline.jpg`,
+    alt: "Las Vegas skyline at dusk",
+  },
+  desert: {
+    src: `${H}/desert-sunset.jpg`,
+    alt: "Nevada desert sunset over mountains",
+  },
+  newConstruction: {
+    src: `${H}/new-construction.jpg`,
+    alt: "New construction home framing on a building site",
+  },
+  interior: {
+    src: `${H}/kitchen-interior.jpg`,
+    alt: "Bright modern kitchen interior in a Nevada home",
+  },
+  buyers: {
+    src: `${H}/keys-closing.jpg`,
+    alt: "House keys at closing for a home purchase",
+  },
+  sellers: {
+    src: `${H}/open-house.jpg`,
+    alt: "Open house ready living room staged for buyers",
+  },
+  modern: {
+    src: `${H}/modern-home-exterior.jpg`,
+    alt: "Modern single-family home exterior with landscaping",
+  },
+  fiftyPlus: {
+    src: `${H}/active-adult.jpg`,
+    alt: "Bright active-adult style living room and patio light",
+  },
+  contact: {
+    src: `${H}/contact-office.jpg`,
+    alt: "Professional real estate office workspace",
+  },
+  services: {
+    src: `${H}/henderson-home-3.jpg`,
+    alt: "Southern Nevada home exterior representing full-service real estate",
+  },
 };
 
 const ROUTE_KEYS = {
@@ -123,11 +189,16 @@ function extractTitleSubtitle(src) {
   if (!title) return null;
 
   // Prefer paragraph after h1 within ~800 chars
-  const after = src.slice(src.indexOf(h1[0]) + h1[0].length, src.indexOf(h1[0]) + h1[0].length + 1200);
+  const after = src.slice(
+    src.indexOf(h1[0]) + h1[0].length,
+    src.indexOf(h1[0]) + h1[0].length + 1200,
+  );
   const p = after.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
   let subtitle = p ? stripTags(p[1]) : "";
   if (subtitle.length > 220) subtitle = subtitle.slice(0, 217).trim() + "…";
-  if (!subtitle) subtitle = "Madeira Canyon | Homes by Dr Jan Duffy — Berkshire Hathaway HomeServices Nevada Properties.";
+  if (!subtitle)
+    subtitle =
+      "Madeira Canyon | Homes by Dr Jan Duffy — Berkshire Hathaway HomeServices Nevada Properties.";
   return { title, subtitle };
 }
 
@@ -201,7 +272,7 @@ function inject(file) {
 
   src = ensureImport(
     src,
-    'import PageHero from "@/components/sections/PageHero";'
+    'import PageHero from "@/components/sections/PageHero";',
   );
 
   // Insert hero after <Navbar />
@@ -209,17 +280,17 @@ function inject(file) {
 
   src = src.replace(
     /<Navbar\s*\/>/,
-    `<Navbar />\n      <PageHero\n        title={${titleLit}}\n        subtitle={${subLit}}\n        image={${imgLit}}\n      />`
+    `<Navbar />\n      <PageHero\n        title={${titleLit}}\n        subtitle={${subLit}}\n        image={${imgLit}}\n      />`,
   );
 
   // Relax top padding on main
   src = src.replace(
     /<main className="pt-24 pb-16"/g,
-    '<main className="pb-16"'
+    '<main className="pb-16"',
   );
   src = src.replace(
     /<main className="pt-20 pb-16"/g,
-    '<main className="pb-16"'
+    '<main className="pb-16"',
   );
 
   src = removeTextHero(src);

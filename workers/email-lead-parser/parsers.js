@@ -62,8 +62,12 @@ export function genericContactFormParser(parsedEmail) {
 
   const fullName = fields.name || fields.fullname || fields.full_name || "";
   const { firstName, lastName } = splitName(fullName);
-  const email = normalizeEmail(fields.email || fields.e_mail || firstEmailIn(body));
-  const phone = normalizePhone(fields.phone || fields.telephone || fields.mobile || firstPhoneIn(body));
+  const email = normalizeEmail(
+    fields.email || fields.e_mail || firstEmailIn(body),
+  );
+  const phone = normalizePhone(
+    fields.phone || fields.telephone || fields.mobile || firstPhoneIn(body),
+  );
   const message =
     fields.message ||
     fields.comments ||
@@ -130,7 +134,8 @@ export function homebotParser(parsedEmail) {
     lastName,
     email: email || undefined,
     phone: phone || undefined,
-    message: fields.message || parsedEmail.subject || "Homebot lead notification",
+    message:
+      fields.message || parsedEmail.subject || "Homebot lead notification",
     source: "Homebot",
     // Homebot is typically homeowner / seller-side engagement
     type: "Seller Inquiry",
@@ -145,7 +150,9 @@ export function callactionParser(parsedEmail) {
   const fullName = fields.name || fields.caller || fields.lead || "";
   const { firstName, lastName } = splitName(fullName);
   const email = normalizeEmail(fields.email || firstEmailIn(body));
-  const phone = normalizePhone(fields.phone || fields.caller_id || firstPhoneIn(body));
+  const phone = normalizePhone(
+    fields.phone || fields.caller_id || firstPhoneIn(body),
+  );
 
   if (!email && !phone) return null;
 
@@ -154,7 +161,8 @@ export function callactionParser(parsedEmail) {
     lastName,
     email: email || undefined,
     phone: phone || undefined,
-    message: fields.message || parsedEmail.subject || "CallAction lead notification",
+    message:
+      fields.message || parsedEmail.subject || "CallAction lead notification",
     source: "CallAction",
     type: "General Inquiry",
   };
@@ -230,7 +238,9 @@ export function extractLabeledFields(body) {
   const lines = String(body || "").split(/\r?\n/);
 
   for (const line of lines) {
-    const match = line.match(/^\s*([A-Za-z][A-Za-z0-9 /_-]{0,40})\s*[:：]\s*(.+?)\s*$/);
+    const match = line.match(
+      /^\s*([A-Za-z][A-Za-z0-9 /_-]{0,40})\s*[:：]\s*(.+?)\s*$/,
+    );
     if (!match) continue;
     const key = normalizeLabel(match[1]);
     const value = match[2].trim();
@@ -239,7 +249,9 @@ export function extractLabeledFields(body) {
 
   // Also support "Label\nvalue" two-line patterns common in HTML→text dumps
   for (let i = 0; i < lines.length - 1; i++) {
-    const labelOnly = lines[i].match(/^\s*([A-Za-z][A-Za-z0-9 /_-]{0,40})\s*[:：]?\s*$/);
+    const labelOnly = lines[i].match(
+      /^\s*([A-Za-z][A-Za-z0-9 /_-]{0,40})\s*[:：]?\s*$/,
+    );
     if (!labelOnly) continue;
     const next = lines[i + 1]?.trim();
     if (!next || next.includes(":")) continue;
@@ -305,10 +317,16 @@ export function firstPhoneIn(body) {
  * @param {string} body
  */
 export function extractProperty(fields, body) {
-  const street = fields.address || fields.street || fields.property_address || fields.property || "";
+  const street =
+    fields.address ||
+    fields.street ||
+    fields.property_address ||
+    fields.property ||
+    "";
   const city = fields.city || "";
   const state = fields.state || "";
-  const code = fields.zip || fields.zip_code || fields.postal_code || fields.code || "";
+  const code =
+    fields.zip || fields.zip_code || fields.postal_code || fields.code || "";
   const mlsNumber = fields.mls || fields.mls_number || fields.mlsnumber || "";
   const priceRaw = fields.price || fields.list_price || "";
   const priceDigits = priceRaw.replace(/[^\d]/g, "");
@@ -335,10 +353,18 @@ export function extractProperty(fields, body) {
 /** @param {string} subject @param {string} message */
 export function inferInquiryType(subject, message) {
   const haystack = `${subject} ${message}`.toLowerCase();
-  if (/\b(sell|seller|listing|home value|valuation|what.?s my (home|house) worth)\b/.test(haystack)) {
+  if (
+    /\b(sell|seller|listing|home value|valuation|what.?s my (home|house) worth)\b/.test(
+      haystack,
+    )
+  ) {
     return "Seller Inquiry";
   }
-  if (/\b(mls|property|listing|showing|tour(?:ing|s)?|home for sale|beds?|baths?)\b/.test(haystack)) {
+  if (
+    /\b(mls|property|listing|showing|tour(?:ing|s)?|home for sale|beds?|baths?)\b/.test(
+      haystack,
+    )
+  ) {
     return "Property Inquiry";
   }
   if (/\b(register|registration|sign.?up|create account)\b/.test(haystack)) {

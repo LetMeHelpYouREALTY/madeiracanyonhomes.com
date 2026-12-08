@@ -32,7 +32,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-1.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -43,7 +44,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -54,7 +56,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-3.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -65,7 +68,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-area-single-family-home-nv.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -76,7 +80,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-luxury-home-dusk-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -87,7 +92,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-buy-home-interior-views.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -98,7 +104,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-sell-home-staged-kitchen.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -109,7 +116,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/club-madeira-gated-entrance-dusk.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -120,7 +128,8 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/club-madeira-clubhouse-valley-night-view.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
 
@@ -321,7 +330,7 @@ export function creditsByKind(kind: ImageCredit["kind"]): ImageCredit[] {
 /** Credits still missing a named photographer (Unsplash placeholders). */
 export function creditsNeedingAuthor(): ImageCredit[] {
   return imageCredits.filter(
-    (c) => c.kind === "unsplash" && c.author === "Unsplash contributor"
+    (c) => c.kind === "unsplash" && c.author === "Unsplash contributor",
   );
 }
 

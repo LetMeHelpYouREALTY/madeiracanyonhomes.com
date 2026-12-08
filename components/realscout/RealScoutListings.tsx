@@ -45,7 +45,7 @@ export default function RealScoutListings({
           activate();
         }
       },
-      { rootMargin: "240px 0px" }
+      { rootMargin: "240px 0px" },
     );
     io.observe(el);
 
@@ -67,7 +67,9 @@ export default function RealScoutListings({
             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-slate-900 mb-2">
               {title}
             </h2>
-            <p className="text-slate-600 text-base md:text-lg max-w-2xl">{subtitle}</p>
+            <p className="text-slate-600 text-base md:text-lg max-w-2xl">
+              {subtitle}
+            </p>
           </div>
           <a
             href="https://drjanduffy.realscout.com/"

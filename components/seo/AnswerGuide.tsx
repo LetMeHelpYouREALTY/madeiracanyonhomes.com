@@ -130,7 +130,9 @@ export default function AnswerGuide({
                   <h2 className="text-2xl font-bold text-slate-900 mb-3">
                     {section.title}
                   </h2>
-                  <p className="text-slate-600 leading-relaxed">{section.body}</p>
+                  <p className="text-slate-600 leading-relaxed">
+                    {section.body}
+                  </p>
                 </section>
               ))}
             </div>
@@ -141,7 +143,10 @@ export default function AnswerGuide({
               </h2>
               <div className="space-y-5">
                 {faqs.map((faq) => (
-                  <div key={faq.question} className="border border-slate-200 p-5">
+                  <div
+                    key={faq.question}
+                    className="border border-slate-200 p-5"
+                  >
                     <h3 className="font-bold text-slate-900 mb-2 flex items-start gap-2">
                       <CheckCircle className="h-5 w-5 text-blue-600 shrink-0 mt-0.5" />
                       {faq.question}

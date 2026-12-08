@@ -17,9 +17,13 @@ import {
 describe("resolveSourceParser", () => {
   it("matches exact domains and parent domains", () => {
     expect(resolveSourceParser("realscout.com").name).toBe("realscoutParser");
-    expect(resolveSourceParser("alerts.realscout.com").name).toBe("realscoutParser");
+    expect(resolveSourceParser("alerts.realscout.com").name).toBe(
+      "realscoutParser",
+    );
     expect(resolveSourceParser("mail.homebot.ai").name).toBe("homebotParser");
-    expect(resolveSourceParser("notify.callaction.co").name).toBe("callactionParser");
+    expect(resolveSourceParser("notify.callaction.co").name).toBe(
+      "callactionParser",
+    );
     expect(resolveSourceParser("app.kvcore.com").name).toBe("kvcoreParser");
   });
 
@@ -32,12 +36,20 @@ describe("resolveSourceParser", () => {
 
 describe("field helpers", () => {
   it("splits names", () => {
-    expect(splitName("Jane Doe")).toEqual({ firstName: "Jane", lastName: "Doe" });
-    expect(splitName("Madonna")).toEqual({ firstName: "Madonna", lastName: "" });
+    expect(splitName("Jane Doe")).toEqual({
+      firstName: "Jane",
+      lastName: "Doe",
+    });
+    expect(splitName("Madonna")).toEqual({
+      firstName: "Madonna",
+      lastName: "",
+    });
   });
 
   it("normalizes email and phone", () => {
-    expect(normalizeEmail("Email: Jane.Doe@Example.COM")).toBe("jane.doe@example.com");
+    expect(normalizeEmail("Email: Jane.Doe@Example.COM")).toBe(
+      "jane.doe@example.com",
+    );
     expect(normalizePhone("(702) 500-1955")).toBe("7025001955");
     expect(normalizePhone("123")).toBe("");
   });
@@ -50,9 +62,12 @@ describe("field helpers", () => {
 
   it("extracts labeled fields from plain text", () => {
     const fields = extractLabeledFields(
-      ["Name: Jane Doe", "Email: jane@example.com", "Phone: 702-555-0100", "Message: Looking in Summerlin"].join(
-        "\n",
-      ),
+      [
+        "Name: Jane Doe",
+        "Email: jane@example.com",
+        "Phone: 702-555-0100",
+        "Message: Looking in Summerlin",
+      ].join("\n"),
     );
     expect(fields.name).toBe("Jane Doe");
     expect(fields.email).toBe("jane@example.com");
@@ -61,8 +76,12 @@ describe("field helpers", () => {
   });
 
   it("infers FUB inquiry types from subject/body", () => {
-    expect(inferInquiryType("Home valuation request", "")).toBe("Seller Inquiry");
-    expect(inferInquiryType("Showing request", "MLS# 1234567")).toBe("Property Inquiry");
+    expect(inferInquiryType("Home valuation request", "")).toBe(
+      "Seller Inquiry",
+    );
+    expect(inferInquiryType("Showing request", "MLS# 1234567")).toBe(
+      "Property Inquiry",
+    );
     expect(inferInquiryType("New registration", "")).toBe("Registration");
     expect(inferInquiryType("Hello", "Just saying hi")).toBe("General Inquiry");
   });

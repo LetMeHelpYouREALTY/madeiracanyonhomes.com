@@ -89,7 +89,10 @@ export default function HendersonRelocationGuidePage() {
       ]}
       relatedLinks={[
         { href: "/relocation", label: "Relocation services" },
-        { href: "/buyers/california-relocator", label: "California relocators" },
+        {
+          href: "/buyers/california-relocator",
+          label: "California relocators",
+        },
         { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon" },
         { href: "/neighborhoods/cadence", label: "Cadence" },
       ]}

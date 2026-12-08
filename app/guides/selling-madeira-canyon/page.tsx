@@ -12,7 +12,8 @@ export const metadata: Metadata = {
     "Madeira Canyon listing agent",
   ],
   alternates: {
-    canonical: "https://www.madeiracanyonhomes.com/guides/selling-madeira-canyon",
+    canonical:
+      "https://www.madeiracanyonhomes.com/guides/selling-madeira-canyon",
   },
 };
 
@@ -50,7 +51,8 @@ export default function SellingMadeiraCanyonGuidePage() {
             text: "Clean patio furniture, service the pool if you have one, and highlight Strip or canyon views at dusk when relevant. Staging ROI is highest in the rooms buyers photograph first.",
           },
           {
-            name: "Go live on the MLS", text: "List with Dr. Jan Duffy so buyers across the valley—and Madeira Canyon shoppers—can find your home quickly.",
+            name: "Go live on the MLS",
+            text: "List with Dr. Jan Duffy so buyers across the valley—and Madeira Canyon shoppers—can find your home quickly.",
             url: "/sellers",
           },
           {

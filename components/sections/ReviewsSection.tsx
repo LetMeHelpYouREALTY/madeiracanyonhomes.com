@@ -110,8 +110,12 @@ export default function ReviewsSection({
                     .slice(0, 2)}
                 </div>
                 <div>
-                  <h3 className="font-semibold text-[var(--mc-ink)]">{review.name}</h3>
-                  <p className="text-sm text-[var(--mc-ink-muted)]">{review.location}</p>
+                  <h3 className="font-semibold text-[var(--mc-ink)]">
+                    {review.name}
+                  </h3>
+                  <p className="text-sm text-[var(--mc-ink-muted)]">
+                    {review.location}
+                  </p>
                 </div>
               </div>
 

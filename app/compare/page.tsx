@@ -3,10 +3,7 @@ import Footer from "@/components/layouts/Footer";
 import JsonLd from "@/components/seo/JsonLd";
 import Link from "next/link";
 import type { Metadata } from "next";
-import {
-  combineSchemas,
-  generateWebPageSchema,
-} from "@/lib/schema";
+import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 
@@ -41,7 +38,7 @@ export default function CompareHubPage() {
       name: "Compare Henderson Neighborhoods",
       description: metadata.description as string,
       url: "/compare",
-    })
+    }),
   );
 
   return (
@@ -50,7 +47,9 @@ export default function CompareHubPage() {
       <Navbar />
       <PageHero
         title={"Compare Henderson Neighborhoods"}
-        subtitle={"GEO-friendly side-by-side pages built for buyers asking AI engines “Madeira Canyon vs …” questions."}
+        subtitle={
+          "GEO-friendly side-by-side pages built for buyers asking AI engines “Madeira Canyon vs …” questions."
+        }
         image={getHero("henderson")}
       />
       <main className="pb-16">

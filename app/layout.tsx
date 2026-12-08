@@ -121,7 +121,10 @@ export default function RootLayout({
   const localBusinessSchema = generateLocalBusinessSchema();
 
   return (
-    <html lang="en" className={`${sans.variable} ${display.variable} ${sans.className}`}>
+    <html
+      lang="en"
+      className={`${sans.variable} ${display.variable} ${sans.className}`}
+    >
       <head>
         {/* dns-prefetch only — full preconnect steals early bandwidth from LCP hero */}
         <link rel="dns-prefetch" href="https://em.realscout.com" />

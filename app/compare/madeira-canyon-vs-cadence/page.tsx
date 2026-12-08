@@ -30,7 +30,8 @@ export default function MadeiraVsCadencePage() {
         {
           factor: "Price story",
           left: "Median near $745K; Club Madeira $900K–$1.3M+",
-          right: "Often lower entry with builder incentives (varies by village)",
+          right:
+            "Often lower entry with builder incentives (varies by village)",
         },
         {
           factor: "Lifestyle draw",

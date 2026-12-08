@@ -11,7 +11,7 @@ describe("getDomainConfig", () => {
 
   it("keeps explicit Madeira host", () => {
     expect(getDomainConfig("www.madeiracanyonhomes.com").neighborhood).toBe(
-      "Madeira Canyon"
+      "Madeira Canyon",
     );
   });
 });

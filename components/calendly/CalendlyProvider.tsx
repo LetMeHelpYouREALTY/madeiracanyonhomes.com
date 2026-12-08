@@ -2,11 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Script from "next/script";
-import {
-  CALENDLY_CSS,
-  CALENDLY_EVENTS,
-  CALENDLY_SCRIPT,
-} from "@/lib/calendly";
+import { CALENDLY_CSS, CALENDLY_EVENTS, CALENDLY_SCRIPT } from "@/lib/calendly";
 import "./types";
 
 type CalendlyProviderProps = {
@@ -49,7 +45,7 @@ export default function CalendlyProvider({
         () => {
           timeoutId = setTimeout(schedule, 1500);
         },
-        { once: true }
+        { once: true },
       );
     }
 

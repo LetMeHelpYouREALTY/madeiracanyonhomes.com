@@ -20,9 +20,21 @@ export default function Navbar() {
 
   const mainNavLinks = [
     { href: "/", label: "Home", external: false },
-    { href: "https://drjanduffy.realscout.com/", label: "Homes for Sale", external: true },
-    { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon", external: false },
-    { href: "/neighborhoods/club-madeira", label: "Club Madeira", external: false },
+    {
+      href: "https://drjanduffy.realscout.com/",
+      label: "Homes for Sale",
+      external: true,
+    },
+    {
+      href: "/neighborhoods/madeira-canyon",
+      label: "Madeira Canyon",
+      external: false,
+    },
+    {
+      href: "/neighborhoods/club-madeira",
+      label: "Club Madeira",
+      external: false,
+    },
     { href: "/about", label: "About", external: false },
     { href: "/contact", label: "Contact", external: false },
   ];
@@ -49,7 +61,10 @@ export default function Navbar() {
           <Link href="/" className="flex flex-col min-w-0">
             <span className="font-display text-lg md:text-xl lg:text-2xl font-semibold text-[var(--mc-ink)] leading-tight no-underline">
               Madeira Canyon
-              <span className="text-[var(--mc-copper)]"> | Homes by Dr Jan Duffy</span>
+              <span className="text-[var(--mc-copper)]">
+                {" "}
+                | Homes by Dr Jan Duffy
+              </span>
             </span>
             <span className="text-xs text-[var(--mc-ink-muted)] hidden sm:block tracking-wide">
               Luxury Madeira Canyon Homes
@@ -77,7 +92,7 @@ export default function Navbar() {
                 >
                   {link.label}
                 </Link>
-              )
+              ),
             )}
 
             {/* Services Dropdown */}
@@ -87,10 +102,10 @@ export default function Navbar() {
                 onClick={() => setIsServicesOpen(!isServicesOpen)}
                 onMouseEnter={() => setIsServicesOpen(true)}
                 onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
+                  if (e.key === "Enter" || e.key === " ") {
                     e.preventDefault();
                     setIsServicesOpen(!isServicesOpen);
-                  } else if (e.key === 'Escape') {
+                  } else if (e.key === "Escape") {
                     setIsServicesOpen(false);
                   }
                 }}
@@ -124,8 +139,14 @@ export default function Navbar() {
               )}
             </div>
 
-            <Button asChild className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white">
-              <Link href="tel:+17025001955" className="flex items-center gap-2 no-underline">
+            <Button
+              asChild
+              className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white"
+            >
+              <Link
+                href="tel:+17025001955"
+                className="flex items-center gap-2 no-underline"
+              >
                 <Phone className="h-4 w-4" />
                 <span className="hidden xl:inline">(702) 500-1955</span>
                 <span className="xl:hidden">Call</span>
@@ -135,7 +156,11 @@ export default function Navbar() {
 
           {/* Mobile Menu Button */}
           <div className="lg:hidden flex items-center gap-3">
-            <Button asChild size="sm" className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white">
+            <Button
+              asChild
+              size="sm"
+              className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white"
+            >
               <Link
                 href="tel:+17025001955"
                 aria-label="Call Dr. Jan Duffy at (702) 500-1955"
@@ -149,7 +174,11 @@ export default function Navbar() {
               aria-label="Toggle menu"
               aria-expanded={isMobileMenuOpen}
             >
-              {isMobileMenuOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
+              {isMobileMenuOpen ? (
+                <X size={24} aria-hidden="true" />
+              ) : (
+                <Menu size={24} aria-hidden="true" />
+              )}
             </button>
           </div>
         </div>
@@ -179,7 +208,7 @@ export default function Navbar() {
                   >
                     {link.label}
                   </Link>
-                )
+                ),
               )}
 
               {/* Services Section */}
@@ -200,7 +229,10 @@ export default function Navbar() {
               </div>
 
               <div className="pt-4">
-                <Button asChild className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white w-full">
+                <Button
+                  asChild
+                  className="bg-[var(--mc-copper)] hover:bg-[var(--mc-ink)] text-[var(--mc-ink)] hover:text-white w-full"
+                >
                   <Link
                     href="tel:+17025001955"
                     className="flex items-center justify-center gap-2 no-underline"

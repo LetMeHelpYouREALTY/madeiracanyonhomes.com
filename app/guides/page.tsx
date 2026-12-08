@@ -5,10 +5,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import type { Metadata } from "next";
-import {
-  combineSchemas,
-  generateWebPageSchema,
-} from "@/lib/schema";
+import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
 import { agentInfo, officeInfo } from "@/lib/site-config";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
@@ -50,7 +47,8 @@ const guides = [
   {
     href: "/guides/madeira-canyon-schools",
     title: "Madeira Canyon Schools",
-    blurb: "School names, published ratings, and CCSD zoning verification for 89044.",
+    blurb:
+      "School names, published ratings, and CCSD zoning verification for 89044.",
   },
   {
     href: "/compare/madeira-canyon-vs-inspirada",
@@ -70,7 +68,7 @@ export default function GuidesHubPage() {
       name: "Madeira Canyon Real Estate Guides",
       description: metadata.description as string,
       url: "/guides",
-    })
+    }),
   );
 
   return (
@@ -79,13 +77,14 @@ export default function GuidesHubPage() {
       <Navbar />
       <PageHero
         title={"Madeira Canyon & Club Madeira Guides"}
-        subtitle={"Answer-engine ready guides for buyers, sellers, and relocators — written for Google, AI Overviews, and local search around Madeira Canyon Homes."}
+        subtitle={
+          "Answer-engine ready guides for buyers, sellers, and relocators — written for Google, AI Overviews, and local search around Madeira Canyon Homes."
+        }
         image={getHero("madeiraCanyon")}
       />
       <main className="pb-16">
         <div className="container mx-auto px-4 max-w-5xl">
-          
-<RealScoutListings />
+          <RealScoutListings />
 
           <ul className="grid md:grid-cols-2 gap-5 mb-14">
             {guides.map((guide) => (
@@ -105,9 +104,7 @@ export default function GuidesHubPage() {
 
           <section className="bg-slate-900 text-white p-8 text-center">
             <h2 className="text-2xl font-bold mb-3">Need a human answer?</h2>
-            <p className="text-slate-300 mb-4">
-              {officeInfo.address.full}
-            </p>
+            <p className="text-slate-300 mb-4">{officeInfo.address.full}</p>
             <a
               href={agentInfo.phoneTel}
               className="inline-flex items-center bg-blue-600 px-6 py-3 font-bold hover:bg-blue-500"

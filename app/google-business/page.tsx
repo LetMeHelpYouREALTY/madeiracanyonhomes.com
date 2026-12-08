@@ -27,10 +27,7 @@ import { gbpPostTemplates } from "@/lib/gbp-posts";
 import PageHero from "@/components/sections/PageHero";
 import MadeiraCanyonMap from "@/components/maps/MadeiraCanyonMap";
 import { getHero } from "@/lib/hero-images";
-import {
-  GOOGLE_REVIEWS_URL,
-  getGoogleMapsDirectionsUrl,
-} from "@/lib/maps";
+import { GOOGLE_REVIEWS_URL, getGoogleMapsDirectionsUrl } from "@/lib/maps";
 import { CALENDLY_EVENTS } from "@/lib/calendly";
 import { agentStats } from "@/lib/site-config";
 
@@ -56,7 +53,10 @@ export const metadata: Metadata = {
 };
 
 const PRIMARY_SERVICE_AREAS = [
-  { label: "Madeira Canyon, Henderson, NV", href: "/neighborhoods/madeira-canyon" },
+  {
+    label: "Madeira Canyon, Henderson, NV",
+    href: "/neighborhoods/madeira-canyon",
+  },
   { label: "Club Madeira, Henderson, NV", href: "/neighborhoods/club-madeira" },
   { label: "Henderson, NV", href: "/neighborhoods/henderson" },
   { label: "Anthem Highlands, NV", href: "/neighborhoods/anthem" },
@@ -79,7 +79,9 @@ export default function GoogleBusinessPage() {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(localBusinessSchema),
+        }}
       />
       <script
         type="application/ld+json"
@@ -102,7 +104,9 @@ export default function GoogleBusinessPage() {
               <h1 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
                 {businessInfo.name}
               </h1>
-              <address className="not-italic text-slate-700 mb-4 leading-relaxed"> {businessInfo.address.streetAddress}
+              <address className="not-italic text-slate-700 mb-4 leading-relaxed">
+                {" "}
+                {businessInfo.address.streetAddress}
                 <br />
                 {businessInfo.address.addressLocality},{" "}
                 {businessInfo.address.addressRegion}{" "}
@@ -136,8 +140,8 @@ export default function GoogleBusinessPage() {
                 </a>
               </div>
               <p className="text-sm text-slate-600">
-                {agentStats.averageRating.toFixed(1)} average · {agentStats.reviewCount}+
-                reviews
+                {agentStats.averageRating.toFixed(1)} average ·{" "}
+                {agentStats.reviewCount}+ reviews
               </p>
             </div>
           </section>
@@ -149,7 +153,9 @@ export default function GoogleBusinessPage() {
             <div className="bg-slate-50 rounded-xl p-6">
               <div className="flex items-center gap-2 mb-4">
                 <Clock className="h-5 w-5 text-blue-600" aria-hidden />
-                <h2 className="text-xl font-bold text-slate-900">Business Hours</h2>
+                <h2 className="text-xl font-bold text-slate-900">
+                  Business Hours
+                </h2>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
                 <div>
@@ -198,7 +204,9 @@ export default function GoogleBusinessPage() {
                 <Users className="h-5 w-5 text-blue-600" aria-hidden />
                 Experience & Background
               </h3>
-              <p className="text-slate-700 leading-relaxed">{gbpDescription.whoWeAre}</p>
+              <p className="text-slate-700 leading-relaxed">
+                {gbpDescription.whoWeAre}
+              </p>
             </div>
 
             <div className="mb-8">
@@ -206,7 +214,9 @@ export default function GoogleBusinessPage() {
                 <Home className="h-5 w-5 text-blue-600" aria-hidden />
                 Services & Value
               </h3>
-              <p className="text-slate-700 leading-relaxed">{gbpDescription.whatWeDo}</p>
+              <p className="text-slate-700 leading-relaxed">
+                {gbpDescription.whatWeDo}
+              </p>
             </div>
 
             <div className="mb-8">
@@ -214,7 +224,9 @@ export default function GoogleBusinessPage() {
                 <MapPin className="h-5 w-5 text-blue-600" aria-hidden />
                 Areas Served
               </h3>
-              <p className="text-slate-700 leading-relaxed">{gbpDescription.whereWeServe}</p>
+              <p className="text-slate-700 leading-relaxed">
+                {gbpDescription.whereWeServe}
+              </p>
             </div>
           </section>
 
@@ -235,8 +247,12 @@ export default function GoogleBusinessPage() {
                       aria-hidden
                     />
                     <div>
-                      <h3 className="font-semibold text-slate-900">{service.name}</h3>
-                      <p className="text-sm text-slate-600">{service.description}</p>
+                      <h3 className="font-semibold text-slate-900">
+                        {service.name}
+                      </h3>
+                      <p className="text-sm text-slate-600">
+                        {service.description}
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -252,7 +268,9 @@ export default function GoogleBusinessPage() {
             <div className="bg-blue-50 rounded-xl p-8">
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-3">Primary Markets</h3>
+                  <h3 className="font-bold text-slate-900 mb-3">
+                    Primary Markets
+                  </h3>
                   <ul className="space-y-2">
                     {PRIMARY_SERVICE_AREAS.map((area) => (
                       <li key={area.label}>
@@ -260,7 +278,10 @@ export default function GoogleBusinessPage() {
                           href={area.href}
                           className="flex items-center gap-2 text-slate-800 hover:text-blue-700"
                         >
-                          <MapPin className="h-4 w-4 text-blue-600" aria-hidden />
+                          <MapPin
+                            className="h-4 w-4 text-blue-600"
+                            aria-hidden
+                          />
                           {area.label}
                         </Link>
                       </li>
@@ -268,7 +289,9 @@ export default function GoogleBusinessPage() {
                   </ul>
                 </div>
                 <div>
-                  <h3 className="font-bold text-slate-900 mb-3">Extended Coverage</h3>
+                  <h3 className="font-bold text-slate-900 mb-3">
+                    Extended Coverage
+                  </h3>
                   <ul className="space-y-2">
                     {EXTENDED_SERVICE_AREAS.map((area) => (
                       <li key={area.label}>
@@ -276,7 +299,10 @@ export default function GoogleBusinessPage() {
                           href={area.href}
                           className="flex items-center gap-2 text-slate-800 hover:text-blue-700"
                         >
-                          <MapPin className="h-4 w-4 text-blue-600" aria-hidden />
+                          <MapPin
+                            className="h-4 w-4 text-blue-600"
+                            aria-hidden
+                          />
                           {area.label}
                         </Link>
                       </li>
@@ -308,7 +334,9 @@ export default function GoogleBusinessPage() {
                   <p className="text-xs uppercase tracking-wide text-slate-500 mb-1">
                     {post.type} · {post.publishDate}
                   </p>
-                  <h3 className="font-bold text-slate-900 mb-3">{post.title}</h3>
+                  <h3 className="font-bold text-slate-900 mb-3">
+                    {post.title}
+                  </h3>
                   <pre className="whitespace-pre-wrap text-sm text-slate-700 font-sans mb-4">
                     {post.content}
                   </pre>
@@ -352,14 +380,17 @@ export default function GoogleBusinessPage() {
           {/* Review CTA */}
           <section className="max-w-4xl mx-auto mb-16">
             <div className="bg-gradient-to-r from-yellow-50 to-amber-50 border border-yellow-200 rounded-xl p-8 text-center">
-              <Star className="h-12 w-12 text-yellow-500 mx-auto mb-4" aria-hidden />
+              <Star
+                className="h-12 w-12 text-yellow-500 mx-auto mb-4"
+                aria-hidden
+              />
               <h2 className="text-2xl font-bold text-slate-900 mb-4">
                 Your Review Helps Others Find Quality Service
               </h2>
               <p className="text-slate-600 mb-6 max-w-2xl mx-auto">
-                If Dr. Jan helped you buy or sell a home, please consider sharing
-                your experience. Mention your neighborhood, type of transaction,
-                and what made the experience valuable.
+                If Dr. Jan helped you buy or sell a home, please consider
+                sharing your experience. Mention your neighborhood, type of
+                transaction, and what made the experience valuable.
               </p>
               <a
                 href={GOOGLE_REVIEWS_URL}

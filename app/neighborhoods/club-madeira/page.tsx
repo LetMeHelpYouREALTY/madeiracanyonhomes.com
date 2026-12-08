@@ -14,7 +14,9 @@ export const metadata: Metadata = {
     "Club Madeira homes for sale",
     "Madeira Canyon | Homes by Dr Jan Duffy",
   ],
-  alternates: { canonical: "https://www.madeiracanyonhomes.com/neighborhoods/club-madeira" },
+  alternates: {
+    canonical: "https://www.madeiracanyonhomes.com/neighborhoods/club-madeira",
+  },
   openGraph: {
     title: "Club Madeira Homes | Madeira Canyon Homes",
     description:
@@ -74,7 +76,8 @@ export default function ClubMadeiraPage() {
             "Use Search Homes for Sale on Madeira Canyon Homes (MadeiraCanyonHomes.com), or call Dr. Jan Duffy. The Club Madeira HOA site is for community rules — not for buying or selling a house.",
         },
         {
-          question: "Is the Club Madeira HOA website a real estate brokerage site?",
+          question:
+            "Is the Club Madeira HOA website a real estate brokerage site?",
           answer:
             "No. That site is for the Club Madeira community/HOA. Search homes for sale on Madeira Canyon Homes, then contact Dr. Jan Duffy for help buying or selling.",
         },
@@ -90,8 +93,14 @@ export default function ClubMadeiraPage() {
         },
       ]}
       relatedLinks={[
-        { href: REALSCOUT_SEARCH_URL, label: "Search Club Madeira homes for sale" },
-        { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon overview" },
+        {
+          href: REALSCOUT_SEARCH_URL,
+          label: "Search Club Madeira homes for sale",
+        },
+        {
+          href: "/neighborhoods/madeira-canyon",
+          label: "Madeira Canyon overview",
+        },
         { href: "/guides/club-madeira-hoa", label: "HOA & dues FAQ" },
         { href: "/guides/selling-madeira-canyon", label: "Selling guide" },
         { href: "/compare/madeira-canyon-vs-anthem", label: "vs Anthem" },

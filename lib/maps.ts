@@ -53,7 +53,7 @@ export function getGoogleMapsViewUrl(focus: MapFocus = "office"): string {
 
 export function getGoogleMapsDirectionsUrl(): string {
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
-    MADEIRA_CANYON_MAP.officeQuery
+    MADEIRA_CANYON_MAP.officeQuery,
   )}`;
 }
 

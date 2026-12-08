@@ -137,7 +137,8 @@ export default async function Home() {
         <div className="bg-[var(--mc-ink)] text-[var(--mc-stone)] text-xs px-4 py-2">
           <div className="container mx-auto max-w-5xl">
             <p>
-              Illustrative brand imagery inspired by Madeira Canyon luxury living ·{" "}
+              Illustrative brand imagery inspired by Madeira Canyon luxury
+              living ·{" "}
               <Link
                 href="/photo-credits"
                 className="text-[var(--mc-champagne)] hover:text-white no-underline"
@@ -352,8 +353,8 @@ export default async function Home() {
               />
             </div>
             <p className="mt-6 text-sm text-[var(--mc-ink)]/70">
-              Dr. Jan Duffy, REALTOR® · Madeira Canyon | Homes by Dr Jan Duffy ·
-              Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
+              Dr. Jan Duffy, REALTOR® · Madeira Canyon | Homes by Dr Jan Duffy
+              · Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
             </p>
           </div>
         </section>

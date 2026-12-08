@@ -83,14 +83,20 @@ export default function SellersPage() {
                 Madeira median
               </p>
               <p className="font-display text-3xl">{mc.medianPriceFormatted}</p>
-              <p className="text-sm text-[var(--mc-ink-muted)]">Public 12-mo summaries · {mc.yearOverYearChange}</p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                Public 12-mo summaries · {mc.yearOverYearChange}
+              </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
                 Club Madeira median
               </p>
-              <p className="font-display text-3xl">{club.medianPriceFormatted}</p>
-              <p className="text-sm text-[var(--mc-ink-muted)]">{club.priceBand}</p>
+              <p className="font-display text-3xl">
+                {club.medianPriceFormatted}
+              </p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                {club.priceBand}
+              </p>
             </div>
             <div className="flex flex-col justify-center gap-3">
               <Link
@@ -114,18 +120,24 @@ export default function SellersPage() {
             How we sell Madeira Canyon Homes
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-10 max-w-2xl">
-            Typical Madeira Canyon marketing time recently averages near {mc.daysOnMarket}{" "}
-            days in public summaries — your timeline varies by price and condition.
+            Typical Madeira Canyon marketing time recently averages near{" "}
+            {mc.daysOnMarket} days in public summaries — your timeline varies by
+            price and condition.
           </p>
           <ol className="space-y-8">
             {steps.map((step, i) => (
-              <li key={step.title} className="grid md:grid-cols-[4rem_1fr] gap-4">
+              <li
+                key={step.title}
+                className="grid md:grid-cols-[4rem_1fr] gap-4"
+              >
                 <div className="font-display text-3xl text-[var(--mc-copper)]">
                   {String(i + 1).padStart(2, "0")}
                 </div>
                 <div>
                   <h3 className="font-display text-2xl mb-2">{step.title}</h3>
-                  <p className="text-[var(--mc-ink-muted)] leading-relaxed">{step.body}</p>
+                  <p className="text-[var(--mc-ink-muted)] leading-relaxed">
+                    {step.body}
+                  </p>
                 </div>
               </li>
             ))}
@@ -133,13 +145,24 @@ export default function SellersPage() {
         </section>
 
         <section className="container mx-auto px-4 max-w-5xl mb-20">
-          <h2 className="font-display text-3xl md:text-4xl mb-6">Seller resources</h2>
+          <h2 className="font-display text-3xl md:text-4xl mb-6">
+            Seller resources
+          </h2>
           <ul className="grid md:grid-cols-2 gap-4">
             {[
-              { href: "/guides/selling-madeira-canyon", label: "Full Madeira Canyon selling guide" },
+              {
+                href: "/guides/selling-madeira-canyon",
+                label: "Full Madeira Canyon selling guide",
+              },
               { href: "/home-valuation", label: "Request your village CMA" },
-              { href: "/guides/club-madeira-hoa", label: "Club Madeira HOA notes for sellers" },
-              { href: "/neighborhoods/club-madeira", label: "Club Madeira market context" },
+              {
+                href: "/guides/club-madeira-hoa",
+                label: "Club Madeira HOA notes for sellers",
+              },
+              {
+                href: "/neighborhoods/club-madeira",
+                label: "Club Madeira market context",
+              },
             ].map((item) => (
               <li key={item.href}>
                 <Link
@@ -162,7 +185,8 @@ export default function SellersPage() {
             List with a Madeira Canyon specialist
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-8">
-            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · DrDuffy@MadeiraCanyonHomes.com
+            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 ·
+            DrDuffy@MadeiraCanyonHomes.com
           </p>
           <a
             href="tel:+17025001955"

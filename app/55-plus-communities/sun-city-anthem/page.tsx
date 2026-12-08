@@ -37,11 +37,23 @@ export const metadata: Metadata = {
 
 // Community amenities for schema
 const communityAmenities = [
-  { name: "Championship Golf Courses", description: "Anthem Country Club and Revere Golf Club" },
-  { name: "Anthem Center Clubhouse", description: "64,000 sq ft facility with pools, fitness, and dining" },
-  { name: "Indoor Swimming Pool", description: "Year-round heated indoor pool" },
+  {
+    name: "Championship Golf Courses",
+    description: "Anthem Country Club and Revere Golf Club",
+  },
+  {
+    name: "Anthem Center Clubhouse",
+    description: "64,000 sq ft facility with pools, fitness, and dining",
+  },
+  {
+    name: "Indoor Swimming Pool",
+    description: "Year-round heated indoor pool",
+  },
   { name: "Outdoor Swimming Pool", description: "Resort-style outdoor pool" },
-  { name: "Fitness Center", description: "State-of-the-art fitness equipment and classes" },
+  {
+    name: "Fitness Center",
+    description: "State-of-the-art fitness equipment and classes",
+  },
   { name: "Tennis Courts", description: "Multiple lighted tennis courts" },
   { name: "Pickleball Courts", description: "Dedicated pickleball facilities" },
   { name: "Walking Trails", description: "Miles of walking and hiking trails" },
@@ -88,7 +100,7 @@ const pageSchemas = combineSchemas(
     longitude: -115.0892,
     ageRestriction: "55+",
   }),
-  generateFAQSchema(sunCityAnthemFaqs)
+  generateFAQSchema(sunCityAnthemFaqs),
 );
 
 export default function SunCityAnthemPage() {
@@ -99,7 +111,9 @@ export default function SunCityAnthemPage() {
       <Navbar />
       <PageHero
         title={"Sun City Anthem"}
-        subtitle={"7,100+ homes. Mountain views. Henderson safety. Championship golf."}
+        subtitle={
+          "7,100+ homes. Mountain views. Henderson safety. Championship golf."
+        }
         image={getHero("golf")}
       />
       <main className="pb-16">
@@ -107,16 +121,17 @@ export default function SunCityAnthemPage() {
           {/* Breadcrumb */}
           <div className="max-w-6xl mx-auto mb-6">
             <nav className="text-sm text-slate-500">
-              <Link href="/" className="hover:text-blue-600">Home</Link>
+              <Link href="/" className="hover:text-blue-600">
+                Home
+              </Link>
               {" / "}
-              <Link href="/55-plus-communities" className="hover:text-blue-600">55+ Communities</Link>
+              <Link href="/55-plus-communities" className="hover:text-blue-600">
+                55+ Communities
+              </Link>
               {" / "}
               <span className="text-slate-900">Sun City Anthem</span>
             </nav>
           </div>
-
-          
-
 
           <RealScoutListings />
 
@@ -127,11 +142,15 @@ export default function SunCityAnthemPage() {
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$350K-$1.2M</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  $350K-$1.2M
+                </div>
                 <div className="text-slate-300 text-sm">Price Range</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">$180-$230</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  $180-$230
+                </div>
                 <div className="text-slate-300 text-sm">Monthly HOA</div>
               </div>
               <div className="text-center">
@@ -139,7 +158,9 @@ export default function SunCityAnthemPage() {
                 <div className="text-slate-300 text-sm">Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">55+</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">
+                  55+
+                </div>
                 <div className="text-slate-300 text-sm">Age Requirement</div>
               </div>
             </div>
@@ -152,20 +173,26 @@ export default function SunCityAnthemPage() {
                 About Sun City Anthem
               </h2>
               <p>
-                <strong>Sun City Anthem</strong> brings the legendary Sun City lifestyle to Henderson,
-                Nevada's second-largest city. Built by Del Webb from 1998-2008, this
-                7,100+ home community offers stunning mountain views, championship golf, and
-                resort-caliber amenities—all within Henderson's renowned safety and quality of life.
+                <strong>Sun City Anthem</strong> brings the legendary Sun City
+                lifestyle to Henderson, Nevada's second-largest city. Built by
+                Del Webb from 1998-2008, this 7,100+ home community offers
+                stunning mountain views, championship golf, and resort-caliber
+                amenities—all within Henderson's renowned safety and quality of
+                life.
               </p>
               <p>
-                The community's centerpiece is the Anthem Center, a 64,000 sq ft clubhouse featuring
-                indoor and outdoor pools, fitness facilities, tennis and pickleball courts, a restaurant,
-                and numerous activity rooms. Two championship golf courses—Anthem Country Club and
-                the adjacent Revere Golf Club—provide world-class golf experiences.
+                The community's centerpiece is the Anthem Center, a 64,000 sq ft
+                clubhouse featuring indoor and outdoor pools, fitness
+                facilities, tennis and pickleball courts, a restaurant, and
+                numerous activity rooms. Two championship golf courses—Anthem
+                Country Club and the adjacent Revere Golf Club—provide
+                world-class golf experiences.
               </p>
               <p>
-                Dr. Jan Duffy knows Sun City Anthem intimately and helps buyers understand the community's various phases, elevation differences,
-                and which neighborhoods offer the best mountain or Strip views.
+                Dr. Jan Duffy knows Sun City Anthem intimately and helps buyers
+                understand the community's various phases, elevation
+                differences, and which neighborhoods offer the best mountain or
+                Strip views.
               </p>
             </div>
           </section>
@@ -181,21 +208,34 @@ export default function SunCityAnthemPage() {
                   </h3>
                   <p className="text-slate-700 mb-4">
                     Henderson Police publish crime data online. For 55+ buyers,
-                    this translates to peace of mind, stable property values, and a community that
-                    attracts similar residents who value safety and quality of life.
+                    this translates to peace of mind, stable property values,
+                    and a community that attracts similar residents who value
+                    safety and quality of life.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">#2</div>
-                      <div className="text-sm text-slate-600">Crime Map Online</div>
+                      <div className="text-2xl font-bold text-green-600">
+                        #2
+                      </div>
+                      <div className="text-sm text-slate-600">
+                        Crime Map Online
+                      </div>
                     </div>
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">A+</div>
-                      <div className="text-sm text-slate-600">Livability Score</div>
+                      <div className="text-2xl font-bold text-green-600">
+                        A+
+                      </div>
+                      <div className="text-sm text-slate-600">
+                        Livability Score
+                      </div>
                     </div>
                     <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">Low</div>
-                      <div className="text-sm text-slate-600">Property Crime</div>
+                      <div className="text-2xl font-bold text-green-600">
+                        Low
+                      </div>
+                      <div className="text-sm text-slate-600">
+                        Property Crime
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -213,7 +253,9 @@ export default function SunCityAnthemPage() {
                 <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Trophy className="h-6 w-6 text-green-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Championship Golf</h3>
+                <h3 className="font-bold text-slate-900 mb-2">
+                  Championship Golf
+                </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
                   <li>• Anthem Country Club (members)</li>
                   <li>• Revere Golf Club (public)</li>
@@ -225,7 +267,9 @@ export default function SunCityAnthemPage() {
                 <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Anthem Center (64,000 sf)</h3>
+                <h3 className="font-bold text-slate-900 mb-2">
+                  Anthem Center (64,000 sf)
+                </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
                   <li>• Indoor & outdoor pools</li>
                   <li>• State-of-the-art fitness</li>
@@ -237,7 +281,9 @@ export default function SunCityAnthemPage() {
                 <div className="bg-purple-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
                   <Users className="h-6 w-6 text-purple-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">Active Lifestyle</h3>
+                <h3 className="font-bold text-slate-900 mb-2">
+                  Active Lifestyle
+                </h3>
                 <ul className="text-slate-600 text-sm space-y-1">
                   <li>• 80+ clubs & groups</li>
                   <li>• Organized travel</li>
@@ -257,28 +303,31 @@ export default function SunCityAnthemPage() {
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">Liberty</h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  Original phase with established landscaping. Close to Anthem Center. Most
-                  affordable options starting around $350K.
+                  Original phase with established landscaping. Close to Anthem
+                  Center. Most affordable options starting around $350K.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">Independence</h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  Mid-range pricing with mountain views. Popular floor plans and good lot sizes.
-                  $450K-$700K range.
+                  Mid-range pricing with mountain views. Popular floor plans and
+                  good lot sizes. $450K-$700K range.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
                 <h3 className="font-bold text-slate-900 mb-2">Heritage</h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  Premium section with larger custom homes. Best views, largest lots. $700K-$1M+.
+                  Premium section with larger custom homes. Best views, largest
+                  lots. $700K-$1M+.
                 </p>
               </div>
               <div className="bg-white rounded-xl p-6 border border-slate-200">
-                <h3 className="font-bold text-slate-900 mb-2">Eagle's Landing</h3>
+                <h3 className="font-bold text-slate-900 mb-2">
+                  Eagle's Landing
+                </h3>
                 <p className="text-slate-600 text-sm mb-3">
-                  Elevated homes with panoramic Strip and mountain views. Luxury finishes
-                  throughout. $800K-$1.2M.
+                  Elevated homes with panoramic Strip and mountain views. Luxury
+                  finishes throughout. $800K-$1.2M.
                 </p>
               </div>
             </div>
@@ -288,11 +337,12 @@ export default function SunCityAnthemPage() {
           <section className="mb-16 max-w-4xl mx-auto">
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Sun City Anthem combines everything Henderson is known for—safety, quality, and
-                stunning scenery—with the Del Webb lifestyle. The views from the upper sections
-                are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
-                As a REALTOR®, I help buyers find
-                the right balance of views, price, and proximity to amenities."
+                "Sun City Anthem combines everything Henderson is known
+                for—safety, quality, and stunning scenery—with the Del Webb
+                lifestyle. The views from the upper sections are spectacular,
+                and the Anthem Center rivals any resort clubhouse I've seen. As
+                a REALTOR®, I help buyers find the right balance of views,
+                price, and proximity to amenities."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -306,8 +356,9 @@ export default function SunCityAnthemPage() {
               Discover Sun City Anthem
             </h2>
             <p className="text-xl text-green-100 mb-8">
-              Experience Henderson's premier 55+ community. Dr. Jan Duffy provides tours and
-              expert guidance for Sun City Anthem home buyers.
+              Experience Henderson's premier 55+ community. Dr. Jan Duffy
+              provides tours and expert guidance for Sun City Anthem home
+              buyers.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
@@ -328,7 +379,9 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">
+          Last Updated: January 2026
+        </div>
       </main>
 
       <Footer />

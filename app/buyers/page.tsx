@@ -92,14 +92,20 @@ export default function BuyersPage() {
               <p className="font-display text-3xl text-[var(--mc-ink)]">
                 {mc.medianPriceFormatted}
               </p>
-              <p className="text-sm text-[var(--mc-ink-muted)]">{mc.yearOverYearChange} YoY · public summaries</p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                {mc.yearOverYearChange} YoY · public summaries
+              </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
                 Price band
               </p>
-              <p className="font-display text-3xl text-[var(--mc-ink)]">{mc.priceBand}</p>
-              <p className="text-sm text-[var(--mc-ink-muted)]">Open Madeira to Club Madeira</p>
+              <p className="font-display text-3xl text-[var(--mc-ink)]">
+                {mc.priceBand}
+              </p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                Open Madeira to Club Madeira
+              </p>
             </div>
             <div className="flex flex-col justify-center gap-3">
               <a
@@ -125,13 +131,16 @@ export default function BuyersPage() {
             Madeira Canyon buyer roadmap
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-10 max-w-2xl">
-            Five steps tailored to ZIP 89044 — amenities like Madeira Canyon Park
-            and Club Madeira clubhouse access, plus commute times to the Strip
-            corridor (about 20–30 minutes depending on traffic).
+            Five steps tailored to ZIP 89044 — amenities like Madeira Canyon
+            Park and Club Madeira clubhouse access, plus commute times to the
+            Strip corridor (about 20–30 minutes depending on traffic).
           </p>
           <ol className="space-y-8">
             {steps.map((step, i) => (
-              <li key={step.title} className="grid md:grid-cols-[4rem_1fr] gap-4">
+              <li
+                key={step.title}
+                className="grid md:grid-cols-[4rem_1fr] gap-4"
+              >
                 <div className="font-display text-3xl text-[var(--mc-copper)]">
                   {String(i + 1).padStart(2, "0")}
                 </div>
@@ -139,7 +148,9 @@ export default function BuyersPage() {
                   <h3 className="font-display text-2xl text-[var(--mc-ink)] mb-2">
                     {step.title}
                   </h3>
-                  <p className="text-[var(--mc-ink-muted)] leading-relaxed">{step.body}</p>
+                  <p className="text-[var(--mc-ink-muted)] leading-relaxed">
+                    {step.body}
+                  </p>
                 </div>
               </li>
             ))}
@@ -152,12 +163,30 @@ export default function BuyersPage() {
           </h2>
           <ul className="grid md:grid-cols-2 gap-4">
             {[
-              { href: "/neighborhoods/club-madeira", label: "Club Madeira homes — gated resort village" },
-              { href: "/neighborhoods/madeira-canyon", label: "Madeira Canyon Homes overview" },
-              { href: "/guides/club-madeira-hoa", label: "Club Madeira HOA FAQ" },
-              { href: "/guides/buying-madeira-canyon-homes", label: "Full Madeira Canyon buying guide" },
-              { href: "/guides/madeira-canyon-schools", label: "Assigned schools by address (CCSD)" },
-              { href: "/home-valuation", label: "Compare seller pricing before you bid" },
+              {
+                href: "/neighborhoods/club-madeira",
+                label: "Club Madeira homes — gated resort village",
+              },
+              {
+                href: "/neighborhoods/madeira-canyon",
+                label: "Madeira Canyon Homes overview",
+              },
+              {
+                href: "/guides/club-madeira-hoa",
+                label: "Club Madeira HOA FAQ",
+              },
+              {
+                href: "/guides/buying-madeira-canyon-homes",
+                label: "Full Madeira Canyon buying guide",
+              },
+              {
+                href: "/guides/madeira-canyon-schools",
+                label: "Assigned schools by address (CCSD)",
+              },
+              {
+                href: "/home-valuation",
+                label: "Compare seller pricing before you bid",
+              },
             ].map((item) => (
               <li key={item.href}>
                 <Link
@@ -165,7 +194,9 @@ export default function BuyersPage() {
                   className="flex items-center gap-3 border border-[var(--mc-stone)]/30 bg-white p-4 no-underline hover:border-[var(--mc-copper)]"
                 >
                   <CheckCircle className="h-5 w-5 text-[var(--mc-copper)] shrink-0" />
-                  <span className="text-[var(--mc-ink)] font-medium">{item.label}</span>
+                  <span className="text-[var(--mc-ink)] font-medium">
+                    {item.label}
+                  </span>
                   <ArrowRight className="h-4 w-4 ml-auto text-[var(--mc-ink-muted)]" />
                 </Link>
               </li>
@@ -180,7 +211,8 @@ export default function BuyersPage() {
             Tour Madeira Canyon with Dr. Jan Duffy
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-8">
-            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · Call (702) 500-1955
+            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · Call (702)
+            500-1955
           </p>
           <a
             href="tel:+17025001955"

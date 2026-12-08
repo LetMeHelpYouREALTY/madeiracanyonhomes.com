@@ -80,7 +80,8 @@ export const heroImages = {
   clubMadeiraClubhouse: {
     src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
     alt: "Club Madeira clubhouse terrace overlooking Las Vegas Valley lights at night from Madeira Canyon",
-    caption: "Club Madeira amenities — valley and Strip night views from the clubhouse",
+    caption:
+      "Club Madeira amenities — valley and Strip night views from the clubhouse",
     width: 1280,
     height: 720,
   },
@@ -88,21 +89,24 @@ export const heroImages = {
   anthem: {
     src: `${H}/suburban-neighborhood-street-southwest.jpg`,
     alt: "Anthem Highlands Henderson NV residential street near Madeira Canyon and Club Madeira",
-    caption: "Anthem corridor living — Madeira Canyon, Club Madeira, and nearby Henderson villages",
+    caption:
+      "Anthem corridor living — Madeira Canyon, Club Madeira, and nearby Henderson villages",
     width: 1920,
     height: 1280,
   },
   henderson: {
     src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
     alt: "Henderson Nevada real estate — Madeira Canyon area home exterior for sale",
-    caption: "Henderson homes with Dr. Jan Duffy — Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+    caption:
+      "Henderson homes with Dr. Jan Duffy — Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
     width: 2070,
     height: 1380,
   },
   summerlin: {
     src: `${H}/red-rock-canyon-calico-hills-summerlin-nv.jpg`,
     alt: "Red Rock Canyon Calico Hills near Summerlin Las Vegas Nevada — outdoor lifestyle for home buyers",
-    caption: "Summerlin real estate near Red Rock Canyon National Conservation Area",
+    caption:
+      "Summerlin real estate near Red Rock Canyon National Conservation Area",
     width: 1920,
     height: 1536,
   },
@@ -130,7 +134,8 @@ export const heroImages = {
   pool: {
     src: `${H}/resort-community-pool-henderson-lifestyle.jpg`,
     alt: "Resort-style community pool lifestyle in Henderson NV — Inspirada and master-planned amenities",
-    caption: "Resort amenities compared with Club Madeira and Madeira Canyon living",
+    caption:
+      "Resort amenities compared with Club Madeira and Madeira Canyon living",
     width: 1920,
     height: 1280,
   },
@@ -151,7 +156,8 @@ export const heroImages = {
   desert: {
     src: `${H}/mojave-desert-sunset-southern-nevada.jpg`,
     alt: "Mojave Desert sunset over Southern Nevada mountains near Henderson and Madeira Canyon",
-    caption: "Relocating to Henderson NV — desert lifestyle near Madeira Canyon",
+    caption:
+      "Relocating to Henderson NV — desert lifestyle near Madeira Canyon",
     width: 1920,
     height: 1280,
   },
@@ -165,7 +171,8 @@ export const heroImages = {
   interior: {
     src: `${H}/modern-kitchen-home-buyer-nevada.jpg`,
     alt: "Modern white kitchen with island — buyer expectations for Henderson and Madeira Canyon homes",
-    caption: "Home buying and selling guidance — Madeira Canyon | Homes by Dr Jan Duffy",
+    caption:
+      "Home buying and selling guidance — Madeira Canyon | Homes by Dr Jan Duffy",
     width: 2400,
     height: 3600,
   },
@@ -179,7 +186,8 @@ export const heroImages = {
   sellers: {
     src: `${H}/madeira-canyon-sell-home-staged-kitchen.jpg`,
     alt: "Sell your Madeira Canyon home — staged kitchen prepared for listing photos in Henderson NV",
-    caption: "Sell your Madeira Canyon or Club Madeira home — listing preparation",
+    caption:
+      "Sell your Madeira Canyon or Club Madeira home — listing preparation",
     width: 1280,
     height: 720,
   },
@@ -193,7 +201,8 @@ export const heroImages = {
   fiftyPlus: {
     src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
     alt: "Club Madeira clubhouse terrace — active adult and resort living in Madeira Canyon Henderson",
-    caption: "Club Madeira and Madeira Canyon lifestyle — Homes by Dr Jan Duffy",
+    caption:
+      "Club Madeira and Madeira Canyon lifestyle — Homes by Dr Jan Duffy",
     width: 1280,
     height: 720,
   },
@@ -310,7 +319,8 @@ export function generateImageObjectSchema(image: HeroImage) {
     ? credited.src
     : `${SITE}${credited.src}`;
 
-  const authorName = credited.author || "Madeira Canyon | Homes by Dr Jan Duffy";
+  const authorName =
+    credited.author || "Madeira Canyon | Homes by Dr Jan Duffy";
   const isBrand = credit?.kind === "brand" || !credited.author;
   const creditText = credited.author
     ? `Photo by ${credited.author}${credited.license ? ` · ${credited.license}` : ""}`

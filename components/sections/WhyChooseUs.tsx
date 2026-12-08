@@ -1,4 +1,11 @@
-import { MapPin, FileText, Home, KeyRound, BarChart3, Shield } from "lucide-react";
+import {
+  MapPin,
+  FileText,
+  Home,
+  KeyRound,
+  BarChart3,
+  Shield,
+} from "lucide-react";
 
 const features = [
   {
@@ -51,8 +58,8 @@ export default function WhyChooseUs() {
             Hyperlocal representation for one community
           </h2>
           <p className="text-lg text-[var(--mc-ink-muted)]">
-            If you are buying or selling in Madeira Canyon, you need a realtor who
-            works this map daily — not a valley-wide desk.
+            If you are buying or selling in Madeira Canyon, you need a realtor
+            who works this map daily — not a valley-wide desk.
           </p>
         </div>
 

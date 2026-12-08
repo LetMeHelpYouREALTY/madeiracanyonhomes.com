@@ -19,7 +19,8 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 
 export const metadata: Metadata = {
-  title: "Trilogy at Summerlin Homes for Sale | Luxury Resort 55+ Living | Dr. Jan Duffy",
+  title:
+    "Trilogy at Summerlin Homes for Sale | Luxury Resort 55+ Living | Dr. Jan Duffy",
   description:
     "Trilogy at Summerlin - luxury resort-style 55+ community. Homes from $500K-$1.1M. On-site farm-to-table restaurant, spa, contemporary designs. Dr. Jan Duffy, REALTOR®. Call (702) 500-1955.",
   keywords: [
@@ -67,7 +68,9 @@ export default function TrilogySummerlinPage() {
       <Navbar />
       <PageHero
         title={"Trilogy at Summerlin"}
-        subtitle={"Where five-star resort living meets 55+ community. Farm-to-table dining, world-class spa, and contemporary homes."}
+        subtitle={
+          "Where five-star resort living meets 55+ community. Farm-to-table dining, world-class spa, and contemporary homes."
+        }
         image={getHero("fiftyPlus")}
       />
       <main className="pb-16">
@@ -86,9 +89,6 @@ export default function TrilogySummerlinPage() {
               <span className="text-slate-900">Trilogy at Summerlin</span>
             </nav>
           </div>
-
-          
-
 
           <RealScoutListings />
 
@@ -144,8 +144,9 @@ export default function TrilogySummerlinPage() {
                 plans, designer finishes, and modern smart home technology.
               </p>
               <p>
-                Dr. Jan Duffy serves discerning buyers seeking luxury 55+ options. She understands why buyers choose Trilogy's resort experience
-                over traditional active adult communities.
+                Dr. Jan Duffy serves discerning buyers seeking luxury 55+
+                options. She understands why buyers choose Trilogy's resort
+                experience over traditional active adult communities.
               </p>
             </div>
           </section>
@@ -160,9 +161,9 @@ export default function TrilogySummerlinPage() {
                     The Trilogy Difference: Resort-Style Living
                   </h3>
                   <p className="text-slate-700 mb-4">
-                    Trilogy isn't just a 55+ community with a nice clubhouse—it's
-                    a resort experience you happen to live in. The difference is
-                    in the details.
+                    Trilogy isn't just a 55+ community with a nice
+                    clubhouse—it's a resort experience you happen to live in.
+                    The difference is in the details.
                   </p>
                   <div className="grid md:grid-cols-3 gap-4">
                     <div className="bg-white rounded-lg p-4 text-center">
@@ -321,8 +322,8 @@ export default function TrilogySummerlinPage() {
                     True resort lifestyle, not just amenities
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    On-site restaurant, full-service spa, and hospitality-trained
-                    staff create a resort experience
+                    On-site restaurant, full-service spa, and
+                    hospitality-trained staff create a resort experience
                   </p>
                 </div>
               </div>
@@ -345,8 +346,8 @@ export default function TrilogySummerlinPage() {
                     Boutique community size
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    800+ homes—large enough for vibrant programming, small enough
-                    for genuine community
+                    800+ homes—large enough for vibrant programming, small
+                    enough for genuine community
                   </p>
                 </div>
               </div>
@@ -370,11 +371,11 @@ export default function TrilogySummerlinPage() {
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Trilogy at Summerlin is for buyers who want more than a 55+
-                community—they want a lifestyle. The on-site restaurant, spa, and
-                contemporary homes create an experience you simply can't find
-                elsewhere. As a REALTOR® serving
-                luxury 55+ buyers, I recommend Trilogy to those who appreciate
-                quality and won't settle for ordinary."
+                community—they want a lifestyle. The on-site restaurant, spa,
+                and contemporary homes create an experience you simply can't
+                find elsewhere. As a REALTOR® serving luxury 55+ buyers, I
+                recommend Trilogy to those who appreciate quality and won't
+                settle for ordinary."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -388,8 +389,9 @@ export default function TrilogySummerlinPage() {
               Experience Luxury 55+ Living
             </h2>
             <p className="text-xl text-rose-100 mb-8">
-              Discover why Trilogy at Summerlin sets the standard for resort-style
-              55+ living. Private tours available with Dr. Jan Duffy.
+              Discover why Trilogy at Summerlin sets the standard for
+              resort-style 55+ living. Private tours available with Dr. Jan
+              Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <a
