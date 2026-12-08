@@ -83,50 +83,44 @@ const personSchema = {
 
 const specializations = [
   {
-    title: "Residential Home Sales",
+    title: "Buy Madeira Canyon Homes",
     description:
-      "Single-family homes, condos, and townhomes throughout Las Vegas and Henderson",
+      "Club Madeira, Videiras, and open Madeira buyer representation in Henderson 89044",
   },
   {
-    title: "Luxury Properties ($1M+)",
+    title: "Sell Madeira Canyon Homes",
     description:
-      "The Ridges, MacDonald Highlands, Southern Highlands, and other guard-gated communities",
+      "Village-smart pricing, staging, and marketing for Madeira Canyon listings",
   },
   {
-    title: "New Construction",
+    title: "Club Madeira Luxury",
     description:
-      "Free buyer representation with Toll Brothers, Lennar, Century Communities, and more",
+      "Guard-gated Club Madeira estates, view lots, and remodeled luxury homes",
   },
   {
-    title: "Investment Properties",
+    title: "Madeira Canyon Valuations",
     description:
-      "Rental properties, fix-and-flip opportunities, and portfolio building",
+      "Free CMAs built on same-pocket Madeira Canyon and Club Madeira comps",
   },
   {
-    title: "55+ Active Adult Communities",
+    title: "HOA & Village Guidance",
     description:
-      "Sun City Summerlin, Sun City Anthem, Del Webb Lake Las Vegas expertise",
+      "Club Madeira vs open Madeira rules, dues, and amenity access explained plainly",
   },
   {
-    title: "California Relocation",
+    title: "Relocate into Madeira Canyon",
     description:
-      "Helping CA families transition to Nevada's tax advantages and lower costs",
+      "Out-of-state buyers landing in ZIP 89044 with school and commute clarity",
   },
 ];
 
 const areasServed = [
-  "Las Vegas",
-  "Henderson",
-  "Summerlin",
-  "Green Valley",
-  "North Las Vegas",
-  "Southern Highlands",
-  "Skye Canyon",
-  "Centennial Hills",
-  "The Ridges",
-  "Inspirada",
-  "Mountains Edge",
-  "Spring Valley",
+  "Madeira Canyon",
+  "Club Madeira",
+  "Videiras",
+  "Vareda",
+  "Anthem Highlands (Madeira Canyon)",
+  "Henderson NV 89044",
 ];
 
 export default function AboutPage() {
@@ -138,13 +132,11 @@ export default function AboutPage() {
       />
       <Navbar />
       <PageHero
-        title={"Meet Dr. Jan Duffy, Your Las Vegas REALTOR®"}
-        subtitle={
-          "Dr. Jan Duffy has been licensed since 2008, with 35 years in Las Vegas, and is a Las Vegas REALTOR®. Whether you're buying, selling, investing, or relocating, you'll receive expert guidance with integrity and professio…"
-        }
-        image={getHero("contact")}
+        title="Dr. Jan Duffy — Madeira Canyon realtor"
+        subtitle="Luxury hyperlocal representation for Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira in Henderson, NV 89044."
+        image={getHero("about")}
       />
-      <main className="pb-16">
+      <main className="pb-16 bg-[var(--mc-paper)]">
         <div className="container mx-auto px-4">
           <RealScoutListings />
 
@@ -152,43 +144,31 @@ export default function AboutPage() {
           <section className="mb-16">
             <div className="grid md:grid-cols-2 gap-12 items-start max-w-6xl mx-auto">
               <div>
-                <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                <h2 className="font-display text-3xl md:text-4xl text-[var(--mc-ink)] mb-4">
                   Dr. Jan Duffy
                 </h2>
-                <p className="text-lg text-blue-600 mb-6">
-                  Las Vegas REALTOR®
+                <p className="text-lg text-[var(--mc-copper)] mb-6 font-semibold">
+                  Madeira Canyon | Homes by Dr Jan Duffy · REALTOR®
                 </p>
 
-                <div className="prose prose-lg text-slate-700 mb-8 space-y-4">
+                <div className="prose prose-lg text-[var(--mc-ink-muted)] mb-8 space-y-4">
                   <p>
-                    When you choose to work with me, you're choosing trust,
-                    integrity, and excellence. I've been licensed since 2008 ·
-                    35 years in Las Vegas, and I bring world-class resources and
-                    local expertise to every client I serve.
+                    This brand is exclusively Madeira Canyon. If you are buying
+                    or selling Club Madeira or open Madeira, you get
+                    village-level comps, HOA clarity, and tours that start from
+                    Bonaparte Lane — not a valley-wide feed.
                   </p>
                   <p>
-                    I've led the Dr. Duffy Group to $127M+ in career sales and
-                    helped hundreds of families find their perfect home in Las
-                    Vegas, Henderson, Summerlin, and throughout Southern Nevada.
-                    My expertise spans luxury properties, new construction,
-                    investment real estate, 55+ active adult communities, and
-                    relocations—particularly for California families seeking
-                    Nevada's tax advantages.
+                    Licensed since 2008 with 35 years in Las Vegas, I bring
+                    Berkshire Hathaway HomeServices Nevada Properties resources
+                    to one master plan: Madeira Canyon Homes. Club Madeira
+                    luxury, remodeled mid-villages, and relocators into 89044
+                    are the work.
                   </p>
                   <p>
-                    When you're making the biggest financial decision of your
-                    life, that trust matters. You deserve an agent who puts your
-                    interests first, provides honest advice, and has the
-                    resources to deliver exceptional results.
-                  </p>
-                  <p>
-                    I believe in treating every client like family. Whether
-                    you're a first-time buyer navigating the process for the
-                    first time, a luxury home seeker requiring discretion, or an
-                    investor building a rental portfolio, I provide the same
-                    level of dedication, expertise, and personalized attention.
-                    Real estate is more than a transaction—it's about helping
-                    people find their place in the world.
+                    You get honest pricing against same-pocket solds, discreet
+                    Club Madeira showings, and a single NAP on every page: Suite
+                    A, 2721 Bonaparte Ln, Henderson, NV 89044 · (702) 500-1955.
                   </p>
                 </div>
 

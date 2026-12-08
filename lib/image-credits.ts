@@ -121,6 +121,54 @@ export const imageCredits: ImageCredit[] = [
     kind: "brand",
   },
   {
+    file: "madeira-canyon-realtor-consultation-hero.jpg",
+    title: "Madeira Canyon realtor consultation — canyon-view office desk",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-realtor-consultation-hero.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "madeira-canyon-home-valuation-exterior-hero.jpg",
+    title: "Madeira Canyon home valuation exterior at dusk",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-home-valuation-exterior-hero.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "club-madeira-luxury-estate-pool-hero.jpg",
+    title: "Club Madeira luxury estate infinity pool at twilight",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/club-madeira-luxury-estate-pool-hero.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "madeira-canyon-market-streetscape-hero.jpg",
+    title: "Madeira Canyon market streetscape — luxury cul-de-sac",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-market-streetscape-hero.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl:
+      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
     file: "club-madeira-clubhouse-valley-night-view.jpg",
     title: "Club Madeira–inspired clubhouse terrace valley night view",
     author: "Madeira Canyon | Homes by Dr Jan Duffy",

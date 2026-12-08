@@ -12,227 +12,162 @@ import {
 } from "@/lib/schema";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import { marketStats, officeInfo } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: "FAQ | Madeira Canyon | Homes by Dr Jan Duffy | Madeira Canyon Homes",
+  title: "Madeira Canyon Homes FAQ | Buy & Sell | Dr. Jan Duffy",
   description:
-    "FAQ for Madeira Canyon and Club Madeira home buyers and sellers — Madeira Canyon Homes community questions answered by Dr. Jan Duffy, REALTOR®.",
+    "FAQ for buying and selling Madeira Canyon Homes — Club Madeira HOA, prices, schools, and realtor process with Dr. Jan Duffy in Henderson NV 89044.",
   keywords: [
-    "Madeira Canyon Homes",
-    "Club Madeira FAQ",
-    "Madeira Canyon homes FAQ",
-    "Henderson real estate questions",
-    "BHHS agent questions",
+    "Madeira Canyon Homes FAQ",
+    "Club Madeira HOA questions",
+    "buy Madeira Canyon home FAQ",
+    "sell Madeira Canyon home",
   ],
+  alternates: { canonical: "https://www.madeiracanyonhomes.com/faq" },
 };
 
 const faqCategories = [
   {
-    title: "About Working With Dr. Jan Duffy",
+    title: "Working with a Madeira Canyon realtor",
     faqs: [
       {
-        q: "Why should I choose Dr. Jan Duffy?",
-        a: "Dr. Jan Duffy is a Las Vegas REALTOR® who has been licensed since 2008 · 35 years in Las Vegas, with 500+ transactions and $127M+ in closed volume. When you're making the biggest purchase of your life, that trust matters.",
-      },
-
-      {
-        q: "What areas does Dr. Jan Duffy serve?",
-        a: "Dr. Jan Duffy serves all of Las Vegas, Henderson, North Las Vegas, and surrounding areas, with specialized expertise in Summerlin, The Ridges, Skye Canyon, Southern Highlands, Green Valley, Inspirada, and all Henderson communities.",
+        q: "Why choose Dr. Jan Duffy for Madeira Canyon?",
+        a: "Dr. Jan Duffy focuses this brand exclusively on Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira — from Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Licensed since 2008 with deep Henderson transaction experience.",
       },
       {
-        q: "Does working with Dr. Jan cost more?",
-        a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and experienced representation—often helps homes sell faster and for more money.",
+        q: "What areas does this site cover?",
+        a: "Madeira Canyon only: Club Madeira (The Club at Madeira Canyon), Videiras, and non-gated Madeira streets in ZIP 89044. Compare pages exist only to help you choose Madeira Canyon over nearby villages.",
+      },
+      {
+        q: "How do I contact Madeira Canyon Homes?",
+        a: "Call (702) 500-1955, email DrDuffy@MadeiraCanyonHomes.com, or book Calendly from the contact page. Office hours Mon–Fri 9–6; evenings by appointment for showings.",
       },
     ],
   },
   {
-    title: "Buying a Home in Las Vegas",
+    title: "Buying a Madeira Canyon home",
     faqs: [
       {
-        q: "How long does the home buying process take?",
-        a: "Typically 30-45 days from offer acceptance to closing. Cash purchases can close in as little as 7-14 days. The timeline depends on financing, inspections, and contingencies.",
+        q: "What do Madeira Canyon homes cost?",
+        a: `Public summaries put Madeira Canyon near a ${marketStats.madeiraCanyon.medianPriceFormatted} median (${marketStats.madeiraCanyon.priceBand} band). Club Madeira often lands near ${marketStats.clubMadeira.medianPriceFormatted} with a ${marketStats.clubMadeira.priceBand} public band. Verify with a live CMA.`,
       },
       {
-        q: "Do I need a pre-approval before looking at homes?",
-        a: "Yes, a pre-approval letter is essential. It shows sellers you're serious and gives you a clear budget. Dr. Jan can connect you with trusted local lenders who offer competitive rates.",
+        q: "Do I need pre-approval before touring Club Madeira?",
+        a: "Yes. Club Madeira buyers often need ceilings near $900K–$1.3M+. A pre-approval letter keeps gated tours productive and strengthens offers.",
       },
       {
-        q: "How much do I need for a down payment?",
-        a: "Down payment requirements vary: FHA loans require 3.5%, conventional loans typically 3-20%, and VA/USDA loans may require 0% down. Dr. Jan can connect you with lenders who specialize in various loan programs.",
-      },
-      {
-        q: "Is now a good time to buy in Las Vegas?",
-        a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes still move quickly, but you won't face the bidding wars of 2021-2022.",
-      },
-      {
-        q: "Does Dr. Jan help with new construction homes?",
-        a: "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities—the builder pays the commission, not you. Having representation protects your interests.",
+        q: "How long does a Madeira Canyon purchase take?",
+        a: "Typical financed closings run about 30–45 days after acceptance. Cash can be faster. Marketing time in public Madeira summaries is near 45 days DOM — your deal timeline still depends on inspections and lender.",
       },
     ],
   },
   {
-    title: "Selling Your Home",
+    title: "Selling in Madeira Canyon",
     faqs: [
       {
-        q: "What is my home worth in today's market?",
-        a: "Home values depend on location, condition, size, and recent comparable sales. Dr. Jan provides free, comprehensive home valuations using current market data and her expertise as a REALTOR® licensed since 2008 · 35 years in Las Vegas.",
+        q: "How do I get a Madeira Canyon home valuation?",
+        a: "Request a free CMA on the home valuation page or call (702) 500-1955. We use same-pocket Club Madeira and open Madeira comps — not Zillow alone.",
       },
       {
-        q: "How long will it take to sell my home?",
-        a: "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
-      },
-      {
-        q: "What do I need to do to prepare my home for sale?",
-        a: "Dr. Jan provides a personalized preparation checklist for every listing. Generally, decluttering, minor repairs, fresh paint, and professional photography are the highest-ROI improvements.",
-      },
-      {
-        q: "How will Dr. Jan market my home?",
-        a: "Dr. Jan provides world-class marketing including professional photography, virtual tours, listing exposure on 100+ websites, social media promotion, referral network exposure, and targeted digital advertising.",
-      },
-      {
-        q: "Should I wait for prices to go higher?",
-        a: "Current appreciation of 4.2% YoY suggests prices are stable with gradual increases. Timing the market is difficult—most sellers do better by listing when ready rather than waiting. Dr. Jan can provide a personalized market analysis.",
+        q: "What sells Club Madeira homes faster?",
+        a: "Accurate village pricing, strong twilight photography, staged kitchens for canyon light, and clear HOA disclosures. Overpricing view lots vs same-elevation solds adds DOM.",
       },
     ],
   },
   {
-    title: "Investment Properties",
+    title: "Club Madeira & community",
     faqs: [
       {
-        q: "Is Las Vegas good for real estate investing?",
-        a: "Yes. Las Vegas offers strong rental yields, appreciation potential, no state income tax, and a growing population. However, not all areas perform equally—Dr. Jan can identify neighborhoods with the best investment potential.",
+        q: "What is Club Madeira?",
+        a: "Club Madeira is The Club at Madeira Canyon — a guard-gated village of roughly 546 homes inside Madeira Canyon with resort clubhouse, pool, and valley views.",
       },
       {
-        q: "What kind of returns can I expect?",
-        a: "Returns vary by property type and location. Typical Las Vegas rental properties generate 5-8% cash-on-cash returns. Dr. Jan can analyze specific opportunities and provide realistic projections.",
-      },
-      {
-        q: "Does Dr. Jan help with rental properties?",
-        a: "Yes. Dr. Jan specializes in investment properties and can help identify opportunities, analyze returns, and connect you with property management resources.",
-      },
-    ],
-  },
-  {
-    title: "Relocating to Las Vegas",
-    faqs: [
-      {
-        q: "Can Dr. Jan help with relocations?",
-        a: "Absolutely! Dr. Jan can coordinate with agents in your current city through her referral network while providing expert guidance on Las Vegas neighborhoods, schools, and communities.",
-      },
-      {
-        q: "What are the best neighborhoods for families?",
-        a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities.",
-      },
-      {
-        q: "How is the cost of living in Las Vegas?",
-        a: "Las Vegas offers lower costs than most major metros, especially California. No state income tax, affordable housing compared to coastal cities, and reasonable utility costs make it attractive for relocators.",
-      },
-    ],
-  },
-  {
-    title: "Working with Dr. Jan Duffy",
-    faqs: [
-      {
-        q: "What is Dr. Jan Duffy's experience?",
-        a: "Dr. Jan has been licensed since 2008 · 35 years in Las Vegas, backed by $127M+ in Dr. Duffy Group career sales and 500+ satisfied clients. She specializes in residential, luxury, investment, and relocation services throughout Southern Nevada.",
-      },
-      {
-        q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Office located at Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
-      },
-      {
-        q: "What areas does Dr. Jan cover?",
-        a: "Primary focus is Madeira Canyon and Club Madeira in Henderson, NV (Madeira Canyon Homes), plus Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market.",
-      },
-      {
-        q: "Is this the Club Madeira HOA website?",
-        a: "No. The Club Madeira HOA has its own community site. Madeira Canyon Homes is Dr. Jan Duffy — for buying and selling in Madeira Canyon and Club Madeira. Use Search Homes for Sale to browse listings.",
+        q: "Is the Club Madeira HOA site a brokerage?",
+        a: "No. HOA community sites cover covenants and amenities. Search and representation for Madeira Canyon Homes run through MadeiraCanyonHomes.com and Dr. Jan Duffy.",
       },
     ],
   },
 ];
 
-// Flatten all FAQs for schema generation
-const allFaqs = faqCategories.flatMap((category) =>
-  category.faqs.map((faq) => ({
-    question: faq.q,
-    answer: faq.a,
-  })),
-);
-
-// Combined page schemas including all FAQs
-const pageSchemas = combineSchemas(
-  generateWebPageSchema({
-    name: "Frequently Asked Questions | Berkshire Hathaway HomeServices Las Vegas",
-    description:
-      "Comprehensive FAQ about Las Vegas real estate, buying, selling, investing, and working with Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties.",
-    url: "/faq",
-    dateModified: "2026-01-25",
-  }),
-  generateFAQSchema(allFaqs),
+const flatFaqs = faqCategories.flatMap((c) =>
+  c.faqs.map((f) => ({ question: f.q, answer: f.a })),
 );
 
 export default function FAQPage() {
+  const hero = getHero("services");
+  const schemas = combineSchemas(
+    generateWebPageSchema({
+      name: "Madeira Canyon Homes FAQ",
+      description: metadata.description as string,
+      url: "https://www.madeiracanyonhomes.com/faq",
+    }),
+    generateFAQSchema(flatFaqs),
+  );
+
   return (
     <>
-      {/* Combined JSON-LD Schema: WebPage + FAQPage (all categories) */}
-      <SchemaScript schema={pageSchemas} id="faq-page-schema" />
+      <SchemaScript schema={schemas} />
       <Navbar />
       <PageHero
-        title={"Frequently Asked Questions"}
-        subtitle={
-          "Everything you need to know about working with Dr. Jan Duffy in Las Vegas"
-        }
-        image={getHero("interior")}
+        title="Madeira Canyon Homes FAQ"
+        subtitle="Straight answers for buyers and sellers in Club Madeira and open Madeira — Henderson NV 89044."
+        image={hero}
       />
-      <main className="pb-16">
-        <div className="container mx-auto px-4">
-          <RealScoutListings />
+      <main className="pb-16 bg-[var(--mc-paper)]">
+        <div className="container mx-auto px-4 max-w-3xl mt-10 space-y-12">
+          {faqCategories.map((cat) => (
+            <section key={cat.title}>
+              <h2 className="font-display text-2xl text-[var(--mc-ink)] mb-4">
+                {cat.title}
+              </h2>
+              <div className="space-y-4">
+                {cat.faqs.map((faq) => (
+                  <div
+                    key={faq.q}
+                    className="border border-[var(--mc-stone)]/25 bg-white p-5"
+                  >
+                    <h3 className="font-semibold text-[var(--mc-ink)] mb-2">
+                      {faq.q}
+                    </h3>
+                    <p className="text-sm text-[var(--mc-ink-muted)] leading-relaxed">
+                      {faq.a}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
 
-          {/* FAQ Categories */}
-          <div className="max-w-4xl mx-auto space-y-12">
-            {faqCategories.map((category) => (
-              <section key={category.title}>
-                <h2 className="text-2xl font-bold text-slate-900 mb-6 pb-2 border-b border-slate-200">
-                  {category.title}
-                </h2>
-                <div className="space-y-4">
-                  {category.faqs.map((faq, index) => (
-                    <div key={index} className="bg-slate-50 rounded-lg p-6">
-                      <h3 className="font-bold text-slate-900 mb-2">{faq.q}</h3>
-                      <p className="text-slate-600">{faq.a}</p>
-                    </div>
-                  ))}
-                </div>
-              </section>
-            ))}
-          </div>
+          <section>
+            <RealScoutListings />
+          </section>
 
-          {/* CTA */}
-          <section className="mt-16 text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Still Have Questions?
+          <section className="text-center border border-[var(--mc-stone)]/25 bg-white p-8">
+            <h2 className="font-display text-2xl text-[var(--mc-ink)] mb-2">
+              Still have a Madeira Canyon question?
             </h2>
-            <p className="text-xl text-blue-100 mb-8">
-              Dr. Jan Duffy is happy to answer any questions about Las Vegas
-              real estate or working together.
+            <p className="text-[var(--mc-ink-muted)] mb-4">
+              {officeInfo.address.full}
             </p>
-            <a
-              href="tel:+17025001955"
-              className="inline-flex items-center bg-white text-blue-600 px-8 py-4 rounded-md font-bold text-lg hover:bg-blue-50 transition-colors"
-            >
-              <Phone className="h-5 w-5 mr-2" />
-              Call (702) 500-1955
-            </a>
+            <div className="flex flex-wrap justify-center gap-3">
+              <a
+                href="tel:+17025001955"
+                className="inline-flex items-center gap-2 bg-[var(--mc-copper)] text-[var(--mc-ink)] px-5 py-3 font-semibold no-underline"
+              >
+                <Phone className="h-5 w-5" />
+                (702) 500-1955
+              </a>
+              <Link
+                href="/contact"
+                className="inline-flex border border-[var(--mc-ink)] text-[var(--mc-ink)] px-5 py-3 font-semibold no-underline"
+              >
+                Contact page
+              </Link>
+            </div>
           </section>
         </div>
-
-        {/* Last Updated */}
-        <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
-        </div>
       </main>
-
       <Footer />
     </>
   );
