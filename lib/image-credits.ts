@@ -23,7 +23,7 @@ const U = "https://unsplash.com/photos";
 const C = "https://commons.wikimedia.org/wiki/File:";
 
 export const imageCredits: ImageCredit[] = [
-  // Brand / site originals
+  // Brand / site originals — license MUST be a URL for Google Image metadata
   {
     file: "madeira-canyon-henderson-nv-home-exterior-1.jpg",
     title: "Madeira Canyon Henderson home exterior",
@@ -32,6 +32,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-1.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -42,6 +43,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -52,6 +54,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-3.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
   {
@@ -62,6 +65,62 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-area-single-family-home-nv.jpg",
     license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "madeira-canyon-luxury-home-dusk-hero.jpg",
+    title: "Luxury Madeira Canyon–inspired home exterior at dusk",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-luxury-home-dusk-hero.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "madeira-canyon-buy-home-interior-views.jpg",
+    title: "Buy a Madeira Canyon home — canyon-view living room",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-buy-home-interior-views.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "madeira-canyon-sell-home-staged-kitchen.jpg",
+    title: "Sell your Madeira Canyon home — staged kitchen for listing photos",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-sell-home-staged-kitchen.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "club-madeira-gated-entrance-dusk.jpg",
+    title: "Club Madeira–inspired gated entrance at dusk",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/club-madeira-gated-entrance-dusk.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    kind: "brand",
+  },
+  {
+    file: "club-madeira-clubhouse-valley-night-view.jpg",
+    title: "Club Madeira–inspired clubhouse terrace valley night view",
+    author: "Madeira Canyon | Homes by Dr Jan Duffy",
+    authorUrl: "https://www.madeiracanyonhomes.com/about",
+    sourceUrl:
+      "https://www.madeiracanyonhomes.com/images/hero/club-madeira-clubhouse-valley-night-view.jpg",
+    license: "All rights reserved (site brand asset)",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     kind: "brand",
   },
 

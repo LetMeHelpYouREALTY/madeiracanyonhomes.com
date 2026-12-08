@@ -16,10 +16,10 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           {/* Company Info */}
           <div>
-            <h3 className="font-bold text-xl mb-4">Madeira Canyon | Homes by Dr Jan Duffy</h3>
+            <h3 className="font-display font-semibold text-xl mb-4">Madeira Canyon | Homes by Dr Jan Duffy</h3>
             <p className="text-slate-300 mb-4 text-sm">
-              Buy and sell in Madeira Canyon and Club Madeira, Henderson, NV
-              (Madeira Canyon Homes). Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.
+              Luxury Madeira Canyon Homes — buy and sell Club Madeira, Videiras,
+              and open Madeira. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.
             </p>
             <div className="flex space-x-4">
               <a

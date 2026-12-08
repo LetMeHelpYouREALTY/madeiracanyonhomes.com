@@ -4,7 +4,7 @@
 export const siteConfig = {
   name: "Madeira Canyon | Homes by Dr Jan Duffy",
   fullName: "Berkshire Hathaway HomeServices Nevada Properties",
-  tagline: "Madeira Canyon & Club Madeira Homes in Henderson, NV",
+  tagline: "Luxury Madeira Canyon & Club Madeira Homes in Henderson, NV",
   /** Primary brand line for titles and Open Graph */
   brandLine: "Madeira Canyon | Homes by Dr Jan Duffy",
   brandName: "Berkshire Hathaway HomeServices",
@@ -13,16 +13,17 @@ export const siteConfig = {
   /** Primary SEO focus keyword: Madeira Canyon Homes (Club Madeira / Madeira Canyon searches) */
   primaryKeyword: "Madeira Canyon Homes",
   description:
-    "Buy or sell Madeira Canyon and Club Madeira homes in Henderson, NV. Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, 89044.",
+    "Luxury Madeira Canyon Homes for sale — buy or sell Club Madeira, Videiras, and open Madeira with Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
   keywords: [
     "Madeira Canyon Homes",
-    "Club Madeira HOA",
-    "Club Madeira Henderson",
-    "Madeira Canyon homes",
-    "Madeira Canyon Henderson",
     "Madeira Canyon Homes for Sale",
+    "Buy Madeira Canyon home",
+    "Sell Madeira Canyon home",
+    "Club Madeira homes",
+    "Club Madeira Henderson",
+    "Videiras Henderson",
+    "Madeira Canyon realtor",
     "Homes by Dr Jan Duffy",
-    "Henderson NV real estate",
   ],
 };
 
@@ -55,9 +56,27 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics (Updated January 2026)
+// Market Statistics — Madeira Canyon hyperlocal (public summaries, Dec 2026)
+// Verify with a live CMA before quoting a specific address.
 export const marketStats = {
-  lastUpdated: "January 2026",
+  lastUpdated: "December 2026",
+  madeiraCanyon: {
+    medianPrice: 745000,
+    medianPriceFormatted: "$745K",
+    yearOverYearChange: "+8%",
+    daysOnMarket: 45,
+    priceBand: "$515K–$2M+",
+    pricePerSqFt: 296,
+    note: "Public 12-mo neighborhood median; Club Madeira and Videiras often trade higher.",
+  },
+  clubMadeira: {
+    medianPrice: 1130000,
+    medianPriceFormatted: "$1.13M",
+    yearOverYearChange: "+2%",
+    daysOnMarket: 45,
+    priceBand: "$900K–$1.3M+",
+    note: "The Club at Madeira Canyon — Q2 2026 public market summaries.",
+  },
   lasVegas: {
     medianPrice: 450000,
     medianPriceFormatted: "$450,000",
@@ -68,11 +87,11 @@ export const marketStats = {
     inventoryMonths: 2.1,
   },
   henderson: {
-    medianPrice: 485000,
-    medianPriceFormatted: "$485,000",
-    yearOverYearChange: "+5.1%",
-    daysOnMarket: 24,
-    activeListings: 1280,
+    medianPrice: 520000,
+    medianPriceFormatted: "$520,000",
+    yearOverYearChange: "+1%",
+    daysOnMarket: 51,
+    activeListings: 1922,
   },
   summerlin: {
     medianPrice: 625000,

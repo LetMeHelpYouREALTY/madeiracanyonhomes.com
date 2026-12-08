@@ -43,27 +43,48 @@ function withCredit<T extends HeroImage>(image: T): T & Partial<ImageCredit> {
 
 export const heroImages = {
   default: {
-    src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
-    alt: "Madeira Canyon homes for sale in Henderson NV — modern single-family exterior with pool near Club Madeira",
+    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
+    alt: "Luxury Madeira Canyon homes for sale in Henderson NV — desert modern exterior at dusk near Club Madeira",
     caption: "Madeira Canyon | Homes by Dr Jan Duffy — Henderson, NV 89044",
-    width: 2070,
-    height: 1380,
+    width: 1280,
+    height: 720,
   },
   madeiraCanyon: {
-    // Best full-bleed Madeira Canyon hero: bright landscape, pool/patio, clean (no stock watermarks)
-    src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
-    alt: "Madeira Canyon Henderson Nevada home for sale — modern exterior with pool and patio in ZIP 89044",
+    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
+    alt: "Madeira Canyon Henderson Nevada luxury home for sale — dusk exterior with desert landscaping in ZIP 89044",
     caption: "Buy and sell Madeira Canyon homes with Dr. Jan Duffy, REALTOR®",
-    width: 2070,
-    height: 1380,
+    width: 1280,
+    height: 720,
+  },
+  madeiraCanyonBuy: {
+    src: `${H}/madeira-canyon-buy-home-interior-views.jpg`,
+    alt: "Buy a home in Madeira Canyon — canyon-view living room with floor-to-ceiling glass in Henderson NV",
+    caption: "Buyer representation for Madeira Canyon and Club Madeira homes",
+    width: 1280,
+    height: 720,
+  },
+  madeiraCanyonSell: {
+    src: `${H}/madeira-canyon-sell-home-staged-kitchen.jpg`,
+    alt: "Sell your Madeira Canyon home — staged kitchen and great room prepared for listing photos",
+    caption: "Seller marketing for Madeira Canyon Homes listings",
+    width: 1280,
+    height: 720,
   },
   clubMadeira: {
-    src: `${H}/las-vegas-strip-skyline-blue-diamond-hill-nv.jpg`,
-    alt: "Las Vegas Strip skyline views from elevated Henderson ridges near Club Madeira and Madeira Canyon",
-    caption: "Club Madeira buyers searching Madeira Canyon Homes often pay a premium for valley and Strip views",
-    width: 1920,
-    height: 1280,
+    src: `${H}/club-madeira-gated-entrance-dusk.jpg`,
+    alt: "Club Madeira guard-gated entrance at dusk — The Club at Madeira Canyon Henderson NV",
+    caption: "Club Madeira homes inside Madeira Canyon — gated resort village",
+    width: 1280,
+    height: 720,
   },
+  clubMadeiraClubhouse: {
+    src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
+    alt: "Club Madeira clubhouse terrace overlooking Las Vegas Valley lights at night from Madeira Canyon",
+    caption: "Club Madeira amenities — valley and Strip night views from the clubhouse",
+    width: 1280,
+    height: 720,
+  },
+
   anthem: {
     src: `${H}/suburban-neighborhood-street-southwest.jpg`,
     alt: "Anthem Highlands Henderson NV residential street near Madeira Canyon and Club Madeira",
@@ -149,46 +170,46 @@ export const heroImages = {
     height: 3600,
   },
   buyers: {
-    src: `${H}/home-keys-closing-day-real-estate.jpg`,
-    alt: "House keys on closing day — buying a home in Madeira Canyon or Club Madeira Henderson NV",
+    src: `${H}/madeira-canyon-buy-home-interior-views.jpg`,
+    alt: "Buy a home in Madeira Canyon — canyon-view living room with floor-to-ceiling glass in Henderson NV",
     caption: "How to buy a Madeira Canyon home with Dr. Jan Duffy",
-    width: 1920,
-    height: 1280,
+    width: 1280,
+    height: 720,
   },
   sellers: {
-    src: `${H}/staged-home-interior-open-house-nevada.jpg`,
-    alt: "Staged living room ready for open house — selling in Henderson and Madeira Canyon Nevada",
+    src: `${H}/madeira-canyon-sell-home-staged-kitchen.jpg`,
+    alt: "Sell your Madeira Canyon home — staged kitchen prepared for listing photos in Henderson NV",
     caption: "Sell your Madeira Canyon or Club Madeira home — listing preparation",
-    width: 2400,
-    height: 1266,
+    width: 1280,
+    height: 720,
   },
   modern: {
-    src: `${H}/henderson-style-modern-home-curb-appeal.jpg`,
-    alt: "Modern single-family home exterior in Henderson Nevada for sale",
-    caption: "Listings and modern homes — MadeiraCanyonHomes.com",
-    width: 1920,
-    height: 1274,
+    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
+    alt: "Modern Madeira Canyon–area home exterior for sale in Henderson Nevada",
+    caption: "Madeira Canyon Homes listings — MadeiraCanyonHomes.com",
+    width: 1280,
+    height: 720,
   },
   fiftyPlus: {
-    src: `${H}/active-adult-community-living-room-light.jpg`,
-    alt: "Bright active-adult community living space — 55+ homes near Summerlin and Anthem Nevada",
-    caption: "55+ communities in Las Vegas and Henderson — Sun City, Del Webb, and more",
-    width: 1920,
-    height: 1280,
+    src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
+    alt: "Club Madeira clubhouse terrace — active adult and resort living in Madeira Canyon Henderson",
+    caption: "Club Madeira and Madeira Canyon lifestyle — Homes by Dr Jan Duffy",
+    width: 1280,
+    height: 720,
   },
   contact: {
-    src: `${H}/madeira-canyon-henderson-nv-home-exterior-3.jpg`,
-    alt: "Contact Madeira Canyon Homes by Dr Jan Duffy — Henderson NV office near Bonaparte Lane",
+    src: `${H}/club-madeira-gated-entrance-dusk.jpg`,
+    alt: "Contact Madeira Canyon Homes by Dr Jan Duffy — Club Madeira entrance near Bonaparte Lane Henderson NV",
     caption: "Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · (702) 500-1955",
-    width: 2070,
-    height: 1380,
+    width: 1280,
+    height: 720,
   },
   services: {
-    src: `${H}/madeira-canyon-area-single-family-home-nv.jpg`,
+    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
     alt: "Full-service real estate for Madeira Canyon and Club Madeira Henderson Nevada homes",
     caption: "Buyer and seller services — Dr. Jan Duffy, REALTOR®",
     width: 1280,
-    height: 1280,
+    height: 720,
   },
   stripDusk: {
     src: `${H}/las-vegas-boulevard-strip-dusk-nv.jpg`,
@@ -209,36 +230,36 @@ export const heroByRoute: Record<string, HeroImageKey> = {
   "/services": "services",
   "/faq": "interior",
   "/listings": "modern",
-  "/home-valuation": "sellers",
-  "/buyers": "buyers",
-  "/buyers/first-time-buyers": "buyers",
-  "/buyers/california-relocator": "desert",
-  "/buyers/luxury-homes-las-vegas": "luxury",
-  "/sellers": "sellers",
-  "/sellers/move-up": "modern",
-  "/sellers/downsizing": "fiftyPlus",
-  "/sellers/divorce-probate": "interior",
-  "/sellers/relocation": "desert",
-  "/relocation": "desert",
-  "/luxury-homes": "luxury",
-  "/new-construction": "newConstruction",
-  "/investment-properties": "modern",
-  "/why-berkshire-hathaway": "stripDusk",
-  "/market-report": "skyline",
-  "/market-update": "skyline",
-  "/market-insights": "skyline",
+  "/home-valuation": "madeiraCanyonSell",
+  "/buyers": "madeiraCanyonBuy",
+  "/buyers/first-time-buyers": "madeiraCanyonBuy",
+  "/buyers/california-relocator": "madeiraCanyonBuy",
+  "/buyers/luxury-homes-las-vegas": "clubMadeiraClubhouse",
+  "/sellers": "madeiraCanyonSell",
+  "/sellers/move-up": "madeiraCanyonSell",
+  "/sellers/downsizing": "madeiraCanyonSell",
+  "/sellers/divorce-probate": "madeiraCanyonSell",
+  "/sellers/relocation": "madeiraCanyonSell",
+  "/relocation": "madeiraCanyon",
+  "/luxury-homes": "clubMadeiraClubhouse",
+  "/new-construction": "madeiraCanyon",
+  "/investment-properties": "madeiraCanyon",
+  "/why-berkshire-hathaway": "madeiraCanyon",
+  "/market-report": "madeiraCanyon",
+  "/market-update": "madeiraCanyon",
+  "/market-insights": "madeiraCanyon",
   "/google-business": "contact",
   "/guides": "madeiraCanyon",
-  "/guides/buying-madeira-canyon-homes": "buyers",
-  "/guides/selling-madeira-canyon": "sellers",
+  "/guides/buying-madeira-canyon-homes": "madeiraCanyonBuy",
+  "/guides/selling-madeira-canyon": "madeiraCanyonSell",
   "/guides/club-madeira-hoa": "clubMadeira",
-  "/guides/henderson-relocation": "desert",
+  "/guides/henderson-relocation": "madeiraCanyon",
   "/guides/madeira-canyon-schools": "madeiraCanyon",
-  "/compare": "henderson",
-  "/compare/madeira-canyon-vs-inspirada": "pool",
-  "/compare/madeira-canyon-vs-anthem": "anthem",
-  "/compare/madeira-canyon-vs-cadence": "newConstruction",
-  "/neighborhoods": "henderson",
+  "/compare": "madeiraCanyon",
+  "/compare/madeira-canyon-vs-inspirada": "madeiraCanyon",
+  "/compare/madeira-canyon-vs-anthem": "madeiraCanyon",
+  "/compare/madeira-canyon-vs-cadence": "madeiraCanyon",
+  "/neighborhoods": "madeiraCanyon",
   "/neighborhoods/madeira-canyon": "madeiraCanyon",
   "/neighborhoods/club-madeira": "clubMadeira",
   "/neighborhoods/anthem": "anthem",
@@ -274,6 +295,13 @@ export function getHero(key: HeroImageKey): HeroImage {
   return withCredit(heroImages[key]);
 }
 
+const PHOTO_CREDITS_URL = `${SITE}/photo-credits`;
+const BRAND_LICENSE_URL = `${PHOTO_CREDITS_URL}#brand-license`;
+
+function isHttpUrl(value: string | undefined): value is string {
+  return Boolean(value && /^https?:\/\//i.test(value));
+}
+
 /** ImageObject JSON-LD for AEO / GEO image understanding + author credit */
 export function generateImageObjectSchema(image: HeroImage) {
   const credited = withCredit(image);
@@ -287,6 +315,18 @@ export function generateImageObjectSchema(image: HeroImage) {
   const creditText = credited.author
     ? `Photo by ${credited.author}${credited.license ? ` · ${credited.license}` : ""}`
     : "Madeira Canyon | Homes by Dr Jan Duffy";
+
+  const licenseUrl = isHttpUrl(credited.licenseUrl)
+    ? credited.licenseUrl
+    : isBrand
+      ? BRAND_LICENSE_URL
+      : undefined;
+
+  const acquireLicensePage = isBrand
+    ? BRAND_LICENSE_URL
+    : isHttpUrl(credited.sourceUrl)
+      ? credited.sourceUrl
+      : PHOTO_CREDITS_URL;
 
   const creatorEntity = isBrand
     ? {
@@ -311,10 +351,8 @@ export function generateImageObjectSchema(image: HeroImage) {
     ...(credited.caption && { caption: credited.caption }),
     ...(credited.width && { width: credited.width }),
     ...(credited.height && { height: credited.height }),
-    ...(credited.license && {
-      license: credited.licenseUrl || credited.license,
-    }),
-    ...(credited.sourceUrl && { acquireLicensePage: credited.sourceUrl }),
+    ...(licenseUrl && { license: licenseUrl }),
+    acquireLicensePage,
     creator: creatorEntity,
     author: creatorEntity,
     copyrightHolder: isBrand

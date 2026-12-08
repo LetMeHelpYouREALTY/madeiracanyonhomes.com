@@ -178,6 +178,36 @@ export default function PhotoCreditsPage() {
             .
           </p>
 
+          <section
+            id="brand-license"
+            className="mb-12 scroll-mt-24 border border-slate-200 bg-slate-50 p-6"
+          >
+            <h2 className="text-xl font-bold text-slate-900 mb-2">
+              Brand image license
+            </h2>
+            <p className="text-sm text-slate-700 leading-relaxed mb-3">
+              Site-original and Madeira Canyon–inspired brand photography credited
+              to Madeira Canyon | Homes by Dr Jan Duffy is all rights reserved.
+              Images may be viewed on this website for marketing Madeira Canyon
+              and Club Madeira real estate services. Republication or commercial
+              reuse requires written permission.
+            </p>
+            <p className="text-sm text-slate-600">
+              Licensing inquiries:{" "}
+              <a
+                href="mailto:DrDuffy@MadeiraCanyonHomes.com"
+                className="text-blue-700 hover:underline"
+              >
+                DrDuffy@MadeiraCanyonHomes.com
+              </a>{" "}
+              or call{" "}
+              <a href="tel:+17025001955" className="text-blue-700 hover:underline">
+                (702) 500-1955
+              </a>
+              .
+            </p>
+          </section>
+
           <CreditTable title="Brand photography (site originals)" kind="brand" />
           <CreditTable
             title="Wikimedia Commons (attribution required)"

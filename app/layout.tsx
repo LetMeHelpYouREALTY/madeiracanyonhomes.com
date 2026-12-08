@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
+import { Cormorant_Garamond, Outfit } from "next/font/google";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig } from "@/lib/domain-config";
@@ -10,6 +10,20 @@ import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { generateLocalBusinessSchema } from "@/lib/gbp-schema";
 import { siteConfig } from "@/lib/site-config";
 import AutoBreadcrumbJsonLd from "@/components/seo/AutoBreadcrumbJsonLd";
+
+const display = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const sans = Outfit({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-sans",
+  display: "swap",
+});
 
 const SITE_URL =
   (process.env.NEXT_PUBLIC_SITE_URL || siteConfig.url).replace(/\/$/, "") ||
@@ -23,7 +37,7 @@ export async function generateMetadata(): Promise<Metadata> {
     domain.replace(/^www\./, "").toLowerCase() === "madeiracanyonhomes.com" ||
     !domain;
   const title = isMadeira
-    ? "Madeira Canyon | Homes by Dr Jan Duffy | Madeira Canyon Homes"
+    ? "Madeira Canyon Homes for Sale | Luxury Realtor Dr. Jan Duffy"
     : `${config.neighborhood} | Dr. Jan Duffy, REALTOR®`;
 
   const googleVerification =
@@ -107,7 +121,7 @@ export default function RootLayout({
   const localBusinessSchema = generateLocalBusinessSchema();
 
   return (
-    <html lang="en" className={GeistSans.className}>
+    <html lang="en" className={`${sans.variable} ${display.variable} ${sans.className}`}>
       <head>
         {/* dns-prefetch only — full preconnect steals early bandwidth from LCP hero */}
         <link rel="dns-prefetch" href="https://em.realscout.com" />
