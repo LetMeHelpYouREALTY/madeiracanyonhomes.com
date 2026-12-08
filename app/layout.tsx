@@ -3,7 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig } from "@/lib/domain-config";
-import { Analytics } from "@vercel/analytics/react";
+import { Analytics } from "@vercel/analytics/next";
 import CalendlyProvider from "@/components/calendly/CalendlyProvider";
 import DeferredWidgetTracker from "@/components/analytics/DeferredWidgetTracker";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
