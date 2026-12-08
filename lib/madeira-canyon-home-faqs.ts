@@ -26,4 +26,18 @@ export const madeiraCanyonHomeFaqs: FAQ[] = [
     answer:
       "Ask Dr. Jan Duffy for a free comparative market analysis of your Madeira Canyon home. You can request one on this site's Home Valuation page.",
   },
+  // Longer, conversational Q&As for AI Mode / AI Overviews query fan-out
+  // (Google Search Central, Dec 2026 — AI Mode queries average ~3× classic length)
+  {
+    question:
+      "If I am relocating from California, how should I compare Club Madeira to open Madeira Canyon streets in Henderson?",
+    answer:
+      "Start with lifestyle and HOA rules, then price. Club Madeira is guard-gated with resort-style clubhouse amenities and often prices higher for view lots. Open Madeira streets and enclaves such as Videiras trade on elevation, updates, and square footage without the same Club package. Tour both on the same trip, keep bed/bath and budget filters identical, and ask for village-level solds in ZIP 89044 rather than a Henderson city average.",
+  },
+  {
+    question:
+      "What should I verify in the HOA package before I write an offer on a Madeira Canyon or Club Madeira home?",
+    answer:
+      "Confirm which association owns the address, current dues and special assessments, rental and age rules, exterior design guidelines, and amenity access. Club Madeira and the main Madeira Canyon HOA are separate. Order the package early so escrow does not stall, and have your agent flag deal-breaking clauses before inspection deadlines.",
+  },
 ];

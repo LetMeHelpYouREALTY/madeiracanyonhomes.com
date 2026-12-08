@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import CalendlyCTASection from "@/components/calendly/CalendlyCTASection";
 import MadeiraCanyonMap from "@/components/maps/MadeiraCanyonMap";
+import GoogleFavoritesButton from "@/components/seo/GoogleFavoritesButton";
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -329,6 +330,9 @@ export default function Footer() {
               Berkshire Hathaway HomeServices Nevada Properties since September
               2008 · License S.0197614.LLC
             </p>
+            <div className="mt-4 flex justify-center">
+              <GoogleFavoritesButton theme="dark" label="source" />
+            </div>
           </div>
         </div>
       </footer>

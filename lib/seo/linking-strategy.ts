@@ -134,6 +134,20 @@ export const externalLinkOutreach = [
   "Guest or partner pages: Anthem Highlands community blogs citing Madeira Canyon Homes",
 ] as const;
 
+/**
+ * Google Search Console ops for generative AI (Dec 2026 Search Central).
+ * Manual GSC/UI steps — not automatable in this repo.
+ * @see https://developers.google.com/search/blog
+ */
+export const gscGenerativeAiChecklist = [
+  "Verify Domain property + URL-prefix https://www.madeiracanyonhomes.com/",
+  "Performance → Search appearance / generative AI features: monitor AI Overviews + AI Mode clicks, CTR, impression share",
+  "Confirm Favorites button loads (footer) and platform property eligibility in GSC when available",
+  "Track social/video platform content in GSC when YouTube/Instagram/TikTok/X URLs are claimed",
+  "Search Analytics API: use branded-query + multimodal filters once API filters are enabled for this property",
+  "Keep experience-first content (field notes, village CMAs, HOA specifics) — commodity 'top tips' underperforms in AI Mode",
+] as const;
+
 /** Related links for a page path — concentrates equity on Madeira money pages */
 export function relatedLinksForPath(pathname: string): SpokeLink[] {
   const path = pathname.replace(/\/$/, "") || "/";

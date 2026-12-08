@@ -14,6 +14,10 @@ import {
 } from "@/lib/schema";
 import { getHeroForRoute } from "@/lib/hero-images";
 import { agentInfo } from "@/lib/site-config";
+import ExperienceInsight, {
+  type ExperienceInsightProps,
+} from "@/components/sections/ExperienceInsight";
+import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
 
 export type CompareRow = {
   factor: string;
@@ -33,6 +37,7 @@ export type CompareGuideProps = {
   sections: { title: string; body: string }[];
   faqs: FAQItem[];
   relatedLinks?: { href: string; label: string }[];
+  experienceInsight?: ExperienceInsightProps;
 };
 
 export default function CompareGuide({
@@ -47,15 +52,22 @@ export default function CompareGuide({
   sections,
   faqs,
   relatedLinks = [],
+  experienceInsight,
 }: CompareGuideProps) {
+  const dateModified = lastModifiedForPath(path) || SITE_CONTENT_EPOCH;
   const schema = combineSchemas(
-    generateWebPageSchema({ name: title, description, url: path }),
+    generateWebPageSchema({
+      name: title,
+      description,
+      url: path,
+      dateModified,
+    }),
     generateArticleSchema({
       headline: h1,
       description,
       url: path,
-      datePublished: "2026-07-01",
-      dateModified: "2026-07-19",
+      datePublished: SITE_CONTENT_EPOCH,
+      dateModified,
     }),
     generateFAQSchema(faqs),
   );
@@ -121,6 +133,12 @@ export default function CompareGuide({
               </section>
             ))}
           </div>
+
+          {experienceInsight && (
+            <div className="mb-14 -mx-4 md:mx-0 overflow-hidden">
+              <ExperienceInsight {...experienceInsight} path={path} />
+            </div>
+          )}
 
           <section className="mb-14">
             <h2 className="text-3xl font-bold text-slate-900 mb-6">FAQs</h2>

@@ -15,6 +15,11 @@ import {
 } from "@/lib/schema";
 import { getHeroForRoute } from "@/lib/hero-images";
 import { agentInfo } from "@/lib/site-config";
+import {
+  displayMonthYear,
+  lastModifiedForPath,
+  SITE_CONTENT_EPOCH,
+} from "@/lib/seo/page-dates";
 
 export type AnswerGuideProps = {
   title: string;
@@ -48,21 +53,23 @@ export default function AnswerGuide({
   howto,
   relatedLinks = [],
   showListings = true,
-  lastUpdated = "July 2026",
+  lastUpdated,
 }: AnswerGuideProps) {
+  const iso = lastModifiedForPath(path) || SITE_CONTENT_EPOCH;
+  const updatedLabel = lastUpdated || displayMonthYear(iso);
   const schemas: Record<string, unknown>[] = [
     generateWebPageSchema({
       name: title,
       description,
       url: path,
-      dateModified: "2026-07-19",
+      dateModified: iso,
     }),
     generateArticleSchema({
       headline: h1,
       description,
       url: path,
-      datePublished: "2026-07-01",
-      dateModified: "2026-07-19",
+      datePublished: SITE_CONTENT_EPOCH,
+      dateModified: iso,
       keywords,
     }),
     generateFAQSchema(faqs),
@@ -193,7 +200,7 @@ export default function AnswerGuide({
           </article>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: {lastUpdated}
+          Last Updated: {updatedLabel}
         </div>
       </main>
       <Footer />

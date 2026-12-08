@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Cormorant_Garamond, Outfit } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { headers } from "next/headers";
 import { getDomainConfig } from "@/lib/domain-config";
@@ -142,6 +143,7 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://maps.google.com" />
         <link rel="dns-prefetch" href="https://www.google.com" />
         <link rel="dns-prefetch" href="https://widgetbe.com" />
+        <link rel="dns-prefetch" href="https://news.google.com" />
       </head>
       <body>
         <script
@@ -152,6 +154,14 @@ export default function RootLayout({
         />
         <AutoBreadcrumbJsonLd />
         {children}
+        {/* Google Favorites library — manual control so Footer remounts re-bind */}
+        <Script
+          src="https://news.google.com/swg/js/v1/publisher.js"
+          strategy="lazyOnload"
+          {...({
+            "preferred-sources-control": "manual",
+          } as Record<string, string>)}
+        />
         <GoogleAnalytics />
         <CalendlyProvider />
         <DeferredWidgetTracker />

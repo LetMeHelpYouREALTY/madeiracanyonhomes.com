@@ -15,6 +15,10 @@ import {
 import { getHero } from "@/lib/hero-images";
 import { agentInfo, siteConfig } from "@/lib/site-config";
 import { CALENDLY_EVENTS } from "@/lib/calendly";
+import ExperienceInsight, {
+  schoolsFieldNotes,
+} from "@/components/sections/ExperienceInsight";
+import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Schools | Henderson NV School Names & Ratings",
@@ -175,19 +179,20 @@ export default function MadeiraCanyonSchoolsPage() {
   const pipeline = schools.filter((s) => s.relation === "madeira-pipeline");
   const nearby = schools.filter((s) => s.relation === "nearby");
 
+  const dateModified = lastModifiedForPath(path) || SITE_CONTENT_EPOCH;
   const schema = combineSchemas(
     generateWebPageSchema({
       name: "Madeira Canyon Schools | Henderson NV",
       description: metadata.description as string,
       url: path,
-      dateModified: "2026-07-19",
+      dateModified,
     }),
     generateArticleSchema({
       headline: "Madeira Canyon Schools in Henderson, NV",
       description: metadata.description as string,
       url: path,
-      datePublished: "2026-07-19",
-      dateModified: "2026-07-19",
+      datePublished: SITE_CONTENT_EPOCH,
+      dateModified,
       keywords: [
         "Madeira Canyon schools",
         "Wallin Elementary",
@@ -224,6 +229,9 @@ export default function MadeiraCanyonSchoolsPage() {
 
           <article className="max-w-4xl mx-auto">
             <RealScoutListings />
+            <div className="mb-12 -mx-4 md:mx-0 overflow-hidden">
+              <ExperienceInsight {...schoolsFieldNotes} />
+            </div>
 
             <section className="mb-12">
               <p className="text-lg text-slate-700 leading-relaxed mb-4">

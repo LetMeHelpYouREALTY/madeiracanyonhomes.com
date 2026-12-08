@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
+import { lastModifiedForPath } from "@/lib/seo/page-dates";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteConfig.url.replace(/\/$/, "");
@@ -348,12 +349,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...comparePages,
   ];
 
-  // Distinct lastmod helps crawlers; avoid a single frozen timestamp on every URL
-  const now = Date.now();
-  return allPages.map((page, index) => ({
-    url: page.url,
-    lastModified: new Date(now - index * 3_600_000),
-    changeFrequency: page.changeFrequency,
-    priority: page.priority,
-  }));
+  // Real per-route lastmod only — omit when unknown (do not invent build-time dates)
+  const base = baseUrl;
+  return allPages.map((page) => {
+    const path = page.url.replace(base, "") || "/";
+    const iso = lastModifiedForPath(path);
+    return {
+      url: page.url,
+      ...(iso ? { lastModified: new Date(`${iso}T12:00:00.000Z`) } : {}),
+      changeFrequency: page.changeFrequency,
+      priority: page.priority,
+    };
+  });
 }
