@@ -131,8 +131,8 @@ export default function WhyBerkshireHathawayPage() {
                   Las Vegas REALTOR®
                 </h3>
                 <p className="text-slate-600">
-                  Ranked among the top 1% of Las Vegas REALTORS®, with $127M+
-                  in closed transactions.
+                  Ranked among the top 1% of Las Vegas REALTORS®, with $127M+ in
+                  closed transactions.
                 </p>
               </div>
 

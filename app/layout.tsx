@@ -154,10 +154,13 @@ export default function RootLayout({
         />
         <AutoBreadcrumbJsonLd />
         {children}
-        {/* Google Favorites library — AI Mode / AI Overviews supporting-link eligibility */}
+        {/* Google Favorites library — manual control so Footer remounts re-bind */}
         <Script
           src="https://news.google.com/swg/js/v1/publisher.js"
           strategy="lazyOnload"
+          {...({
+            "preferred-sources-control": "manual",
+          } as Record<string, string>)}
         />
         <GoogleAnalytics />
         <CalendlyProvider />
