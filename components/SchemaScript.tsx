@@ -101,12 +101,14 @@ export function FAQSchema({
 }
 
 /**
- * Helper component for Review/Rating schema
- * Used on pages with testimonials
+ * Intentionally a no-op.
+ *
+ * Google rejects self-serving LocalBusiness/RealEstateAgent Review +
+ * AggregateRating markup for agents. Testimonials stay visual-only in
+ * ReviewsSection. Do not reintroduce review JSON-LD without third-party
+ * review platform markup that Google explicitly supports.
  */
-export function ReviewSchema({
-  reviews,
-}: {
+export function ReviewSchema(_props?: {
   reviews?: Array<{
     author: string;
     rating: number;
@@ -114,32 +116,7 @@ export function ReviewSchema({
     date?: string;
   }>;
 }) {
-  const schema: Record<string, unknown> = {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "@id": "https://www.madeiracanyonhomes.com#organization",
-    name: "Madeira Canyon | Homes by Dr Jan Duffy",
-  };
-
-  if (reviews && reviews.length > 0) {
-    schema.review = reviews.map((review) => ({
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: review.author,
-      },
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: review.rating.toString(),
-        bestRating: "5",
-        worstRating: "1",
-      },
-      reviewBody: review.text,
-      ...(review.date ? { datePublished: review.date } : {}),
-    }));
-  }
-
-  return <SchemaScript schema={schema} id="review-schema" />;
+  return null;
 }
 
 /**

@@ -45,7 +45,7 @@ export default function RealScoutListings({
           activate();
         }
       },
-      { rootMargin: "240px 0px" },
+      { rootMargin: "80px 0px", threshold: 0.01 },
     );
     io.observe(el);
 

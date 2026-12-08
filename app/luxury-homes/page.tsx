@@ -75,7 +75,7 @@ export default function LuxuryHomesPage() {
         <section className="container mx-auto px-4 max-w-5xl -mt-6 mb-14 relative z-10">
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-3 gap-6">
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Club Madeira median
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -83,7 +83,7 @@ export default function LuxuryHomesPage() {
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Public price band
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -118,7 +118,7 @@ export default function LuxuryHomesPage() {
                 key={h.title}
                 className="border border-[var(--mc-stone)]/25 bg-white p-6"
               >
-                <h.icon className="h-7 w-7 text-[var(--mc-copper)] mb-3" />
+                <h.icon className="h-7 w-7 text-[var(--mc-copper-text)] mb-3" />
                 <h3 className="font-display text-xl text-[var(--mc-ink)] mb-2">
                   {h.title}
                 </h3>

@@ -44,7 +44,7 @@ export default function MadeiraInternalLinks({
           <li key={link.href}>
             <Link
               href={link.href}
-              className="text-[var(--mc-copper)] font-medium no-underline hover:underline"
+              className="text-[var(--mc-copper-text)] font-medium no-underline hover:underline"
             >
               {link.anchor}
             </Link>
@@ -53,7 +53,7 @@ export default function MadeiraInternalLinks({
       </ul>
       {showCitations && (
         <div>
-          <h3 className="text-sm uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-3">
+          <h3 className="text-sm uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-3">
             Authority sources
           </h3>
           <ul className="space-y-2 text-sm text-[var(--mc-ink-muted)]">

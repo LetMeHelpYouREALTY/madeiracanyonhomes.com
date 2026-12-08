@@ -62,7 +62,7 @@ export default function Navbar() {
           <Link href="/" className="flex flex-col min-w-0">
             <span className="font-display text-lg md:text-xl lg:text-2xl font-semibold text-[var(--mc-ink)] leading-tight no-underline">
               Madeira Canyon
-              <span className="text-[var(--mc-copper)]">
+              <span className="text-[var(--mc-copper-text)]">
                 {" "}
                 | Homes by Dr Jan Duffy
               </span>

@@ -89,35 +89,35 @@ export default function ContactPage() {
 
               <div className="space-y-4 mb-8">
                 <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
-                  <Phone className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
+                  <Phone className="h-6 w-6 text-[var(--mc-copper-text)] mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
                       Call
                     </h3>
                     <a
                       href={agentInfo.phoneTel}
-                      className="text-[var(--mc-copper)] font-semibold text-lg no-underline"
+                      className="text-[var(--mc-copper-text)] font-semibold text-lg no-underline"
                     >
                       {agentInfo.phone}
                     </a>
                   </div>
                 </div>
                 <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
-                  <Mail className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
+                  <Mail className="h-6 w-6 text-[var(--mc-copper-text)] mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
                       Email
                     </h3>
                     <a
                       href={`mailto:${agentInfo.email}`}
-                      className="text-[var(--mc-copper)] no-underline break-all"
+                      className="text-[var(--mc-copper-text)] no-underline break-all"
                     >
                       {agentInfo.email}
                     </a>
                   </div>
                 </div>
                 <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
-                  <MapPin className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
+                  <MapPin className="h-6 w-6 text-[var(--mc-copper-text)] mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
                       Visit or get directions
@@ -130,7 +130,7 @@ export default function ContactPage() {
                         href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(officeInfo.address.full)}`}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[var(--mc-copper)] font-medium"
+                        className="text-[var(--mc-copper-text)] font-medium"
                       >
                         Directions
                       </a>
@@ -138,7 +138,7 @@ export default function ContactPage() {
                         href="https://www.google.com/maps/search/?api=1&query=Madeira+Canyon+Homes+Dr+Jan+Duffy+Henderson"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[var(--mc-copper)] font-medium"
+                        className="text-[var(--mc-copper-text)] font-medium"
                       >
                         View Google Reviews
                       </a>
@@ -146,7 +146,7 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <div className="flex items-start border border-[var(--mc-stone)]/25 bg-white p-4">
-                  <Clock className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
+                  <Clock className="h-6 w-6 text-[var(--mc-copper-text)] mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
                       Hours
@@ -187,7 +187,7 @@ export default function ContactPage() {
 
             <div>
               <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4 flex items-center gap-2">
-                <Calendar className="h-7 w-7 text-[var(--mc-copper)]" />
+                <Calendar className="h-7 w-7 text-[var(--mc-copper-text)]" />
                 Book a Madeira Canyon consult
               </h2>
               <p className="text-[var(--mc-ink-muted)] mb-6">

@@ -50,7 +50,7 @@ export default function ExperienceInsight({
           className={
             isDark
               ? "text-sm uppercase tracking-[0.2em] text-[var(--mc-champagne)] mb-3 font-semibold"
-              : "text-sm uppercase tracking-[0.2em] text-[var(--mc-copper)] mb-3 font-semibold"
+              : "text-sm uppercase tracking-[0.2em] text-[var(--mc-copper-text)] mb-3 font-semibold"
           }
         >
           {eyebrow}

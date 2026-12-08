@@ -103,7 +103,7 @@ export default function AboutPage() {
                 <h2 className="font-display text-3xl md:text-4xl text-[var(--mc-ink)] mb-4">
                   Dr. Jan Duffy
                 </h2>
-                <p className="text-lg text-[var(--mc-copper)] mb-6 font-semibold">
+                <p className="text-lg text-[var(--mc-copper-text)] mb-6 font-semibold">
                   Madeira Canyon | Homes by Dr Jan Duffy · REALTOR®
                 </p>
 

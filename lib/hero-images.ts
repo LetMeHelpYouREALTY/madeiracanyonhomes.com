@@ -192,8 +192,8 @@ export const heroImages = {
     height: 720,
   },
   modern: {
-    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
-    alt: "Modern Madeira Canyon–area home exterior for sale in Henderson Nevada",
+    src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
+    alt: "Modern Club Madeira estate in Madeira Canyon — blue-hour infinity pool overlooking Las Vegas Valley",
     caption: "Madeira Canyon Homes listings — MadeiraCanyonHomes.com",
     width: 1280,
     height: 720,
@@ -222,8 +222,8 @@ export const heroImages = {
     height: 720,
   },
   services: {
-    src: `${H}/madeira-canyon-luxury-home-dusk-hero.jpg`,
-    alt: "Madeira Canyon real estate services — buy and sell Club Madeira and open Madeira homes in Henderson",
+    src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
+    alt: "Madeira Canyon real estate services — Club Madeira infinity pool estate at blue hour in Henderson NV",
     caption: "Buyer and seller services for Madeira Canyon Homes only",
     width: 1280,
     height: 720,

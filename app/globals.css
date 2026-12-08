@@ -8,14 +8,16 @@
   --mc-ink-muted: #5c564e;
   --mc-paper: #f3f0ea;
   --mc-stone: #a39a8c;
+  /* Fill/CTA copper (use on buttons). Text-on-paper needs the darker token. */
   --mc-copper: #c4874a;
+  --mc-copper-text: #9a5f2a;
   --mc-champagne: #e8d5b5;
   --mc-slate: #2a2622;
 }
 
 @layer base {
   a {
-    @apply text-[var(--mc-copper)] underline-offset-2 transition;
+    @apply text-[var(--mc-copper-text)] underline-offset-2 transition;
   }
 
   a:hover {
@@ -23,7 +25,7 @@
   }
 
   a:focus-visible {
-    @apply outline outline-2 outline-offset-2 outline-[var(--mc-copper)];
+    @apply outline outline-2 outline-offset-2 outline-[var(--mc-copper-text)];
   }
 
   button {

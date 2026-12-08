@@ -97,7 +97,7 @@ export default function ServicesPage() {
         <section className="container mx-auto px-4 max-w-5xl -mt-6 mb-14 relative z-10">
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-2 gap-6">
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Madeira Canyon median
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -108,7 +108,7 @@ export default function ServicesPage() {
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Club Madeira band
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -136,8 +136,8 @@ export default function ServicesPage() {
                 href={s.href}
                 className="group border border-[var(--mc-stone)]/25 bg-white p-6 no-underline hover:border-[var(--mc-copper)] transition-colors"
               >
-                <s.icon className="h-8 w-8 text-[var(--mc-copper)] mb-4" />
-                <h3 className="font-display text-xl text-[var(--mc-ink)] mb-2 group-hover:text-[var(--mc-copper)]">
+                <s.icon className="h-8 w-8 text-[var(--mc-copper-text)] mb-4" />
+                <h3 className="font-display text-xl text-[var(--mc-ink)] mb-2 group-hover:text-[var(--mc-copper-text)]">
                   {s.title}
                 </h3>
                 <p className="text-[var(--mc-ink-muted)] text-sm leading-relaxed">

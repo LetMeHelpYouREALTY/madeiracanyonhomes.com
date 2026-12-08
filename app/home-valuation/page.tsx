@@ -86,7 +86,7 @@ export default function HomeValuationPage() {
         <section className="container mx-auto px-4 max-w-5xl -mt-6 mb-14 relative z-10">
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid sm:grid-cols-3 gap-6">
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Neighborhood median
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -94,7 +94,7 @@ export default function HomeValuationPage() {
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Club Madeira
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -102,7 +102,7 @@ export default function HomeValuationPage() {
               </p>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper)] font-semibold mb-1">
+              <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
                 Typical DOM
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
@@ -119,7 +119,7 @@ export default function HomeValuationPage() {
         <section className="container mx-auto px-4 max-w-5xl grid lg:grid-cols-2 gap-12 mb-16">
           <div>
             <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4 flex items-center gap-2">
-              <Calculator className="h-7 w-7 text-[var(--mc-copper)]" />
+              <Calculator className="h-7 w-7 text-[var(--mc-copper-text)]" />
               What we measure on your Madeira Canyon CMA
             </h2>
             <ul className="space-y-3 mb-8">
@@ -128,7 +128,7 @@ export default function HomeValuationPage() {
                   key={f}
                   className="flex items-start gap-2 text-[var(--mc-ink-muted)]"
                 >
-                  <CheckCircle className="h-5 w-5 text-[var(--mc-copper)] flex-shrink-0 mt-0.5" />
+                  <CheckCircle className="h-5 w-5 text-[var(--mc-copper-text)] flex-shrink-0 mt-0.5" />
                   <span>{f}</span>
                 </li>
               ))}
@@ -137,7 +137,7 @@ export default function HomeValuationPage() {
               Call{" "}
               <a
                 href="tel:+17025001955"
-                className="text-[var(--mc-copper)] font-semibold"
+                className="text-[var(--mc-copper-text)] font-semibold"
               >
                 (702) 500-1955
               </a>{" "}

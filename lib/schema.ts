@@ -317,49 +317,28 @@ export function generateFAQSchema(faqs: FAQItem[]) {
 }
 
 /**
- * Generate AggregateRating schema
+ * @deprecated Google rejects self-serving agent AggregateRating snippets.
+ * Do not wire this into page JSON-LD.
  */
 export function generateAggregateRatingSchema(
   ratingValue: number,
   reviewCount: number,
-  bestRating = 5,
-  worstRating = 1,
-) {
-  return {
-    "@type": "AggregateRating",
-    ratingValue: ratingValue.toString(),
-    reviewCount: reviewCount.toString(),
-    bestRating: bestRating.toString(),
-    worstRating: worstRating.toString(),
-  };
+  _bestRating = 5,
+  _worstRating = 1,
+): never {
+  throw new Error(
+    `AggregateRating schema is disabled (got ${ratingValue}/${reviewCount}). Use visual testimonials only.`,
+  );
 }
 
 /**
- * Generate Review schema for individual testimonials
+ * @deprecated Google rejects self-serving agent Review snippets.
+ * Do not wire this into page JSON-LD.
  */
-export function generateReviewSchema(reviews: ReviewItem[]) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "@id": ORG_ID,
-    name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
-    review: reviews.map((review) => ({
-      "@type": "Review",
-      author: {
-        "@type": "Person",
-        name: review.author,
-      },
-      reviewRating: {
-        "@type": "Rating",
-        ratingValue: review.rating.toString(),
-        bestRating: "5",
-        worstRating: "1",
-      },
-      reviewBody: review.reviewBody,
-      datePublished:
-        review.datePublished || new Date().toISOString().split("T")[0],
-    })),
-  };
+export function generateReviewSchema(_reviews: ReviewItem[]): never {
+  throw new Error(
+    "Review schema is disabled for site testimonials. Use visual testimonials only.",
+  );
 }
 
 // ============================================================================
