@@ -8,6 +8,8 @@
 
 import { siteConfig, agentInfo, officeInfo, agentStats } from "./site-config";
 import { getDrJanPhotoAbsoluteUrl } from "./agent-photo";
+import { agentSameAs, authorPersonRef, ORG_ID } from "@/lib/seo/agent-entity";
+import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
 
 // ============================================================================
 // Types
@@ -65,13 +67,13 @@ export interface SeniorCommunityData {
 const BASE_URL = siteConfig.url;
 const DR_JAN_PHOTO = getDrJanPhotoAbsoluteUrl(BASE_URL);
 
-// Social media profiles (to be updated with actual URLs)
+// Social profiles — agent Person sameAs (see lib/seo/agent-entity.ts)
 export const socialProfiles = {
-  facebook: "https://www.facebook.com/madeiracanyonhomes",
-  instagram: "https://www.instagram.com/madeiracanyonhomes",
-  linkedin: "https://www.linkedin.com/in/drjanduffy",
-  tiktok: "https://www.tiktok.com/@madeiracanyonhomes",
-  youtube: "https://www.youtube.com/@madeiracanyonhomes",
+  facebook: agentSameAs[0],
+  instagram: agentSameAs[1],
+  linkedin: agentSameAs[2],
+  youtube: agentSameAs[3],
+  twitter: agentSameAs[4],
 };
 
 // ============================================================================
@@ -86,7 +88,7 @@ export function generateRealEstateAgentSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${BASE_URL}#organization`,
+    "@id": ORG_ID,
     name: siteConfig.name,
     alternateName: [
       "Madeira Canyon | Homes by Dr Jan Duffy",
@@ -278,7 +280,7 @@ export function generateWebSiteSchema() {
     url: BASE_URL,
     description: siteConfig.description,
     publisher: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": ORG_ID,
     },
     potentialAction: {
       "@type": "SearchAction",
@@ -339,7 +341,7 @@ export function generateReviewSchema(reviews: ReviewItem[]) {
   return {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${BASE_URL}#organization`,
+    "@id": ORG_ID,
     name: "Dr. Jan Duffy - Berkshire Hathaway HomeServices Nevada Properties",
     review: reviews.map((review) => ({
       "@type": "Review",
@@ -550,7 +552,7 @@ export function generateServiceSchema(service: {
       ? service.url
       : `${BASE_URL}${service.url}`,
     provider: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": ORG_ID,
     },
     areaServed: service.areaServed || [
       "Las Vegas",
@@ -572,6 +574,11 @@ export function generateWebPageSchema(page: {
   datePublished?: string;
   dateModified?: string;
 }) {
+  const path = page.url.startsWith("http")
+    ? page.url.replace(BASE_URL, "") || "/"
+    : page.url;
+  const dateModified =
+    page.dateModified || lastModifiedForPath(path) || undefined;
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
@@ -583,10 +590,10 @@ export function generateWebPageSchema(page: {
       "@id": `${BASE_URL}#website`,
     },
     about: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": ORG_ID,
     },
     ...(page.datePublished && { datePublished: page.datePublished }),
-    ...(page.dateModified && { dateModified: page.dateModified }),
+    ...(dateModified && { dateModified }),
   };
 }
 
@@ -628,9 +635,15 @@ export function generateArticleSchema(article: {
   dateModified?: string;
   keywords?: string[];
 }) {
+  const path = article.url.startsWith("http")
+    ? article.url.replace(BASE_URL, "") || "/"
+    : article.url;
   const url = article.url.startsWith("http")
     ? article.url
     : `${BASE_URL}${article.url}`;
+  const datePublished = article.datePublished || SITE_CONTENT_EPOCH;
+  const dateModified =
+    article.dateModified || lastModifiedForPath(path) || datePublished;
   return {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -641,32 +654,12 @@ export function generateArticleSchema(article: {
       "@type": "WebPage",
       "@id": `${url}#webpage`,
     },
-    author: {
-      "@type": "Person",
-      "@id": `${BASE_URL}/about#person`,
-      name: agentInfo.name,
-      jobTitle: `${agentInfo.title}, Berkshire Hathaway HomeServices Nevada Properties`,
-      url: `${BASE_URL}/about`,
-      email: agentInfo.email,
-      telephone: "+1-702-500-1955",
-      image: DR_JAN_PHOTO,
-      identifier: agentInfo.license,
-      worksFor: {
-        "@id": `${BASE_URL}#organization`,
-      },
-      knowsAbout: [
-        "Madeira Canyon homes",
-        "Club Madeira",
-        "Henderson NV real estate",
-        "Madeira Canyon Homes",
-      ],
-    },
+    author: authorPersonRef(),
     publisher: {
-      "@id": `${BASE_URL}#organization`,
+      "@id": ORG_ID,
     },
-    datePublished: article.datePublished || "2026-07-01",
-    dateModified:
-      article.dateModified || new Date().toISOString().split("T")[0],
+    datePublished,
+    dateModified,
     ...(article.keywords && { keywords: article.keywords.join(", ") }),
   };
 }

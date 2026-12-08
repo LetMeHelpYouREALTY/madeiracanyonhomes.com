@@ -1,6 +1,7 @@
 import NeighborhoodGuide from "@/components/seo/NeighborhoodGuide";
 import type { Metadata } from "next";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
+import { clubMadeiraOfferNotes } from "@/components/sections/ExperienceInsight";
 
 export const metadata: Metadata = {
   title: "Club Madeira Homes | Madeira Canyon Homes | Henderson NV",
@@ -107,6 +108,7 @@ export default function ClubMadeiraPage() {
         { href: "/home-valuation", label: "What’s my home worth?" },
       ]}
       quote="Club Madeira searches often start with Madeira Canyon Homes. I help buyers find the right home for sale, then explain HOA rules and amenity access in plain English before they write an offer."
+      experienceInsight={clubMadeiraOfferNotes}
     />
   );
 }

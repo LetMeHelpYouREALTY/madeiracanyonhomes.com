@@ -1,0 +1,57 @@
+/**
+ * Real content dates for sitemap lastmod + JSON-LD dateModified.
+ * Do not invent build-time cascade timestamps — Google discounts inaccurate lastmod.
+ * Update a path's ISO date when that page's substantive content changes.
+ */
+
+export const SITE_CONTENT_EPOCH = "2026-07-01";
+
+/** Path without trailing slash ("" or "/" = homepage). ISO date YYYY-MM-DD. */
+export const pageLastModified: Record<string, string> = {
+  "/": "2026-12-07",
+  "/about": "2026-12-07",
+  "/contact": "2026-11-01",
+  "/listings": "2026-12-01",
+  "/faq": "2026-12-07",
+  "/guides": "2026-12-01",
+  "/guides/buying-madeira-canyon-homes": "2026-12-07",
+  "/guides/selling-madeira-canyon": "2026-12-07",
+  "/guides/club-madeira-hoa": "2026-12-07",
+  "/guides/madeira-canyon-schools": "2026-12-07",
+  "/guides/henderson-relocation": "2026-12-01",
+  "/compare": "2026-12-01",
+  "/compare/madeira-canyon-vs-anthem": "2026-12-07",
+  "/compare/madeira-canyon-vs-inspirada": "2026-12-01",
+  "/compare/madeira-canyon-vs-cadence": "2026-12-01",
+  "/neighborhoods": "2026-12-01",
+  "/neighborhoods/madeira-canyon": "2026-12-07",
+  "/neighborhoods/club-madeira": "2026-12-07",
+  "/buyers": "2026-11-15",
+  "/sellers": "2026-11-15",
+  "/home-valuation": "2026-11-15",
+  "/market-update": "2026-12-01",
+  "/market-report": "2026-12-01",
+  "/google-business": "2026-12-07",
+  "/photo-credits": "2026-11-01",
+};
+
+export function normalizePath(pathname: string): string {
+  if (!pathname || pathname === "/") return "/";
+  const withSlash = pathname.startsWith("/") ? pathname : `/${pathname}`;
+  return withSlash.replace(/\/$/, "") || "/";
+}
+
+/** ISO date for a route, or undefined when unknown (omit lastmod rather than invent). */
+export function lastModifiedForPath(pathname: string): string | undefined {
+  return pageLastModified[normalizePath(pathname)];
+}
+
+/** Display label e.g. "December 2026" from ISO date. */
+export function displayMonthYear(isoDate: string): string {
+  const d = new Date(`${isoDate}T12:00:00Z`);
+  return d.toLocaleDateString("en-US", {
+    month: "long",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}

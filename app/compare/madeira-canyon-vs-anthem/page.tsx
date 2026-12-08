@@ -1,5 +1,6 @@
 import CompareGuide from "@/components/seo/CompareGuide";
 import type { Metadata } from "next";
+import { madeiraVsAnthemNotes } from "@/components/sections/ExperienceInsight";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon vs Anthem | Henderson Area Comparison",
@@ -81,6 +82,7 @@ export default function MadeiraVsAnthemPage() {
         { href: "/neighborhoods/club-madeira", label: "Club Madeira" },
         { href: "/guides/club-madeira-hoa", label: "HOA FAQ" },
       ]}
+      experienceInsight={madeiraVsAnthemNotes}
     />
   );
 }

@@ -16,7 +16,8 @@ import {
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { getDrJanPhotoAbsoluteUrl, getDrJanPhotoUrl } from "@/lib/agent-photo";
+import { getDrJanPhotoUrl } from "@/lib/agent-photo";
+import { generatePersonSchema } from "@/lib/seo/agent-entity";
 
 export const metadata: Metadata = {
   title: "About Dr. Jan Duffy | Madeira Canyon | Homes by Dr Jan Duffy",
@@ -33,52 +34,8 @@ export const metadata: Metadata = {
   ],
 };
 
-const agentPhotoUrl = getDrJanPhotoAbsoluteUrl(
-  "https://www.madeiracanyonhomes.com",
-);
-
-// Person Schema for Dr. Jan Duffy
-const personSchema = {
-  "@context": "https://schema.org",
-  "@type": "RealEstateAgent",
-  name: "Dr. Jan Duffy",
-  jobTitle: "REALTOR®",
-  description:
-    "Madeira Canyon | Homes by Dr Jan Duffy — licensed REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, specializing in Madeira Canyon and Club Madeira (Madeira Canyon Homes) in Henderson, NV.",
-  image: agentPhotoUrl,
-  telephone: "+17025001955",
-  email: "DrDuffy@MadeiraCanyonHomes.com",
-  url: "https://www.madeiracanyonhomes.com/about",
-  worksFor: {
-    "@type": "RealEstateAgent",
-    name: "Madeira Canyon | Homes by Dr Jan Duffy",
-    alternateName: "Berkshire Hathaway HomeServices Nevada Properties",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Suite A, 2721 Bonaparte Ln",
-      addressLocality: "Henderson",
-      addressRegion: "NV",
-      postalCode: "89044",
-      addressCountry: "US",
-    },
-  },
-  hasCredential: {
-    "@type": "EducationalOccupationalCredential",
-    credentialCategory: "Real Estate License",
-    credentialNumber: "S.0197614.LLC",
-  },
-  knowsAbout: [
-    "Madeira Canyon Homes",
-    "Club Madeira Henderson",
-    "Madeira Canyon homes",
-    "Madeira Canyon Henderson",
-    "Henderson NV real estate",
-    "Anthem Highlands",
-    "Luxury real estate",
-    "Investment properties",
-    "California relocation",
-  ],
-};
+// Person Schema for Dr. Jan Duffy — stable @id shared with Article authors
+const personSchema = generatePersonSchema();
 
 const specializations = [
   {

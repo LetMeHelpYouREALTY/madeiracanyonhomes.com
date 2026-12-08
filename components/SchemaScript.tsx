@@ -135,7 +135,7 @@ export function ReviewSchema({
         worstRating: "1",
       },
       reviewBody: review.text,
-      datePublished: review.date || new Date().toISOString().split("T")[0],
+      ...(review.date ? { datePublished: review.date } : {}),
     }));
   }
 

@@ -143,14 +143,14 @@ export const businessInfo = {
     payments: ["Credit cards", "Checks", "Wire transfer"],
   },
 
-  // Social profiles for sameAs schema
+  // Social profiles for sameAs — keep in sync with lib/seo/agent-entity.ts
   socialProfiles: [
     "https://www.facebook.com/drjanduffy",
     "https://www.instagram.com/drjanduffy",
     "https://www.linkedin.com/in/drjanduffy",
     "https://www.youtube.com/@drjanduffy",
     "https://twitter.com/drjanduffy",
-  ],
+  ] as const,
 
   // Languages spoken
   languages: ["English", "Spanish"],
@@ -252,7 +252,7 @@ export function generateLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    "@id": `${siteConfig.url}/#organization`,
+    "@id": `${siteConfig.url.replace(/\/$/, "")}/#organization`,
     name: businessInfo.name,
     image: getDrJanPhotoAbsoluteUrl(siteConfig.url),
     url: businessInfo.url,

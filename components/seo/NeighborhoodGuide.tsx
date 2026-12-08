@@ -15,6 +15,14 @@ import {
 import { getHeroForRoute } from "@/lib/hero-images";
 import { agentInfo } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
+import ExperienceInsight, {
+  type ExperienceInsightProps,
+} from "@/components/sections/ExperienceInsight";
+import {
+  displayMonthYear,
+  lastModifiedForPath,
+  SITE_CONTENT_EPOCH,
+} from "@/lib/seo/page-dates";
 
 export type NeighborhoodStat = {
   label: string;
@@ -42,6 +50,7 @@ export type NeighborhoodGuideProps = {
   relatedLinks?: { href: string; label: string }[];
   quote?: string;
   lastUpdated?: string;
+  experienceInsight?: ExperienceInsightProps;
 };
 
 export default function NeighborhoodGuide({
@@ -59,15 +68,18 @@ export default function NeighborhoodGuide({
   faqs,
   relatedLinks = [],
   quote,
-  lastUpdated = "July 2026",
+  lastUpdated,
+  experienceInsight,
 }: NeighborhoodGuideProps) {
   const pageUrl = `/neighborhoods/${slug}`;
+  const isoModified = lastModifiedForPath(pageUrl) || SITE_CONTENT_EPOCH;
+  const updatedLabel = lastUpdated || displayMonthYear(isoModified);
   const schema = combineSchemas(
     generateWebPageSchema({
       name: h1,
       description,
       url: pageUrl,
-      dateModified: "2026-07-19",
+      dateModified: isoModified,
     }),
     generateNeighborhoodSchema({
       name,
@@ -110,7 +122,7 @@ export default function NeighborhoodGuide({
 
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              {name} Market Snapshot | {lastUpdated}
+              {name} Market Snapshot | {updatedLabel}
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               {stats.map((stat) => (
@@ -163,6 +175,12 @@ export default function NeighborhoodGuide({
                 </cite>
               </div>
             </section>
+          )}
+
+          {experienceInsight && (
+            <div className="mb-16 -mx-4 md:mx-0 md:rounded-none overflow-hidden">
+              <ExperienceInsight {...experienceInsight} path={pageUrl} />
+            </div>
           )}
 
           <section className="mb-16 max-w-4xl mx-auto">

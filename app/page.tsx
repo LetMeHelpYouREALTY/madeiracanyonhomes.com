@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Navbar from "@/components/layouts/Navbar";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
-import ExperienceInsight from "@/components/sections/ExperienceInsight";
+import ExperienceInsight, {
+  clubMadeiraOfferNotes,
+} from "@/components/sections/ExperienceInsight";
 import ReviewsSection from "@/components/sections/ReviewsSection";
 import FAQSection from "@/components/sections/FAQSection";
 import Footer from "@/components/layouts/Footer";
@@ -321,7 +323,7 @@ export default async function Home() {
           </div>
         </section>
 
-        <ExperienceInsight />
+        <ExperienceInsight {...clubMadeiraOfferNotes} path="/" />
         <WhyChooseUs />
         <ReviewsSection
           title="What Madeira Canyon clients say"
