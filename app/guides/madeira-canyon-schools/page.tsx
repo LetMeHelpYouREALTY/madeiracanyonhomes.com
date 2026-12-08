@@ -13,7 +13,7 @@ import {
   generateWebPageSchema,
 } from "@/lib/schema";
 import { getHero } from "@/lib/hero-images";
-import { agentInfo, officeInfo, siteConfig } from "@/lib/site-config";
+import { agentInfo, siteConfig } from "@/lib/site-config";
 import { CALENDLY_EVENTS } from "@/lib/calendly";
 
 export const metadata: Metadata = {
@@ -412,9 +412,7 @@ export default function MadeiraCanyonSchoolsPage() {
               <h2 className="text-2xl md:text-3xl font-bold mb-3">
                 Need school names for a specific Madeira Canyon address?
               </h2>
-              <p className="text-blue-100 mb-2">
-                {siteConfig.name} · {officeInfo.address.full}
-              </p>
+              <p className="text-blue-100 mb-2">{siteConfig.name}</p>
               <p className="text-blue-100 mb-6">{agentInfo.email}</p>
               <div className="flex flex-col sm:flex-row gap-3 justify-center">
                 <a

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   title:
     "Google Business Profile | Madeira Canyon Homes by Dr Jan Duffy | Henderson NV",
   description:
-    "Madeira Canyon | Homes by Dr Jan Duffy — Google Business Profile hub. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955. Hours, map, reviews, and service areas for Club Madeira & Madeira Canyon.",
+    "Madeira Canyon | Homes by Dr Jan Duffy — Google Business Profile hub. Call (702) 500-1955. Hours, map, reviews, and service areas for Club Madeira & Madeira Canyon.",
   keywords: [
     "Madeira Canyon Homes Google Business",
     "Dr. Jan Duffy realtor Henderson",
@@ -92,19 +92,15 @@ export default function GoogleBusinessPage() {
           <section className="max-w-4xl mx-auto -mt-8 mb-12 relative z-10">
             <div className="bg-white border border-slate-200 shadow-sm rounded-xl p-6 md:p-8">
               <p className="text-sm font-semibold uppercase tracking-wide text-blue-700 mb-2">
-                Name · Address · Phone
+                Google Business Profile hub
               </p>
               <h1 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4">
                 {businessInfo.name}
               </h1>
-              <address className="not-italic text-slate-700 mb-4 leading-relaxed">
-                {" "}
-                {businessInfo.address.streetAddress}
-                <br />
-                {businessInfo.address.addressLocality},{" "}
-                {businessInfo.address.addressRegion}{" "}
-                {businessInfo.address.postalCode}
-              </address>
+              <p className="text-slate-700 mb-4 leading-relaxed">
+                Call, get directions, or read Google reviews for Madeira Canyon
+                | Homes by Dr Jan Duffy.
+              </p>
               <div className="flex flex-wrap gap-3 mb-6">
                 <a
                   href={`tel:${businessInfo.phone.tel}`}
@@ -181,7 +177,7 @@ export default function GoogleBusinessPage() {
             <MadeiraCanyonMap
               focus="office"
               title="Office Location — Google Map Pin"
-              subtitle={`${businessInfo.address.streetAddress}, ${businessInfo.address.addressLocality}, ${businessInfo.address.addressRegion} ${businessInfo.address.postalCode}`}
+              subtitle="Madeira Canyon | Homes by Dr Jan Duffy · Henderson, NV 89044"
               height={400}
             />
           </section>
@@ -423,10 +419,7 @@ export default function GoogleBusinessPage() {
                 </a>
               </div>
               <p className="text-slate-400 text-sm mt-6">
-                {businessInfo.address.streetAddress},{" "}
-                {businessInfo.address.addressLocality},{" "}
-                {businessInfo.address.addressRegion}{" "}
-                {businessInfo.address.postalCode}
+                Madeira Canyon · Henderson, NV 89044 · (702) 500-1955
               </p>
             </div>
           </section>

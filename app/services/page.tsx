@@ -72,7 +72,7 @@ const services = [
     icon: Plane,
     title: "Relocate into Madeira Canyon",
     href: "/relocation",
-    body: "California and out-of-state buyers: schools, commute to the Strip/airport, and HOA rules before you tour from Bonaparte Lane.",
+    body: "California and out-of-state buyers: schools, commute to the Strip/airport, and HOA rules before you tour from Madeira Canyon.",
   },
 ];
 
@@ -157,7 +157,7 @@ export default function ServicesPage() {
             Ready for Madeira Canyon next steps?
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-6">
-            {officeInfo.address.full} · Mon–Fri 9–6
+            Available Mon–Fri 9–6 · evenings by appointment for showings
           </p>
           <a
             href="tel:+17025001955"

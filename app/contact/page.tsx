@@ -13,7 +13,7 @@ import { officeInfo, agentInfo } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Contact Madeira Canyon Realtor | Dr. Jan Duffy | (702) 500-1955",
   description:
-    "Contact Dr. Jan Duffy for Madeira Canyon Homes — buy or sell Club Madeira and open Madeira. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
+    "Contact Dr. Jan Duffy for Madeira Canyon Homes — buy or sell Club Madeira and open Madeira. Call (702) 500-1955.",
   keywords: [
     "contact Madeira Canyon realtor",
     "Dr Jan Duffy phone",
@@ -69,7 +69,7 @@ export default function ContactPage() {
       <Navbar />
       <PageHero
         title="Contact your Madeira Canyon realtor"
-        subtitle="Buy or sell Madeira Canyon Homes with Dr. Jan Duffy — Club Madeira, Videiras, and open Madeira from Suite A on Bonaparte Lane."
+        subtitle="Buy or sell Madeira Canyon Homes with Dr. Jan Duffy — Club Madeira, Videiras, and open Madeira."
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">
@@ -79,7 +79,7 @@ export default function ContactPage() {
           <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto mt-10">
             <div>
               <h2 className="font-display text-3xl text-[var(--mc-ink)] mb-4">
-                Madeira Canyon office hours & NAP
+                Madeira Canyon office hours
               </h2>
               <p className="text-[var(--mc-ink-muted)] mb-8 leading-relaxed">
                 One community focus: Madeira Canyon. Call for private Club
@@ -120,12 +120,12 @@ export default function ContactPage() {
                   <MapPin className="h-6 w-6 text-[var(--mc-copper)] mr-4 flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="font-semibold text-[var(--mc-ink)] mb-1">
-                      Office
+                      Visit or get directions
                     </h3>
-                    <p className="text-[var(--mc-ink-muted)]">
-                      {officeInfo.address.full}
+                    <p className="text-[var(--mc-ink-muted)] mb-2">
+                      Madeira Canyon office · Henderson, NV
                     </p>
-                    <div className="flex flex-wrap gap-3 mt-2 text-sm">
+                    <div className="flex flex-wrap gap-3 text-sm">
                       <a
                         href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(officeInfo.address.full)}`}
                         target="_blank"
@@ -192,8 +192,7 @@ export default function ContactPage() {
               </h2>
               <p className="text-[var(--mc-ink-muted)] mb-6">
                 Pick a time for buyer strategy, seller pricing, or a Club
-                Madeira walkthrough. Same NAP on every page:{" "}
-                {officeInfo.address.full}.
+                Madeira walkthrough.
               </p>
               <CalendlyWidget />
             </div>

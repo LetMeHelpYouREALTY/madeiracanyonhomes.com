@@ -12,7 +12,7 @@ import {
 } from "@/lib/schema";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes FAQ | Buy & Sell | Dr. Jan Duffy",
@@ -33,7 +33,7 @@ const faqCategories = [
     faqs: [
       {
         q: "Why choose Dr. Jan Duffy for Madeira Canyon?",
-        a: "Dr. Jan Duffy focuses this brand exclusively on Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira — from Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Licensed since 2008 with deep Henderson transaction experience.",
+        a: "Dr. Jan Duffy focuses this brand exclusively on Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira. Licensed since 2008 with deep Henderson transaction experience.",
       },
       {
         q: "What areas does this site cover?",
@@ -148,7 +148,7 @@ export default function FAQPage() {
               Still have a Madeira Canyon question?
             </h2>
             <p className="text-[var(--mc-ink-muted)] mb-4">
-              {officeInfo.address.full}
+              Call (702) 500-1955 or book a consult on the contact page.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <a

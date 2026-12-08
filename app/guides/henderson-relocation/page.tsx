@@ -50,8 +50,8 @@ export default function HendersonRelocationGuidePage() {
             url: "/buyers/california-relocator",
           },
           {
-            name: "Run a two-day tour from Bonaparte Ln",
-            text: "Base at Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Day one: Madeira Canyon + Club Madeira. Day two: Inspirada or Cadence for contrast.",
+            name: "Run a two-day tour from Madeira Canyon",
+            text: "Base in Madeira Canyon. Day one: Madeira Canyon + Club Madeira. Day two: Inspirada or Cadence for contrast.",
             url: "/contact",
           },
           {
@@ -84,7 +84,7 @@ export default function HendersonRelocationGuidePage() {
         {
           question: "Who should I contact first?",
           answer:
-            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Madeira Canyon | Homes by Dr Jan Duffy, Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
+            "Call Dr. Jan Duffy at (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com.",
         },
       ]}
       relatedLinks={[

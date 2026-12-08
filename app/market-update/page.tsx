@@ -6,7 +6,7 @@ import { Phone, BarChart3 } from "lucide-react";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Market Update | December 2026 | Dr. Jan Duffy",
@@ -152,8 +152,8 @@ export default function MarketUpdatePage() {
               street — not Henderson city averages.
             </li>
             <li>
-              Relocators: confirm HOA rental and age rules before touring from{" "}
-              {officeInfo.address.street}.
+              Relocators: confirm HOA rental and age rules before touring
+              Madeira Canyon or Club Madeira.
             </li>
           </ul>
 

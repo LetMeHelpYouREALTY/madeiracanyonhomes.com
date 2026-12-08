@@ -33,7 +33,7 @@ export default function AnthemPage() {
         {
           question: "Where should I start in Anthem Highlands?",
           answer:
-            "Start with /neighborhoods/madeira-canyon and /neighborhoods/club-madeira, or call (702) 500-1955 from Suite A, 2721 Bonaparte Ln.",
+            "Start with /neighborhoods/madeira-canyon and /neighborhoods/club-madeira, or call (702) 500-1955 with a Madeira Canyon specialist.",
         },
       ]}
     />

@@ -420,8 +420,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     domain: "samaritanpharma.com",
     neighborhood: "Las Vegas",
     tagline: "Las Vegas Real Estate",
-    description:
-      "Las Vegas real estate services from Dr. Jan Duffy, REALTOR®.",
+    description: "Las Vegas real estate services from Dr. Jan Duffy, REALTOR®.",
     heroHeadline: "Las Vegas Homes for Sale",
     heroSubheadline:
       "Expert Las Vegas real estate guidance from Dr. Jan Duffy.",
@@ -1277,7 +1276,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Luxury Madeira Canyon Homes for sale and sold — Club Madeira, Videiras, and open Madeira. Buy or sell with Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
     heroHeadline: "Madeira Canyon Homes",
     heroSubheadline:
-      "Exclusive buy-and-sell representation for Madeira Canyon and Club Madeira — village-level pricing, HOA clarity, and showings that start on Bonaparte Lane.",
+      "Exclusive buy-and-sell representation for Madeira Canyon and Club Madeira — village-level pricing, HOA clarity, and showings that start inside the community.",
     keywords: [
       "Madeira Canyon Homes",
       "Madeira Canyon Homes for Sale",

@@ -48,7 +48,7 @@ export default function ClubMadeiraPage() {
         "Pool, fitness, and resident gathering spaces",
         "Roaming security / gated entry for the Club village",
         "Larger lots and upgraded outdoor living vs many Anthem peers",
-        "Office nearby at Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+        "Local Madeira Canyon tours with same-day availability",
       ]}
       sections={[
         {
@@ -89,7 +89,7 @@ export default function ClubMadeiraPage() {
         {
           question: "Can Dr. Jan Duffy list my Club Madeira home?",
           answer:
-            "Yes. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Office hours and NAP: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
+            "Yes. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com.",
         },
       ]}
       relatedLinks={[

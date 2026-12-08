@@ -61,8 +61,8 @@ const steps = [
     body: "Comps from the same pocket of Madeira Canyon beat citywide averages. Contingencies protect you; timing protects the house you want.",
   },
   {
-    title: "Close near Bonaparte Lane",
-    body: "Typical Madeira Canyon marketing near 45 days in public summaries — your timeline varies. We coordinate lender, title, and keys from Suite A, 2721 Bonaparte Ln.",
+    title: "Close near Madeira Canyon",
+    body: "Typical Madeira Canyon marketing near 45 days in public summaries — your timeline varies. We coordinate lender, title, and keys with a Madeira Canyon specialist.",
   },
 ];
 
@@ -211,8 +211,8 @@ export default function BuyersPage() {
             Tour Madeira Canyon with Dr. Jan Duffy
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-8">
-            Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 · Call (702)
-            500-1955
+            Call (702) 500-1955 to schedule Madeira Canyon and Club Madeira
+            tours.
           </p>
           <a
             href="tel:+17025001955"

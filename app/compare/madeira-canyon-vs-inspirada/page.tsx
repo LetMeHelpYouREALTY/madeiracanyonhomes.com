@@ -52,7 +52,7 @@ export default function MadeiraVsInspiradaPage() {
       sections={[
         {
           title: "How to decide in one weekend",
-          body: "Tour Madeira Canyon Park and a Club Madeira street on Saturday morning, then Inspirada’s pool villages Saturday afternoon. Keep the same bed/bath and budget filter so the comparison is fair. Base from Suite A, 2721 Bonaparte Ln, Henderson, NV 89044.",
+          body: "Tour Madeira Canyon Park and a Club Madeira street on Saturday morning, then Inspirada’s pool villages Saturday afternoon. Keep the same bed/bath and budget filter so the comparison is fair. Base with a Madeira Canyon specialist.",
         },
         {
           title: "Total cost—not list price",

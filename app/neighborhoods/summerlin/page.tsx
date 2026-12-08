@@ -27,7 +27,7 @@ export default function SummerlinPage() {
       whyMadeira={[
         "Club Madeira guard-gated village with valley and Strip night views",
         "Neighborhood median near $745K with a $515K–$2M+ public band — verify with a live CMA",
-        "Office on Bonaparte Lane inside the community footprint — Suite A, 2721 Bonaparte Ln",
+        "Local office inside the Madeira Canyon community footprint",
         "Hyperlocal HOA packets for Club Madeira vs open Madeira before you write",
       ]}
       faqs={[
@@ -44,7 +44,7 @@ export default function SummerlinPage() {
         {
           question: "Can Dr. Jan help if I started shopping Summerlin?",
           answer:
-            "Yes — call (702) 500-1955. We map your criteria onto Madeira Canyon and Club Madeira inventory and tour from the Bonaparte Lane office.",
+            "Yes — call (702) 500-1955. We map your criteria onto Madeira Canyon and Club Madeira inventory and tour from the Madeira Canyon office.",
         },
       ]}
     />

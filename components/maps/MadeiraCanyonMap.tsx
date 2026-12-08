@@ -22,13 +22,14 @@ type MadeiraCanyonMapProps = {
 };
 
 /**
- * Madeira Canyon Google Map with NAP-matching pin and GBP action buttons.
- * Used sitewide (Footer) and on /contact.
+ * Madeira Canyon Google Map with GBP action buttons.
+ * Street address / license / BHHS stay in the site footer only.
+ * Place JSON-LD still carries full PostalAddress for SEO.
  */
 export default function MadeiraCanyonMap({
   focus = "office",
   title = "Madeira Canyon, Henderson — Find Us on the Map",
-  subtitle = `${officeInfo.address.full} · Club Madeira & Madeira Canyon specialist`,
+  subtitle = "Club Madeira & Madeira Canyon · Henderson, NV 89044",
   height = 360,
   showActions = true,
   className = "",
@@ -42,7 +43,7 @@ export default function MadeiraCanyonMap({
       ? "Google Map of Madeira Canyon, Henderson, NV"
       : focus === "park"
         ? "Google Map of Madeira Canyon Park, Henderson, NV"
-        : `Google Map — ${officeInfo.address.full}`;
+        : "Google Map — Madeira Canyon | Homes by Dr Jan Duffy, Henderson, NV";
 
   const placeSchema = {
     "@context": "https://schema.org",
@@ -99,16 +100,14 @@ export default function MadeiraCanyonMap({
               {title}
             </h2>
             <p className="text-slate-600">{subtitle}</p>
-            <address className="not-italic mt-3 text-slate-800 font-medium">
-              {officeInfo.address.full}
-              <br />
+            <p className="mt-3 text-slate-800 font-medium">
               <a
                 href={officeInfo.phoneTel}
                 className="text-blue-700 hover:underline"
               >
                 {officeInfo.phone}
               </a>
-            </address>
+            </p>
           </div>
         )}
 

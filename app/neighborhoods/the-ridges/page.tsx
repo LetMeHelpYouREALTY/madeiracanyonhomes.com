@@ -28,7 +28,7 @@ export default function TheRidgesPage() {
         "Club Madeira ~546-home gated village with resort clubhouse",
         "Public Club Madeira band often $900K–$1.3M+ vs multi-million Ridges customs",
         "Same-agent tours for Club Madeira view lots and remodeled Madeira resales",
-        "NAP-aligned office: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+        "Local Madeira Canyon office for showings and CMAs",
       ]}
       faqs={[
         {

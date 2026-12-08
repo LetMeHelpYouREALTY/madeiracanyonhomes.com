@@ -99,7 +99,7 @@ export default async function Home() {
                     {siteConfig.brandLine}
                   </p>
                   <p className="text-sm text-white/70">
-                    Suite A, 2721 Bonaparte Ln · Henderson, NV 89044
+                    Madeira Canyon · Henderson, NV
                   </p>
                 </div>
               </div>
@@ -360,7 +360,6 @@ export default async function Home() {
             </div>
             <p className="mt-6 text-sm text-[var(--mc-ink)]/70">
               Dr. Jan Duffy, REALTOR® · Madeira Canyon | Homes by Dr Jan Duffy
-              · Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
             </p>
           </div>
         </section>

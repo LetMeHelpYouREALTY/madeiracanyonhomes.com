@@ -179,6 +179,11 @@ Dr. Jan's approach: know the street-level inventory, match amenities (clubhouse,
   // Section 3: Where - Areas served (~250 words)
   whereWeServe: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—the guard-gated Anthem Highlands community buyers often research for Madeira Canyon Homes. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
 
+Hours Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Start at madeiracanyonhomes.com for Madeira Canyon homes by Dr. Jan Duffy.`,
+
+  /** Full GBP paste text (includes street address) — not for on-page body copy */
+  whereWeServeGbpPaste: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—the guard-gated Anthem Highlands community buyers often research for Madeira Canyon Homes. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
+
 Office: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 (at The Club at Madeira Canyon clubhouse address). Hours Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Start at madeiracanyonhomes.com for Madeira Canyon homes by Dr. Jan Duffy.`,
 };
 
@@ -233,7 +238,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-1955 for immediate assistance, or email DrDuffy@MadeiraCanyonHomes.com. Office visits available at Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
+      "Call or text (702) 500-1955 for immediate assistance, or email DrDuffy@MadeiraCanyonHomes.com. Monday-Friday 9am-6pm, Saturday 10am-4pm, Sunday by appointment.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",

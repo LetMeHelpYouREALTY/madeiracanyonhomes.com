@@ -273,8 +273,7 @@ export default function NeighborhoodsPage() {
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Madeira Canyon is the hub. Nearby neighborhood pages exist to
                 help you decide for Madeira Canyon Homes — Club Madeira,
-                Videiras, and open Madeira — with village-level CMAs from Suite
-                A, 2721 Bonaparte Ln, Henderson, NV 89044."
+                Videiras, and open Madeira — with village-level CMAs."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®

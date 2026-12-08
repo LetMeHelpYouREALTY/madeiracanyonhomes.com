@@ -12,7 +12,7 @@ import {
 import { getHero, type HeroImageKey } from "@/lib/hero-images";
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { officeInfo, marketStats } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 
 export type FunnelFaq = { question: string; answer: string };
 
@@ -135,9 +135,6 @@ export default function MadeiraFunnelNeighborhood({
           />
 
           <div className="text-center mt-10">
-            <p className="text-sm text-[var(--mc-ink-muted)] mb-3">
-              {officeInfo.address.full}
-            </p>
             <a
               href="tel:+17025001955"
               className="inline-flex items-center gap-2 bg-[var(--mc-ink)] text-white px-6 py-3 font-semibold no-underline"

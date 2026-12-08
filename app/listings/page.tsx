@@ -6,7 +6,7 @@ import type { Metadata } from "next";
 import RealScoutListings from "@/components/realscout/RealScoutListings";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
-import { marketStats, officeInfo } from "@/lib/site-config";
+import { marketStats } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 export const metadata: Metadata = {
@@ -83,7 +83,7 @@ export default function ListingsPage() {
             Want a private Club Madeira tour?
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-6">
-            {officeInfo.address.full}
+            Call (702) 500-1955 to schedule a private Club Madeira tour.
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             <a

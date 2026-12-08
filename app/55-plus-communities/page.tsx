@@ -22,7 +22,7 @@ export default function FiftyPlusPage() {
         "Club Madeira resort clubhouse without requiring a 55+ deed restriction narrative on this brand",
         "Full Madeira Canyon resale inventory for multi-generational households",
         "Same-agent CMAs if you are leaving a 55+ community for Madeira Canyon",
-        "Office: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044",
+        "Local Madeira Canyon representation",
       ]}
       faqs={[
         {
@@ -33,7 +33,7 @@ export default function FiftyPlusPage() {
         {
           question: "I live in Sun City — can you help me move to Madeira?",
           answer:
-            "Yes. We price your Madeira Canyon or Club Madeira purchase against your timeline and coordinate the Madeira side from Bonaparte Lane.",
+            "Yes. We price your Madeira Canyon or Club Madeira purchase against your timeline and coordinate both sides of the move.",
         },
       ]}
     />
