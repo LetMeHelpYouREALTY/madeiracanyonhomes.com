@@ -92,6 +92,12 @@ export default function ReviewsSection({
           </div>
         </div>
 
+        {/*
+          Testimonials are visual-only. Do NOT emit Review / AggregateRating
+          microdata or JSON-LD here — Google forbids self-serving LocalBusiness
+          ratings, and orphan Review nodes caused "multiple aggregate ratings"
+          when combined with prior sitewide AggregateRating markup.
+        */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {reviews.map((review) => (
             <div

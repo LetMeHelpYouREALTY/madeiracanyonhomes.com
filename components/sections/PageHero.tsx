@@ -51,6 +51,8 @@ export default function PageHero({
           alt={image.alt}
           fill
           priority
+          fetchPriority="high"
+          quality={70}
           className="object-cover object-center"
           sizes="100vw"
           title={image.caption || image.alt}
