@@ -164,7 +164,8 @@ export default function RootLayout({
         {/* Favorites publisher.js loads from GoogleFavoritesButton near footer (LCP-safe) */}
         <GoogleAnalytics />
         <CalendlyProvider />
-        <DeferredWidgetTracker />
+        {/* Production only: keeps Vercel preview URLs out of the FUB Pixel install list */}
+        {process.env.VERCEL_ENV === "production" && <DeferredWidgetTracker />}
         <Analytics />
       </body>
     </html>
