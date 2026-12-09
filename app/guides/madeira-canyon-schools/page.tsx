@@ -434,7 +434,7 @@ export default function MadeiraCanyonSchoolsPage() {
                   href={CALENDLY_EVENTS.appointment}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center border border-white px-8 py-4 font-bold text-lg hover:bg-blue-500"
+                  className="inline-flex items-center justify-center border border-white text-white px-8 py-4 font-bold text-lg hover:bg-blue-500"
                 >
                   Schedule on Calendly
                 </a>

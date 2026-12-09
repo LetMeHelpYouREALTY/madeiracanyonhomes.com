@@ -256,14 +256,14 @@ export default function NeighborhoodGuide({
               </a>
               <a
                 href={agentInfo.phoneTel}
-                className="inline-flex items-center border border-white px-8 py-4 font-bold text-lg hover:bg-blue-700"
+                className="inline-flex items-center border border-white text-white px-8 py-4 font-bold text-lg hover:bg-blue-700"
               >
                 <Phone className="h-5 w-5 mr-2" />
                 Call {agentInfo.phone}
               </a>
               <Link
                 href="/contact"
-                className="inline-flex items-center border border-white px-8 py-4 font-bold text-lg hover:bg-blue-700"
+                className="inline-flex items-center border border-white text-white px-8 py-4 font-bold text-lg hover:bg-blue-700"
               >
                 <MapPin className="h-5 w-5 mr-2" />
                 Get Directions
