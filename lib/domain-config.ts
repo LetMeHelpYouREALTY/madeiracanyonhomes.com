@@ -26,7 +26,7 @@ export interface DomainConfig {
 
 const REALSCOUT_AGENT_ID = "QWdlbnQtMjI1MDUw";
 
-export const DOMAIN_CONFIGS: Record = {
+export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
   "consenzaestates.com": {
     domain: "consenzaestates.com",
     neighborhood: "Consenza Estates",
