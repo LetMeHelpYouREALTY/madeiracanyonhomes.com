@@ -130,7 +130,7 @@ export default function MarketUpdatePage() {
                 {mc.daysOnMarket} days
               </strong>{" "}
               means well-priced Club Madeira and remodeled open Madeira homes
-              still move — overpriced view lots sit. We pull same-pocket comps
+              still move — overpriced view lots sit. We pull same-pocket solds
               before every pricing call.
             </p>
             <p>

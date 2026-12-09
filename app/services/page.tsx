@@ -54,7 +54,7 @@ const services = [
     icon: TrendingUp,
     title: "Sell your Madeira Canyon home",
     href: "/sellers",
-    body: "Pricing from same-pocket comps, staging for canyon light, and marketing that reaches Club Madeira and Anthem Highlands buyers.",
+    body: "Pricing from same-pocket solds, staging for canyon light, and marketing that reaches Club Madeira and Anthem Highlands buyers.",
   },
   {
     icon: Star,

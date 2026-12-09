@@ -32,7 +32,7 @@ const sellerSchema = {
     telephone: "+17025001955",
   },
   areaServed: "Madeira Canyon, Club Madeira, Videiras, Henderson NV 89044",
-  serviceType: "Seller Representation",
+  serviceType: "Listing Agent Help",
 };
 
 const steps = [

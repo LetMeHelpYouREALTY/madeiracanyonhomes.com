@@ -112,8 +112,8 @@ export default function AboutPage() {
                   <p>
                     This brand is exclusively Madeira Canyon. If you are buying
                     or selling Club Madeira or open Madeira, you get
-                    village-level comps, HOA clarity, and tours that start
-                    inside the community — not a valley-wide feed.
+                    street-level solds, HOA clarity, and tours that start inside
+                    the community — not a valley-wide feed.
                   </p>
                   <p>
                     Licensed since 2008 with 35 years in Las Vegas, I focus

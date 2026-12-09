@@ -36,7 +36,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "Can I use a buyer's agent for new construction?",
       answer:
-        "Yes — and you should. Builder representation is free to buyers (the builder pays the commission), but an independent agent like Dr. Jan negotiates upgrades, closing costs, and contract terms that on-site sales reps won't offer on their own.",
+        "Yes — and you should. A buyer’s agent is free to buyers on new construction (the builder pays the commission), but an independent agent like Dr. Jan negotiates upgrades, closing costs, and contract terms that on-site sales reps won't offer on their own.",
     },
     {
       question: "What schools serve this community?",

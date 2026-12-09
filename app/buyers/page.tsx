@@ -40,7 +40,7 @@ const buyerSchema = {
     },
   },
   areaServed: "Madeira Canyon, Club Madeira, Videiras, Henderson NV 89044",
-  serviceType: "Buyer Representation",
+  serviceType: "Buyer's Agent Help",
 };
 
 const steps = [
