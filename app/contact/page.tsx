@@ -9,6 +9,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { officeInfo, agentInfo } from "@/lib/site-config";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Contact Madeira Canyon Realtor | Dr. Jan Duffy | (702) 500-1955",
@@ -204,6 +205,9 @@ export default function ContactPage() {
               <CalendlyWidget />
             </div>
           </div>
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/contact" />
         </div>
       </main>
       <Footer />

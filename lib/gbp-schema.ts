@@ -2,6 +2,7 @@
 // Supports GBP ranking factors: Relevance, Distance, Prominence
 
 import { getDrJanPhotoAbsoluteUrl } from "./agent-photo";
+import { agentSameAs } from "./seo/agent-entity";
 import { agentStats, siteConfig } from "./site-config";
 
 export const businessInfo = {
@@ -322,11 +323,7 @@ export function generateLocalBusinessSchema() {
         },
       })),
     },
-    sameAs: [
-      "https://www.facebook.com/drjanduffy",
-      "https://www.instagram.com/drjanduffy",
-      "https://www.linkedin.com/in/drjanduffy",
-    ],
+    sameAs: [...agentSameAs],
   };
 }
 

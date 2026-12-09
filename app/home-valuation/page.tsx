@@ -8,6 +8,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Home Valuation | Free CMA | Dr. Jan Duffy",
@@ -192,6 +193,9 @@ export default function HomeValuationPage() {
             Get your Madeira Canyon CMA
           </a>
         </section>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/home-valuation" />
+        </div>
       </main>
       <Footer />
     </>

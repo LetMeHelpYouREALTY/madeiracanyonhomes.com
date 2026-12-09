@@ -8,6 +8,7 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Club Madeira Luxury Homes for Sale | Madeira Canyon | Dr. Jan Duffy",
@@ -160,6 +161,9 @@ export default function LuxuryHomesPage() {
             </Link>
           </div>
         </section>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/luxury-homes" />
+        </div>
       </main>
       <Footer />
     </>

@@ -34,20 +34,20 @@ export default function Footer() {
               </p>
               <div className="flex space-x-4">
                 <a
-                  href="https://www.facebook.com/madeiracanyonhomes"
+                  href="https://www.facebook.com/drjanduffy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-400 hover:text-white transition-colors"
-                  aria-label="Madeira Canyon Homes on Facebook"
+                  aria-label="Dr. Jan Duffy on Facebook"
                 >
                   <Facebook className="h-5 w-5" />
                 </a>
                 <a
-                  href="https://www.instagram.com/madeiracanyonhomes"
+                  href="https://www.instagram.com/drjanduffy"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-slate-400 hover:text-white transition-colors"
-                  aria-label="Madeira Canyon Homes on Instagram"
+                  aria-label="Dr. Jan Duffy on Instagram"
                 >
                   <Instagram className="h-5 w-5" />
                 </a>
@@ -170,6 +170,14 @@ export default function Footer() {
                     className="text-slate-300 hover:text-white transition-colors text-sm"
                   >
                     Google Business Profile
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="/resources"
+                    className="text-slate-300 hover:text-white transition-colors text-sm"
+                  >
+                    Resources &amp; Citation Kit
                   </Link>
                 </li>
               </ul>

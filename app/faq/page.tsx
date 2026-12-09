@@ -13,6 +13,7 @@ import {
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes FAQ | Buy & Sell | Dr. Jan Duffy",
@@ -166,6 +167,9 @@ export default function FAQPage() {
               </Link>
             </div>
           </section>
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/faq" />
         </div>
       </main>
       <Footer />

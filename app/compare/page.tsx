@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Compare Henderson Neighborhoods | Madeira Canyon Guides",
@@ -69,6 +70,9 @@ export default function CompareHubPage() {
               </li>
             ))}
           </ul>
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/compare" />
         </div>
       </main>
       <Footer />

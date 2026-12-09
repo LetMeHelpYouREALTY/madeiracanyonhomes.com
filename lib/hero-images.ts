@@ -299,6 +299,8 @@ export const heroByRoute: Record<string, HeroImageKey> = {
   "/market-update": "market",
   "/market-insights": "market",
   "/google-business": "contact",
+  "/resources": "contact",
+  "/photo-credits": "contact",
   "/guides": "madeiraCanyon",
   "/guides/buying-madeira-canyon-homes": "madeiraCanyonBuy",
   "/guides/selling-madeira-canyon": "madeiraCanyonSell",

@@ -14,6 +14,7 @@ import {
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title:
@@ -344,6 +345,9 @@ export default function MarketReportPage() {
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
           Last Updated: November 2026 (LVR)
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/market-report" />
         </div>
       </main>
 

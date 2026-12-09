@@ -34,6 +34,7 @@ export const pageLastModified: Record<string, string> = {
   "/market-update": "2026-12-08",
   "/market-report": "2026-12-08",
   "/google-business": "2026-12-08",
+  "/resources": "2026-12-08",
   "/photo-credits": "2026-12-08",
   "/luxury-homes": "2026-12-08",
   "/investment-properties": "2026-12-08",
