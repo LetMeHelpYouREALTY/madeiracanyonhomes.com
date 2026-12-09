@@ -11,13 +11,16 @@ import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
-  title: "Club Madeira Luxury Homes for Sale | Madeira Canyon | Dr. Jan Duffy",
+  title:
+    "Club at Madeira Canyon Luxury Homes for Sale | Henderson NV | Dr. Jan Duffy",
   description:
-    "Club Madeira luxury homes for sale in Madeira Canyon, Henderson — guard-gated estates, valley views, $900K–$1.3M+ public band. Call Dr. Jan Duffy (702) 500-1955.",
+    "The Club at Madeira Canyon (Club Madeira) luxury homes for sale in Henderson NV — guard-gated estates, valley views, $900K–$1.3M+ public band. Call Dr. Jan Duffy (702) 500-1955.",
   keywords: [
+    "Club at Madeira Canyon Homes for Sale",
     "Club Madeira luxury homes",
     "Madeira Canyon luxury homes for sale",
-    "The Club at Madeira Canyon",
+    "The Club at Madeira Canyon Henderson NV",
+    "Club Madeira Homes Henderson NV",
     "guard gated Henderson luxury",
     "Club Madeira realtor",
   ],

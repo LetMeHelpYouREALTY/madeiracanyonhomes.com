@@ -4,10 +4,15 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes for Sale | Henderson NV | Dr Jan Duffy",
   description:
-    "Madeira Canyon homes in Henderson, NV — median sale near $745K (2026). Club Madeira, Videiras, trails, Strip views. Madeira Canyon | Homes by Dr Jan Duffy. Call (702) 500-1955.",
+    "Madeira Canyon homes for sale in Henderson NV and the Las Vegas valley — median near $745K (2026). Club Madeira, Madeira Canyon Park, Videiras. Call Dr. Jan Duffy (702) 500-1955.",
   keywords: [
     "Madeira Canyon homes for sale",
-    "Madeira Canyon Henderson",
+    "Madeira Canyon Homes Henderson NV",
+    "Madeira Canyon Homes Henderson",
+    "Madeira Canyon Henderson Nevada",
+    "Madeira Canyon Henderson NV",
+    "Madeira Canyon Las Vegas",
+    "Madeira Canyon Park",
     "Madeira Canyon Homes",
     "Club Madeira homes",
     "Madeira Canyon real estate",
@@ -31,11 +36,17 @@ export default function MadeiraCanyonPage() {
       name="Madeira Canyon"
       slug="madeira-canyon"
       h1="Madeira Canyon Homes for Sale in Henderson, NV"
-      intro="Elevated Anthem-area living with canyon trails, Madeira Canyon Park, and Club Madeira amenities — guided by Dr. Jan Duffy."
-      description="Madeira Canyon real estate guide for Henderson, NV including Club Madeira, Videiras, market stats, amenities, and FAQs."
+      intro="Elevated Anthem-area living in Henderson, Nevada (near Las Vegas) with canyon trails, Madeira Canyon Park, and The Club at Madeira Canyon — guided by Dr. Jan Duffy."
+      description="Madeira Canyon homes for sale in Henderson NV — Club Madeira, Videiras, Madeira Canyon Park, market stats, and FAQs for Las Vegas valley buyers."
       containedIn="Henderson"
       latitude={35.927504}
       longitude={-115.090006}
+      alternateName={[
+        "Madeira Canyon Homes Henderson NV",
+        "Madeira Canyon Henderson Nevada",
+        "Madeira Canyon Las Vegas",
+        "Madeira Canyon Park",
+      ]}
       stats={[
         { label: "Median sale (12 mo)", value: "$745K" },
         { label: "YoY change", value: "+8%" },
@@ -74,6 +85,16 @@ export default function MadeiraCanyonPage() {
           question: "Is Club Madeira the same as Madeira Canyon?",
           answer:
             "Club Madeira (The Club at Madeira Canyon) is a guard-gated village inside the larger Madeira Canyon master plan. Madeira Canyon also includes non-gated streets and enclaves such as Videiras. The Club Madeira HOA has a community site for rules; Madeira Canyon Homes is Dr. Jan Duffy’s brokerage site for buying and selling.",
+        },
+        {
+          question: "Is Madeira Canyon in Las Vegas or Henderson?",
+          answer:
+            "Madeira Canyon is in Henderson, Nevada (ZIP 89044), in the southern Las Vegas valley. Commute to the Strip is typically about 20–30 minutes depending on traffic. Search “Madeira Canyon Homes Henderson NV” or call (702) 500-1955 for local tours.",
+        },
+        {
+          question: "What is Madeira Canyon Park?",
+          answer:
+            "Madeira Canyon Park is a public City of Henderson park on Democracy Drive with lighted fields, tennis, a splash pad, and playgrounds. It sits inside the Madeira Canyon / Anthem Highlands area and is separate from Club Madeira’s private clubhouse amenities.",
         },
         {
           question: "How large are typical Madeira Canyon homes?",

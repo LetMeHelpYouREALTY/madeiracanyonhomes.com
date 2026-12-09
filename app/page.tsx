@@ -22,9 +22,10 @@ import { getDrJanPhotoUrl } from "@/lib/agent-photo";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 export const metadata: Metadata = {
-  title: "Madeira Canyon Homes for Sale | Luxury Realtor Dr. Jan Duffy",
+  title:
+    "Madeira Canyon Homes for Sale | Club at Madeira Canyon | Henderson NV",
   description:
-    "Buy or sell Madeira Canyon Homes in Henderson, NV — Club Madeira, Videiras, and open Madeira. Local guidance from Dr. Jan Duffy. Call (702) 500-1955.",
+    "Madeira Canyon Homes for sale in Henderson NV — Club Madeira (The Club at Madeira Canyon), Videiras, and open Madeira near Las Vegas. Dr. Jan Duffy (702) 500-1955.",
   alternates: {
     canonical: siteConfig.url,
   },

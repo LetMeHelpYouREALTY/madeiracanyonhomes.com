@@ -44,6 +44,8 @@ export type NeighborhoodGuideProps = {
   latitude?: number;
   longitude?: number;
   description: string;
+  /** Search aliases for Place schema (e.g. The Club at Madeira Canyon) */
+  alternateName?: string[];
   stats: NeighborhoodStat[];
   highlights: string[];
   sections: NeighborhoodSection[];
@@ -63,6 +65,7 @@ export default function NeighborhoodGuide({
   latitude,
   longitude,
   description,
+  alternateName,
   stats,
   highlights,
   sections,
@@ -89,6 +92,7 @@ export default function NeighborhoodGuide({
       containedIn,
       latitude,
       longitude,
+      alternateName,
     }),
     generateFAQSchema(faqs),
   );
