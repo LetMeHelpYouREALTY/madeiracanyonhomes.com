@@ -24,9 +24,12 @@ describe("generateImageObjectSchema", () => {
   });
 
   it("strips fragments from license URLs (GSC Invalid URL in field license)", () => {
-    const base = getHero("madeiraCanyon");
+    // Use a src that is not in imageCredits so withCredit cannot overwrite licenseUrl.
     const schema = generateImageObjectSchema({
-      ...base,
+      src: "/images/hero/unregistered-test-hero.jpg",
+      alt: "Test hero for license URL normalization",
+      author: "Madeira Canyon | Homes by Dr Jan Duffy",
+      license: "All rights reserved (site brand asset)",
       licenseUrl:
         "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
     });
@@ -34,6 +37,7 @@ describe("generateImageObjectSchema", () => {
     expect(schema.license).toBe(
       "https://www.madeiracanyonhomes.com/photo-credits",
     );
+    expect(schema.license).not.toContain("#");
   });
 });
 
