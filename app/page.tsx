@@ -265,7 +265,7 @@ export default async function Home() {
               </Link>
               <Link
                 href="/guides/club-madeira-hoa"
-                className="inline-flex items-center border border-white/40 px-6 py-3 font-semibold no-underline hover:bg-white/10 transition-colors"
+                className="inline-flex items-center border border-white/40 text-white px-6 py-3 font-semibold no-underline hover:bg-white/10 transition-colors"
               >
                 Club Madeira HOA FAQ
               </Link>

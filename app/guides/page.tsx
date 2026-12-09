@@ -110,7 +110,7 @@ export default function GuidesHubPage() {
             </p>
             <a
               href={agentInfo.phoneTel}
-              className="inline-flex items-center bg-blue-600 px-6 py-3 font-bold hover:bg-blue-500"
+              className="inline-flex items-center bg-blue-600 text-white px-6 py-3 font-bold hover:bg-blue-500"
             >
               <Phone className="h-5 w-5 mr-2" />
               {agentInfo.phone}
