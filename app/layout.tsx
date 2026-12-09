@@ -11,6 +11,7 @@ import { generateLocalBusinessSchema } from "@/lib/gbp-schema";
 import { generateWebSiteSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site-config";
 import AutoBreadcrumbJsonLd from "@/components/seo/AutoBreadcrumbJsonLd";
+import { SpeedInsights as VercelSpeedInsights } from "@vercel/speed-insights/next";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -166,6 +167,7 @@ export default function RootLayout({
         <CalendlyProvider />
         <DeferredWidgetTracker />
         <Analytics />
+        <VercelSpeedInsights />
       </body>
     </html>
   );
