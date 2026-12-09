@@ -15,6 +15,7 @@ import {
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Move-Up Sellers Las Vegas | Dr. Jan Duffy, REALTOR®",
@@ -441,6 +442,9 @@ export default function MoveUpSellerPage() {
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
           Last Updated: January 2026
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/sellers/move-up" />
         </div>
       </main>
 

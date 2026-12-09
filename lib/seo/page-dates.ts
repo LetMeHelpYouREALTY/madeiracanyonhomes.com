@@ -33,6 +33,7 @@ export const pageLastModified: Record<string, string> = {
   "/home-valuation": "2026-12-08",
   "/market-update": "2026-12-08",
   "/market-report": "2026-12-08",
+  "/market-insights": "2026-12-08",
   "/google-business": "2026-12-08",
   "/resources": "2026-12-08",
   "/photo-credits": "2026-12-08",

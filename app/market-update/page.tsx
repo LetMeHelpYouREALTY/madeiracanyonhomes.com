@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Market Update | December 2026 | Dr. Jan Duffy",
@@ -189,6 +190,9 @@ export default function MarketUpdatePage() {
             Discuss your Madeira Canyon number
           </a>
         </section>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/market-update" />
+        </div>
       </main>
       <Footer />
     </>

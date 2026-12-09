@@ -8,6 +8,7 @@ import CalendlyProvider from "@/components/calendly/CalendlyProvider";
 import DeferredWidgetTracker from "@/components/analytics/DeferredWidgetTracker";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { generateLocalBusinessSchema } from "@/lib/gbp-schema";
+import { generateWebSiteSchema } from "@/lib/schema";
 import { siteConfig } from "@/lib/site-config";
 import AutoBreadcrumbJsonLd from "@/components/seo/AutoBreadcrumbJsonLd";
 
@@ -127,6 +128,7 @@ export default function RootLayout({
 }) {
   // Sitewide LocalBusiness / RealEstateAgent JSON-LD — NAP + hours match GBP
   const localBusinessSchema = generateLocalBusinessSchema();
+  const webSiteSchema = generateWebSiteSchema();
 
   return (
     <html
@@ -149,6 +151,12 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(localBusinessSchema),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(webSiteSchema),
           }}
         />
         <AutoBreadcrumbJsonLd />

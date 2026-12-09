@@ -1273,12 +1273,14 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     tagline: "Madeira Canyon | Homes by Dr Jan Duffy",
     description:
       "Luxury Madeira Canyon Homes for sale and sold — Club Madeira, Videiras, and open Madeira. Buy or sell with Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
-    heroHeadline: "Madeira Canyon Homes",
+    heroHeadline: "Madeira Canyon Homes for Sale in Henderson, NV",
     heroSubheadline:
-      "Buy-and-sell help focused only on Madeira Canyon and Club Madeira — street-level pricing, HOA clarity, and showings that start inside the community.",
+      "Buy-and-sell help focused only on Madeira Canyon and The Club at Madeira Canyon — street-level pricing, HOA clarity, and showings that start inside the community.",
     keywords: [
       "Madeira Canyon Homes",
       "Madeira Canyon Homes for Sale",
+      "Madeira Canyon Homes Henderson NV",
+      "Club at Madeira Canyon Homes for Sale",
       "Buy Madeira Canyon home",
       "Sell Madeira Canyon home",
       "Club Madeira homes",

@@ -321,11 +321,23 @@ export default function Footer() {
                   Google Business
                 </Link>
                 <Link
+                  href="/resources"
+                  className="text-slate-400 hover:text-white transition-colors"
+                >
+                  Resources
+                </Link>
+                <Link
                   href="/photo-credits"
                   className="text-slate-400 hover:text-white transition-colors"
                 >
                   Photo Credits
                 </Link>
+                <a
+                  href="/fair-housing.txt"
+                  className="text-slate-400 hover:text-white transition-colors"
+                >
+                  Fair Housing
+                </a>
                 <Link
                   href="/sitemap.xml"
                   className="text-slate-400 hover:text-white transition-colors"
