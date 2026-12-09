@@ -11,7 +11,7 @@ import { marketStats } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Madeira Canyon Market Update | December 2026 | Dr. Jan Duffy",
   description:
-    "Madeira Canyon and Club Madeira market update — median prices, DOM, and luxury inventory in Henderson NV 89044. Hyperlocal analysis by Dr. Jan Duffy.",
+    "Madeira Canyon and Club Madeira market update — median prices, days on market, and available homes in Henderson NV 89044. Local analysis by Dr. Jan Duffy.",
   keywords: [
     "Madeira Canyon market update",
     "Club Madeira home prices",
@@ -28,7 +28,7 @@ const articleSchema = {
   "@type": "NewsArticle",
   headline: "Madeira Canyon Real Estate Market Update — December 2026",
   description:
-    "Hyperlocal Madeira Canyon and Club Madeira market analysis from Dr. Jan Duffy.",
+    "Madeira Canyon and Club Madeira market analysis from Dr. Jan Duffy.",
   datePublished: "2026-12-01",
   dateModified: "2026-12-07",
   author: {
@@ -57,7 +57,7 @@ export default function MarketUpdatePage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon market update"
-        subtitle={`Hyperlocal Club Madeira and open Madeira stats — ${marketStats.lastUpdated}. Not a Las Vegas Valley average.`}
+        subtitle={`Club Madeira and open Madeira stats — ${marketStats.lastUpdated}. Not a Las Vegas Valley average.`}
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">
@@ -130,7 +130,7 @@ export default function MarketUpdatePage() {
                 {mc.daysOnMarket} days
               </strong>{" "}
               means well-priced Club Madeira and remodeled open Madeira homes
-              still move — overpriced view lots sit. We pull same-pocket comps
+              still move — overpriced view lots sit. We pull same-pocket solds
               before every pricing call.
             </p>
             <p>

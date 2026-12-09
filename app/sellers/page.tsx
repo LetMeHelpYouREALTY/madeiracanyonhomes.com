@@ -32,12 +32,12 @@ const sellerSchema = {
     telephone: "+17025001955",
   },
   areaServed: "Madeira Canyon, Club Madeira, Videiras, Henderson NV 89044",
-  serviceType: "Seller Representation",
+  serviceType: "Listing Agent Help",
 };
 
 const steps = [
   {
-    title: "Order a village-level CMA",
+    title: "Get a street-level price report",
     body: "Price against Club Madeira, Videiras, or open Madeira solds — not a single Henderson average. Start at the home valuation page or call (702) 500-1955.",
   },
   {
@@ -46,7 +46,7 @@ const steps = [
   },
   {
     title: "Prep elevation and outdoor living photos",
-    body: "Patio, pool, and dusk view corridors sell Madeira Canyon. Staging ROI is highest in rooms buyers photograph first.",
+    body: "Patio, pool, and dusk views sell Madeira Canyon. Staging pays off most in rooms buyers photograph first.",
   },
   {
     title: "Launch on the MLS with Madeira Canyon intent",

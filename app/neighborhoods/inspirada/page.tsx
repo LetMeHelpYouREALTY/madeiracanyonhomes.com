@@ -38,7 +38,7 @@ export default function InspiradaPage() {
         {
           question: "Where is the side-by-side comparison?",
           answer:
-            "See /compare/madeira-canyon-vs-inspirada or call (702) 500-1955 to tour both with Madeira Canyon representation focused on your end goal.",
+            "See /compare/madeira-canyon-vs-inspirada or call (702) 500-1955 to tour both with a Madeira Canyon agent focused on your end goal.",
         },
       ]}
     />

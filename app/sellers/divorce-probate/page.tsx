@@ -77,8 +77,8 @@ export default function DivorceProbatePage() {
                 </div>
                 <p className="text-slate-600 mb-4">
                   Division of marital assets requires neutral, professional
-                  representation. We work with both parties and their attorneys
-                  to ensure a fair sale process.
+                  agent help. We work with both parties and their attorneys to
+                  ensure a fair sale process.
                 </p>
                 <ul className="space-y-2 text-sm text-slate-700">
                   <li className="flex items-center">

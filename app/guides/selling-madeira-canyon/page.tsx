@@ -37,7 +37,7 @@ export default function SellingMadeiraCanyonGuidePage() {
         totalTime: "P60D",
         steps: [
           {
-            name: "Order a village-level CMA",
+            name: "Get a street-level price report",
             text: "Price against Club Madeira, Videiras, or open Madeira solds—not a single Henderson average. Call (702) 500-1955 or start at the home valuation page.",
             url: "/home-valuation",
           },
@@ -68,7 +68,7 @@ export default function SellingMadeiraCanyonGuidePage() {
         },
         {
           title: "Club Madeira marketing angle",
-          body: "Club Madeira listings should lead with gate, clubhouse access, and view corridor—then square footage. Buyers looking at Madeira Canyon Homes already know the amenity story; they need proof your home is the right unit inside the Club.",
+          body: "Club Madeira listings should lead with gate, clubhouse access, and the real view—then square footage. Buyers looking at Madeira Canyon Homes already know the amenity story; they need proof your home is the right unit inside the Club.",
         },
       ]}
       faqs={[

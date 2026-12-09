@@ -22,7 +22,7 @@ export default function GreenValleyPage() {
         "Club Madeira resort clubhouse and gated streets",
         "Newer Anthem-era housing stock vs older Green Valley pockets",
         "Trail and park access at Madeira Canyon Park",
-        "Hyperlocal CMAs with a Madeira Canyon specialist",
+        "Local pricing reports with a Madeira Canyon specialist",
       ]}
       faqs={[
         {

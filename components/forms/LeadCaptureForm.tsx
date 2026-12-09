@@ -33,7 +33,7 @@ const COPY: Record<
   "property-search": {
     title: "Book a property showing",
     blurb:
-      "Tour Madeira Canyon and Henderson homes on your schedule — free buyer representation.",
+      "Tour Madeira Canyon and Henderson homes on your schedule — free buyer's agent help.",
     cta: "Book a showing",
   },
   "home-valuation": {

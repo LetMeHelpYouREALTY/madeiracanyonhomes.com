@@ -39,7 +39,7 @@ export default function MadeiraCanyonPage() {
       stats={[
         { label: "Median sale (12 mo)", value: "$745K" },
         { label: "YoY change", value: "+8%" },
-        { label: "Typical DOM", value: "45 days" },
+        { label: "Typical days on market", value: "45 days" },
         { label: "Price band", value: "$515K–$2M+" },
       ]}
       highlights={[

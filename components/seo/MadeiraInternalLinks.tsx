@@ -36,8 +36,8 @@ export default function MadeiraInternalLinks({
         {title}
       </h2>
       <p className="text-sm text-[var(--mc-ink-muted)] mb-6 max-w-2xl">
-        Hyperlocal Madeira Canyon resources for buyers and sellers in Henderson
-        NV 89044 — Club Madeira, Videiras, and open Madeira.
+        Madeira Canyon resources for buyers and sellers in Henderson NV 89044 —
+        Club Madeira, Videiras, and open Madeira.
       </p>
       <ul className="grid sm:grid-cols-2 gap-3 mb-8">
         {items.map((link) => (

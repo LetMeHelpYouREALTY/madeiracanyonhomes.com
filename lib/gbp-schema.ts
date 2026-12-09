@@ -62,12 +62,12 @@ export const businessInfo = {
   services: [
     // Core Services
     {
-      name: "Buyer Representation",
-      description: "Full-service home buying assistance",
+      name: "Buyer's Agent Help",
+      description: "Help buying a home in Madeira Canyon and Henderson",
     },
     {
-      name: "Seller Representation",
-      description: "List and sell your home for top dollar",
+      name: "Listing Agent Help",
+      description: "List and sell your Madeira Canyon or Henderson home",
     },
     { name: "Luxury Home Sales", description: "High-end properties $1M+" },
     // Niche Services (trigger intent phrases)
@@ -89,7 +89,7 @@ export const businessInfo = {
     },
     {
       name: "Divorce Real Estate Sales",
-      description: "Neutral representation for marital asset division",
+      description: "Neutral agent help for marital asset division",
     },
     {
       name: "Relocation Services",
@@ -100,7 +100,7 @@ export const businessInfo = {
       description: "Rental properties and investment analysis",
     },
     {
-      name: "New Construction Representation",
+      name: "New Construction Buyer's Agent",
       description: "Builder negotiations and buyer protection",
     },
     {
@@ -167,12 +167,12 @@ export const gbpDescription = {
   // Section 1: Who you are/mission (~250 words)
   whoWeAre: `Madeira Canyon | Homes by Dr Jan Duffy is the local real estate resource for buyers and sellers in Madeira Canyon and Club Madeira in Henderson, NV—the community known as Madeira Canyon Homes. Dr. Jan Duffy, REALTOR®, licensed since 2008 · 35 years in Las Vegas, focuses on this Anthem Highlands corridor with clear pricing comparisons, amenity knowledge, and practical next steps—not generic valley-wide marketing.
 
-With $127M+ in Dr. Duffy Group career sales and hundreds of clients helped, Dr. Jan brings hyperlocal Madeira Canyon inventory insight. Whether you are comparing Club Madeira listings, reviewing HOA dues tied to Club Madeira HOA info, or relocating to Henderson for Nevada's tax advantages, you get data-backed guidance and a single point of contact.`,
+With $127M+ in Dr. Duffy Group career sales and hundreds of clients helped, Dr. Jan brings Madeira Canyon market insight from working this map daily. Whether you are comparing Club Madeira listings, reviewing HOA dues tied to Club Madeira HOA info, or relocating to Henderson for Nevada's tax advantages, you get data-backed guidance and a single point of contact.`,
 
   // Section 2: What/why - Value proposition (~250 words)
-  whatWeDo: `What sets this practice apart is Madeira Canyon focus from a Las Vegas REALTOR®. Clients get current pricing for Club Madeira and surrounding Madeira Canyon villages, clear offer help, and honest advice—not sales pressure. Sellers get professional marketing; buyers get representation that costs them nothing when the seller’s side pays the commission.
+  whatWeDo: `What sets this practice apart is Madeira Canyon focus from a Las Vegas REALTOR®. Clients get current pricing for Club Madeira and surrounding Madeira Canyon villages, clear offer help, and honest advice—not sales pressure. Sellers get professional marketing; buyers get a buyer’s agent at no extra cost when the seller’s side pays the commission.
 
-Services include buyer and seller representation in Madeira Canyon / Club Madeira, Henderson market analysis, California relocation assistance, investment property consulting, new construction representation, and first-time buyer programs (FHA, VA, conventional, Nevada down-payment assistance).
+Services include buy and sell help in Madeira Canyon / Club Madeira, Henderson market analysis, California relocation assistance, investment property consulting, new-construction buyer’s agent help, and first-time buyer programs (FHA, VA, conventional, Nevada down-payment assistance).
 
 Dr. Jan's approach: know the street-level inventory, match amenities (clubhouse, pool, fitness, courts) to your criteria, and stay on the file until closing.`,
 
@@ -212,13 +212,13 @@ export const gbpFAQs = [
   {
     question: "Does Dr. Jan help with new construction?",
     answer:
-      "Yes! Dr. Jan provides free buyer representation for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays the commission, but Dr. Jan works exclusively for you—protecting your interests during the build process.",
+      "Yes! Dr. Jan provides free buyer's agent help for new construction purchases from builders like Toll Brothers, Lennar, and Century Communities. The builder pays the commission, but Dr. Jan works exclusively for you—protecting your interests during the build process.",
   },
   {
     question:
       "How does Dr. Jan help with probate or divorce real estate sales?",
     answer:
-      "Dr. Jan handles sensitive transactions with discretion and professionalism. For probate sales, she coordinates with estate attorneys and ensures court compliance. For divorce sales, she provides neutral representation and works with both parties' attorneys. Call (702) 500-1955 for a confidential consultation.",
+      "Dr. Jan handles sensitive transactions with discretion and professionalism. For probate sales, she coordinates with estate attorneys and ensures court compliance. For divorce sales, she provides neutral agent help and works with both parties' attorneys. Call (702) 500-1955 for a confidential consultation.",
   },
   {
     question: "What is the average home price in Las Vegas in 2026?",

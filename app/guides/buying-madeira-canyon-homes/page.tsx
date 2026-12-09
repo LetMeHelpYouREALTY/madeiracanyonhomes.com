@@ -49,7 +49,7 @@ export default function BuyingMadeiraCanyonGuidePage() {
           },
           {
             name: "Tour with a Madeira Canyon specialist",
-            text: "Call (702) 500-1955 to tour active listings. Compare price per square foot, roof/HVAC age, and view corridors on the same day.",
+            text: "Call (702) 500-1955 to tour active listings. Compare price per square foot, roof/HVAC age, and real views on the same day.",
             url: "/contact",
           },
           {

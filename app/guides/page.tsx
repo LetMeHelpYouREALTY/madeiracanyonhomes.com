@@ -78,7 +78,7 @@ export default function GuidesHubPage() {
       <PageHero
         title={"Madeira Canyon & Club Madeira Guides"}
         subtitle={
-          "Answer-engine ready guides for buyers, sellers, and relocators — written for Google, AI Overviews, and local search around Madeira Canyon Homes."
+          "Practical guides for buyers, sellers, and relocators focused on Madeira Canyon Homes and Club Madeira."
         }
         image={getHero("madeiraCanyon")}
       />

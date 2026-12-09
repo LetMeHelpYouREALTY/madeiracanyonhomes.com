@@ -212,7 +212,7 @@ export default function WhyBerkshireHathawayPage() {
                 },
                 {
                   q: "Does working with Dr. Jan cost more?",
-                  a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and experienced representation—often helps homes sell faster and for more money.",
+                  a: "No. Commission rates are negotiable and comparable to other full-service agents. The value you receive—marketing exposure and an experienced listing agent—often helps homes sell faster and for more money.",
                 },
                 {
                   q: "Can Dr. Jan help with relocations to Las Vegas?",

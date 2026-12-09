@@ -16,9 +16,9 @@ const features = [
   },
   {
     icon: BarChart3,
-    title: "Village-level CMA",
+    title: "Pricing for your street",
     description:
-      "Price and buy against the right pocket of 89044. Elevation, view corridor, and updates drive value here.",
+      "Price and buy against the right pocket of 89044. Elevation, views, and updates drive value here.",
   },
   {
     icon: FileText,
@@ -55,7 +55,7 @@ export default function WhyChooseUs() {
             Why Madeira Canyon Homes
           </p>
           <h2 className="font-display text-4xl md:text-5xl text-[var(--mc-ink)] mb-4">
-            Hyperlocal representation for one community
+            Focused on Madeira Canyon — not the whole valley
           </h2>
           <p className="text-lg text-[var(--mc-ink-muted)]">
             If you are buying or selling in Madeira Canyon, you need a realtor

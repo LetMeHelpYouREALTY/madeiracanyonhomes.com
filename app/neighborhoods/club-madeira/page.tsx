@@ -62,7 +62,7 @@ export default function ClubMadeiraPage() {
         },
         {
           title: "How we find Club Madeira homes",
-          body: "Start with the home search on this site for Club Madeira, Videiras, and nearby Madeira Canyon streets. Dr. Jan Duffy then compares price per square foot, days on market, and view corridors. Call (702) 500-1955 to get alerts that match your bed/bath and garage needs.",
+          body: "Start with the home search on this site for Club Madeira, Videiras, and nearby Madeira Canyon streets. Dr. Jan Duffy then compares price per square foot, days on market, and real views. Call (702) 500-1955 to get alerts that match your bed/bath and garage needs.",
         },
       ]}
       faqs={[

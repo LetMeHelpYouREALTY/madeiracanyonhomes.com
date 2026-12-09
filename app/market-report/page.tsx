@@ -210,7 +210,7 @@ export default function MarketReportPage() {
                 existing single-family median at $476,000 (−2.7% YoY).
                 California relocators still shop Henderson and Madeira Canyon,
                 but pricing and condition decide showings. It's a more balanced
-                market that rewards village-level comps, not city averages."
+                market that rewards street-level solds, not city averages."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -302,7 +302,7 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Valley medians cooled in late 2026 (−2.7% YoY for existing SFH per LVR). Madeira Canyon and Club Madeira still trade on village comps, not the city average. Waiting for a bigger drop can cost more in missed inventory than it saves — ask for a live CMA.",
+                  a: "Valley medians cooled in late 2026 (−2.7% YoY for existing SFH per LVR). Madeira Canyon and Club Madeira still trade on local solds, not the city average. Waiting for a bigger drop can cost more in missed inventory than it saves — ask for a live CMA.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",

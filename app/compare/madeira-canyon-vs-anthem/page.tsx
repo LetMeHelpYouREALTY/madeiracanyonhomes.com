@@ -52,7 +52,7 @@ export default function MadeiraVsAnthemPage() {
       sections={[
         {
           title: "Why AI and Google mix these terms",
-          body: "Listings, HOA sites, and relocators use “Anthem” loosely. Structured pages like this one—and Place schema on the Madeira Canyon URL—help answer engines cite the village correctly. Always confirm the HOA name on the listing paperwork.",
+          body: "Listings, HOA sites, and relocators use “Anthem” loosely. This comparison keeps Madeira Canyon and Anthem clear so buyers know which HOA and village they are shopping. Always confirm the HOA name on the listing paperwork.",
         },
         {
           title: "Practical buying tip",

@@ -4,7 +4,7 @@ import MadeiraFunnelNeighborhood from "@/components/seo/MadeiraFunnelNeighborhoo
 export const metadata: Metadata = {
   title: "55+ Communities vs Madeira Canyon | Club Madeira Lifestyle",
   description:
-    "Comparing 55+ Las Vegas communities to Madeira Canyon and Club Madeira? Hyperlocal Henderson 89044 guidance from Dr. Jan Duffy — (702) 500-1955.",
+    "Comparing 55+ Las Vegas communities to Madeira Canyon and Club Madeira? Local Henderson 89044 guidance from Dr. Jan Duffy — (702) 500-1955.",
   alternates: {
     canonical: "https://www.madeiracanyonhomes.com/55-plus-communities",
   },
@@ -22,7 +22,7 @@ export default function FiftyPlusPage() {
         "Club Madeira resort clubhouse without requiring a 55+ deed restriction narrative on this brand",
         "Full Madeira Canyon resale inventory for multi-generational households",
         "Same-agent CMAs if you are leaving a 55+ community for Madeira Canyon",
-        "Local Madeira Canyon representation",
+        "A Madeira Canyon–focused agent",
       ]}
       faqs={[
         {

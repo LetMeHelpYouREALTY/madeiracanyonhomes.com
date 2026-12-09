@@ -24,7 +24,7 @@ import { getHero } from "@/lib/hero-images";
 export const metadata: Metadata = {
   title: "New Construction Las Vegas | Buyer's Guide",
   description:
-    "Free buyer representation on new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives. Call (702) 500-1955.",
+    "Free buyer's agent help on new construction homes in Las Vegas. Dr. Jan Duffy helps you navigate builder contracts, negotiate upgrades, and secure incentives. Call (702) 500-1955.",
   keywords: [
     "Berkshire Hathaway HomeServices new construction Las Vegas",
     "new homes Las Vegas",
@@ -42,10 +42,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "Is buyer representation really free for new construction?",
+      name: "Is a buyer's agent really free for new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, 100% free to buyers. The builder pays the buyer's agent commission (typically 2-3%) as part of their marketing budget. You pay nothing extra, and you get professional representation to protect your interests.",
+        text: "Yes, 100% free to buyers. The builder pays the buyer's agent commission (typically 2-3%) as part of their marketing budget. You pay nothing extra, and you get a professional buyer's agent to protect your interests.",
       },
     },
     {
@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Why do I need an agent when buying new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Builder sales reps work for the builder, not you. A BHHS agent reviews contracts (often 50+ pages), negotiates upgrades and incentives, monitors construction quality, and ensures deadlines are met. Without representation, you're negotiating against experienced professionals alone.",
+        text: "Builder sales reps work for the builder, not you. A BHHS agent reviews contracts (often 50+ pages), negotiates upgrades and incentives, monitors construction quality, and ensures deadlines are met. Without your own agent, you're negotiating against experienced professionals alone.",
       },
     },
     {
@@ -61,7 +61,7 @@ const faqSchema = {
       name: "Do I have to register Dr. Jan Duffy as my agent on the first visit?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, most builders require your agent to accompany you or be registered on your FIRST visit. If you visit alone and sign the guest registry, you may forfeit your right to free representation. Call (702) 500-1955 to register Dr. Jan Duffy as your buyer's agent before visiting any model home.",
+        text: "Yes, most builders require your agent to accompany you or be registered on your FIRST visit. If you visit alone and sign the guest registry, you may forfeit your right to a free buyer's agent. Call (702) 500-1955 to register Dr. Jan Duffy as your buyer's agent before visiting any model home.",
       },
     },
     {
@@ -234,7 +234,7 @@ export default function NewConstructionPage() {
       <PageHero
         title={"New Construction Las Vegas"}
         subtitle={
-          "Your complete buyer's guide to new homes in Las Vegas. Free representation, expert contract review, and insider knowledge of builder incentives."
+          "Your complete buyer's guide to new homes in Las Vegas. Free buyer's agent help, expert contract review, and insider knowledge of builder incentives."
         }
         image={getHero("newConstruction")}
       />
@@ -271,7 +271,7 @@ export default function NewConstructionPage() {
                   <h3 className="font-bold text-lg mb-2">100% Free to You</h3>
                   <p className="text-blue-100">
                     Builders pay the buyer's agent commission (2-3%) as part of
-                    their marketing budget. You get professional representation
+                    their marketing budget. You get a professional buyer's agent
                     at zero cost.
                   </p>
                 </div>
@@ -549,8 +549,8 @@ export default function NewConstructionPage() {
                 managers have authority to approve upgrades and credits. As your
                 REALTOR®, I know exactly which incentives are available, which
                 upgrades add value, and which builder promises are legally
-                binding. This representation costs you nothing and can save you
-                tens of thousands."
+                binding. This buyer's agent help costs you nothing and can save
+                you tens of thousands."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -567,13 +567,13 @@ export default function NewConstructionPage() {
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2 flex items-center">
                   <HelpCircle className="h-5 w-5 text-blue-600 mr-2" />
-                  Is buyer representation really free for new construction?
+                  Is a buyer's agent really free for new construction?
                 </h3>
                 <p className="text-slate-600">
                   Yes, 100% free to buyers. The builder pays the buyer's agent
                   commission (typically 2-3%) as part of their marketing budget.
-                  You pay nothing extra, and you get professional representation
-                  to protect your interests.
+                  You pay nothing extra, and you get a professional buyer's
+                  agent to protect your interests.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -585,7 +585,7 @@ export default function NewConstructionPage() {
                   Builder sales reps work for the builder, not you. Your own
                   agent reviews contracts (often 50+ pages), negotiates upgrades
                   and incentives, monitors construction quality, and ensures
-                  deadlines are met. Without representation, you're negotiating
+                  deadlines are met. Without your own agent, you're negotiating
                   against experienced professionals alone.
                 </p>
               </div>
@@ -598,8 +598,8 @@ export default function NewConstructionPage() {
                 <p className="text-slate-600">
                   Yes, most builders require your agent to accompany you or be
                   registered on your FIRST visit. If you visit alone and sign
-                  the guest registry, you may forfeit your right to free
-                  representation. Call{" "}
+                  the guest registry, you may forfeit your right to a free
+                  buyer's agent. Call{" "}
                   <a
                     href="tel:+17025001955"
                     className="text-blue-600 font-semibold hover:underline"
@@ -690,7 +690,7 @@ export default function NewConstructionPage() {
               Call <strong>(702) 500-1955</strong> to register Dr. Jan Duffy as
               your buyer's agent
               <strong> before</strong> visiting any model home—or you may lose
-              your right to free professional representation. Current incentive
+              your right to a free professional buyer's agent. Current incentive
               information available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -46,7 +46,7 @@ const highlights = [
   {
     icon: Eye,
     title: "Valley and Strip night views",
-    body: "Elevation and view corridors drive premiums. We price view lots against same-elevation solds, not city medians.",
+    body: "Elevation and views drive premiums. We price view lots against same-elevation solds, not city medians.",
   },
   {
     icon: CheckCircle,
@@ -68,7 +68,7 @@ export default function LuxuryHomesPage() {
       <Navbar />
       <PageHero
         title="Club Madeira luxury homes"
-        subtitle="Madeira Canyon luxury focus — The Club at Madeira Canyon estates, remodeled view homes, and discreet representation by Dr. Jan Duffy."
+        subtitle="Madeira Canyon luxury focus — The Club at Madeira Canyon estates, remodeled view homes, and private guidance from Dr. Jan Duffy."
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">
