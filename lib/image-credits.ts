@@ -32,8 +32,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-1.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -44,8 +43,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-2.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -56,8 +54,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-henderson-nv-home-exterior-3.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -68,8 +65,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-area-single-family-home-nv.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -80,8 +76,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-luxury-home-dusk-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -92,8 +87,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-buy-home-interior-views.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -104,8 +98,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-sell-home-staged-kitchen.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -116,8 +109,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/club-madeira-gated-entrance-dusk.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -128,8 +120,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-realtor-consultation-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -140,8 +131,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-home-valuation-exterior-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -152,8 +142,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/club-madeira-luxury-estate-pool-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -164,8 +153,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/madeira-canyon-market-streetscape-hero.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
   {
@@ -176,8 +164,7 @@ export const imageCredits: ImageCredit[] = [
     sourceUrl:
       "https://www.madeiracanyonhomes.com/images/hero/club-madeira-clubhouse-valley-night-view.jpg",
     license: "All rights reserved (site brand asset)",
-    licenseUrl:
-      "https://www.madeiracanyonhomes.com/photo-credits#brand-license",
+    licenseUrl: "https://www.madeiracanyonhomes.com/photo-credits",
     kind: "brand",
   },
 

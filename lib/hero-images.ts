@@ -346,10 +346,27 @@ export function getHero(key: HeroImageKey): HeroImage {
 }
 
 const PHOTO_CREDITS_URL = `${SITE}/photo-credits`;
-const BRAND_LICENSE_URL = `${PHOTO_CREDITS_URL}#brand-license`;
+/** Google Image metadata requires absolute license URLs without fragments. */
+const BRAND_LICENSE_URL = PHOTO_CREDITS_URL;
 
 function isHttpUrl(value: string | undefined): value is string {
   return Boolean(value && /^https?:\/\//i.test(value));
+}
+
+/**
+ * Google Image metadata rejects license URLs with fragments (e.g. #brand-license).
+ * Keep a clean absolute document URL for schema.org `license` / `acquireLicensePage`.
+ */
+function normalizeLicenseUrl(value: string | undefined): string | undefined {
+  if (!isHttpUrl(value)) return undefined;
+  try {
+    const parsed = new URL(value);
+    parsed.hash = "";
+    parsed.search = "";
+    return parsed.toString();
+  } catch {
+    return value.replace(/[?#].*$/, "");
+  }
 }
 
 /** ImageObject JSON-LD for AEO / GEO image understanding + author credit */
@@ -367,17 +384,13 @@ export function generateImageObjectSchema(image: HeroImage) {
     ? `Photo by ${credited.author}${credited.license ? ` · ${credited.license}` : ""}`
     : "Madeira Canyon | Homes by Dr Jan Duffy";
 
-  const licenseUrl = isHttpUrl(credited.licenseUrl)
-    ? credited.licenseUrl
-    : isBrand
-      ? BRAND_LICENSE_URL
-      : undefined;
+  const licenseUrl =
+    normalizeLicenseUrl(credited.licenseUrl) ??
+    (isBrand ? BRAND_LICENSE_URL : undefined);
 
   const acquireLicensePage = isBrand
     ? BRAND_LICENSE_URL
-    : isHttpUrl(credited.sourceUrl)
-      ? credited.sourceUrl
-      : PHOTO_CREDITS_URL;
+    : normalizeLicenseUrl(credited.sourceUrl) ?? PHOTO_CREDITS_URL;
 
   const creatorEntity = isBrand
     ? {
