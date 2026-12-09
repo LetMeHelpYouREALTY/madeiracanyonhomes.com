@@ -26,7 +26,7 @@ export interface DomainConfig {
 
 const REALSCOUT_AGENT_ID = "QWdlbnQtMjI1MDUw";
 
-export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
+export const DOMAIN_CONFIGS: Record = {
   "consenzaestates.com": {
     domain: "consenzaestates.com",
     neighborhood: "Consenza Estates",
@@ -419,7 +419,8 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     domain: "samaritanpharma.com",
     neighborhood: "Las Vegas",
     tagline: "Las Vegas Real Estate",
-    description: "Las Vegas real estate services from Dr. Jan Duffy, REALTOR®.",
+    description:
+      "Las Vegas real estate services from Dr. Jan Duffy, REALTOR®.",
     heroHeadline: "Las Vegas Homes for Sale",
     heroSubheadline:
       "Expert Las Vegas real estate guidance from Dr. Jan Duffy.",

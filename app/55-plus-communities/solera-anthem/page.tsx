@@ -76,7 +76,7 @@ export default function SoleraAnthemPage() {
       <main className="pb-16">
         <div className="container mx-auto px-4">
           {/* Breadcrumb */}
-          <div className="max-w-6xl mx-auto mb-6">
+          <div className="mx-auto mb-6 max-w-6xl">
             <nav className="text-sm text-slate-500">
               <Link href="/" className="hover:text-blue-600">
                 Home
@@ -93,40 +93,40 @@ export default function SoleraAnthemPage() {
           <RealScoutListings />
 
           {/* Quick Stats */}
-          <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
+          <section className="mx-auto mb-16 max-w-5xl rounded-2xl bg-slate-900 p-8 text-white md:p-12">
+            <h2 className="mb-8 text-center text-2xl font-bold">
               Solera at Anthem at a Glance
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div className="grid grid-cols-2 gap-6 md:grid-cols-4">
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
+                <div className="mb-1 text-3xl font-bold text-teal-400">
                   $380K-$650K
                 </div>
-                <div className="text-slate-300 text-sm">Price Range</div>
+                <div className="text-sm text-slate-300">Price Range</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
+                <div className="mb-1 text-3xl font-bold text-teal-400">
                   $170-$210
                 </div>
-                <div className="text-slate-300 text-sm">Monthly HOA</div>
+                <div className="text-sm text-slate-300">Monthly HOA</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">1,200+</div>
-                <div className="text-slate-300 text-sm">Homes</div>
+                <div className="mb-1 text-3xl font-bold">1,200+</div>
+                <div className="text-sm text-slate-300">Homes</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-teal-400 mb-1">
+                <div className="mb-1 text-3xl font-bold text-teal-400">
                   55+ Only
                 </div>
-                <div className="text-slate-300 text-sm">All Residents</div>
+                <div className="text-sm text-slate-300">All Residents</div>
               </div>
             </div>
           </section>
 
           {/* About */}
-          <section className="mb-16 max-w-4xl mx-auto">
+          <section className="mx-auto mb-16 max-w-4xl">
             <div className="prose prose-lg max-w-none text-slate-700">
-              <h2 className="text-3xl font-bold text-slate-900 mb-6">
+              <h2 className="mb-6 text-3xl font-bold text-slate-900">
                 About Solera at Anthem
               </h2>
               <p>
@@ -154,32 +154,32 @@ export default function SoleraAnthemPage() {
           </section>
 
           {/* Key Differentiator */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <div className="bg-teal-50 border-l-4 border-teal-600 rounded-r-xl p-8">
+          <section className="mx-auto mb-16 max-w-5xl">
+            <div className="rounded-r-xl border-l-4 border-teal-600 bg-teal-50 p-8">
               <div className="flex items-start">
-                <Users className="h-8 w-8 text-teal-600 mr-4 flex-shrink-0 mt-1" />
+                <Users className="mr-4 mt-1 h-8 w-8 flex-shrink-0 text-teal-600" />
                 <div>
-                  <h3 className="text-xl font-bold text-slate-900 mb-4">
+                  <h3 className="mb-4 text-xl font-bold text-slate-900">
                     All Residents 55+
                   </h3>
-                  <p className="text-slate-700 mb-4">
+                  <p className="mb-4 text-slate-700">
                     Most 55+ communities allow younger spouses under the 80/20
                     HOPA rule. Solera is different—
                     <strong>every resident must be 55 or older</strong>. This
                     creates a truly age-matched community where everyone shares
                     similar life stages and interests.
                   </p>
-                  <div className="grid md:grid-cols-2 gap-4">
-                    <div className="bg-white rounded-lg p-4">
-                      <div className="font-bold text-teal-600 mb-1">
+                  <div className="grid gap-4 md:grid-cols-2">
+                    <div className="rounded-lg bg-white p-4">
+                      <div className="mb-1 font-bold text-teal-600">
                         Solera at Anthem
                       </div>
                       <div className="text-sm text-slate-600">
                         100% of residents 55+
                       </div>
                     </div>
-                    <div className="bg-white rounded-lg p-4">
-                      <div className="font-bold text-slate-500 mb-1">
+                    <div className="rounded-lg bg-white p-4">
+                      <div className="mb-1 font-bold text-slate-500">
                         Most 55+ Communities
                       </div>
                       <div className="text-sm text-slate-600">
@@ -193,47 +193,47 @@ export default function SoleraAnthemPage() {
           </section>
 
           {/* Amenities */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+          <section className="mx-auto mb-16 max-w-5xl">
+            <h2 className="mb-8 text-center text-3xl font-bold text-slate-900">
               Community Amenities
             </h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-teal-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+            <div className="grid gap-6 md:grid-cols-3">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-teal-100">
                   <Shield className="h-6 w-6 text-teal-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
+                <h3 className="mb-2 font-bold text-slate-900">
                   Guard-Gated Security
                 </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
+                <ul className="space-y-1 text-sm text-slate-600">
                   <li>• 24/7 manned gate</li>
                   <li>• Visitor verification</li>
                   <li>• Community patrol</li>
                   <li>• Peace of mind</li>
                 </ul>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-blue-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-blue-100">
                   <Dumbbell className="h-6 w-6 text-blue-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
+                <h3 className="mb-2 font-bold text-slate-900">
                   Clubhouse & Fitness
                 </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
+                <ul className="space-y-1 text-sm text-slate-600">
                   <li>• Resort-style pool</li>
                   <li>• Spa & relaxation</li>
                   <li>• Fitness center</li>
                   <li>• Meeting rooms</li>
                 </ul>
               </div>
-              <div className="bg-white border border-slate-200 rounded-xl p-6">
-                <div className="bg-green-100 w-12 h-12 rounded-full flex items-center justify-center mb-4">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-green-100">
                   <HomeIcon className="h-6 w-6 text-green-600" />
                 </div>
-                <h3 className="font-bold text-slate-900 mb-2">
+                <h3 className="mb-2 font-bold text-slate-900">
                   Tennis & Recreation
                 </h3>
-                <ul className="text-slate-600 text-sm space-y-1">
+                <ul className="space-y-1 text-sm text-slate-600">
                   <li>• Tennis courts</li>
                   <li>• Pickleball</li>
                   <li>• Bocce ball</li>
@@ -244,19 +244,19 @@ export default function SoleraAnthemPage() {
           </section>
 
           {/* Henderson Location */}
-          <section className="mb-16 bg-slate-50 rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-6 text-center">
+          <section className="mx-auto mb-16 max-w-5xl rounded-2xl bg-slate-50 p-8 md:p-12">
+            <h2 className="mb-6 text-center text-3xl font-bold text-slate-900">
               Henderson: Crime Data You Can Check
             </h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+            <div className="grid gap-6 md:grid-cols-2">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start">
-                  <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
+                  <Shield className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
+                    <h3 className="mb-2 font-bold text-slate-900">
                       Top Safety Rankings
                     </h3>
-                    <p className="text-slate-600 text-sm">
+                    <p className="text-sm text-slate-600">
                       Henderson Police publish a 90-day crime map online within
                       the cities in America. Double security: Henderson's safety
                       plus Solera's guard gate.
@@ -264,42 +264,42 @@ export default function SoleraAnthemPage() {
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start">
-                  <Mountain className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
+                  <Mountain className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
+                    <h3 className="mb-2 font-bold text-slate-900">
                       Anthem Master-Planned Community
                     </h3>
-                    <p className="text-slate-600 text-sm">
+                    <p className="text-sm text-slate-600">
                       Located within the Anthem master-planned community.
                       Beautiful mountain views and desert landscapes.
                     </p>
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start">
-                  <MapPin className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
+                  <MapPin className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
+                    <h3 className="mb-2 font-bold text-slate-900">
                       Near Sun City Anthem
                     </h3>
-                    <p className="text-slate-600 text-sm">
+                    <p className="text-sm text-slate-600">
                       Adjacent to Sun City Anthem with access to nearby golf,
                       dining, and the vibrant Anthem community.
                     </p>
                   </div>
                 </div>
               </div>
-              <div className="bg-white rounded-xl p-6 border border-slate-200">
+              <div className="rounded-xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start">
-                  <DollarSign className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
+                  <DollarSign className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
                   <div>
-                    <h3 className="font-bold text-slate-900 mb-2">
+                    <h3 className="mb-2 font-bold text-slate-900">
                       Lower HOA Than Larger Communities
                     </h3>
-                    <p className="text-slate-600 text-sm">
+                    <p className="text-sm text-slate-600">
                       $170-$210/month—less than Sun City Anthem's $180-$230
                       because you're not subsidizing massive amenity complexes.
                     </p>
@@ -310,53 +310,53 @@ export default function SoleraAnthemPage() {
           </section>
 
           {/* Why Choose Solera */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">
+          <section className="mx-auto mb-16 max-w-4xl">
+            <h2 className="mb-8 text-center text-3xl font-bold text-slate-900">
               Why Buyers Choose Solera at Anthem
             </h2>
             <div className="space-y-4">
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                <CheckCircle className="mr-3 mt-0.5 h-6 w-6 flex-shrink-0 text-green-500" />
                 <div>
                   <strong className="text-slate-900">
                     Smaller community scale with clubhouse amenities
                   </strong>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-sm text-slate-600">
                     1,200 homes vs. 7,000+—you'll actually know your neighbors
                   </p>
                 </div>
               </div>
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                <CheckCircle className="mr-3 mt-0.5 h-6 w-6 flex-shrink-0 text-green-500" />
                 <div>
                   <strong className="text-slate-900">
                     All residents 55+—no exceptions
                   </strong>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-sm text-slate-600">
                     Consistent community demographic with shared life
                     experiences
                   </p>
                 </div>
               </div>
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                <CheckCircle className="mr-3 mt-0.5 h-6 w-6 flex-shrink-0 text-green-500" />
                 <div>
                   <strong className="text-slate-900">
                     Guard-gated entry in Henderson
                   </strong>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-sm text-slate-600">
                     Double layer of security: Henderson's safety record plus
                     24/7 guard gate
                   </p>
                 </div>
               </div>
               <div className="flex items-start">
-                <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
+                <CheckCircle className="mr-3 mt-0.5 h-6 w-6 flex-shrink-0 text-green-500" />
                 <div>
                   <strong className="text-slate-900">
                     Lower HOA than mega-communities
                   </strong>
-                  <p className="text-slate-600 text-sm">
+                  <p className="text-sm text-slate-600">
                     Pay for what you use, not massive golf courses and rec
                     centers you may not need
                   </p>
@@ -366,45 +366,45 @@ export default function SoleraAnthemPage() {
           </section>
 
           {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
+          <section className="mx-auto mb-16 max-w-4xl">
+            <div className="rounded-r-xl border-l-4 border-blue-600 bg-blue-50 p-8">
+              <blockquote className="mb-4 text-lg italic text-slate-700">
                 "Solera at Anthem is perfect for buyers who find Sun City
                 overwhelming. It's smaller-scale, genuinely guard-gated, and
                 everyone is actually 55+. The community feels like a
-                neighborhood, not a small city. As a REALTOR®, I often recommend
-                Solera to buyers who prioritize community connection over
-                endless amenities."
+                neighborhood, not a small city. As a REALTOR®, I often
+                recommend Solera to buyers who prioritize community connection
+                over endless amenities."
               </blockquote>
-              <cite className="text-slate-900 font-semibold">
+              <cite className="font-semibold text-slate-900">
                 — Dr. Jan Duffy, REALTOR®
               </cite>
             </div>
           </section>
 
           {/* CTA */}
-          <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+          <section className="mx-auto max-w-4xl rounded-2xl bg-teal-600 p-8 text-center text-white md:p-12">
+            <h2 className="mb-4 text-3xl font-bold md:text-4xl">
               Experience Guard-Gated 55+ Living
             </h2>
-            <p className="text-xl text-teal-100 mb-8">
+            <p className="mb-8 text-xl text-teal-100">
               Discover why Solera at Anthem offers a smaller-scale community
               experience larger developments can't match. Tour with Dr. Jan
               Duffy.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
+            <div className="mb-6 flex flex-col justify-center gap-4 sm:flex-row">
               <a
                 href="tel:+17025001955"
-                className="inline-flex items-center justify-center bg-white text-teal-600 px-8 py-4 rounded-md font-bold text-lg hover:bg-teal-50 transition-colors"
+                className="inline-flex items-center justify-center rounded-md bg-white px-8 py-4 text-lg font-bold text-teal-600 transition-colors hover:bg-teal-50"
               >
-                <Phone className="h-5 w-5 mr-2" />
+                <Phone className="mr-2 h-5 w-5" />
                 Call (702) 500-1955
               </a>
               <a
                 href="https://calendly.com/drjanduffy/appointment"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center bg-teal-500 text-white px-8 py-4 rounded-md font-bold text-lg hover:bg-teal-400 transition-colors"
+                className="inline-flex items-center justify-center rounded-md bg-teal-500 px-8 py-4 text-lg font-bold text-white transition-colors hover:bg-teal-400"
               >
                 Schedule a Tour
               </a>
@@ -417,7 +417,7 @@ export default function SoleraAnthemPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">
+        <div className="mt-8 text-center text-sm text-slate-500">
           Last Updated: December 2026
         </div>
       </main>
