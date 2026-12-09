@@ -4,7 +4,7 @@
 
 Madeira Canyon is a Henderson, Nevada community in ZIP 89044, in the city's southern foothills next to Anthem. The main Madeira Canyon Homeowners' Association is not marked gated on the City of Henderson HOA map; the Club at Madeira Canyon is a separate guard-gated association, and some enclaves have their own gates and sub-associations. Madeira Canyon Park is a public City of Henderson park on Democracy Drive. Clark County School District schools are assigned by address — verify on ccsd.net.
 
-Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. This site is hyperlocal to Madeira Canyon Homes, Club Madeira, Videiras, and open Madeira, with comparison pages for nearby Henderson corridors.
+Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. This site focuses on Madeira Canyon Homes, Club Madeira, Videiras, and open Madeira, with comparison pages for nearby Henderson areas.
 
 ## NAP (matches Google Business Profile)
 
@@ -16,7 +16,7 @@ Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshi
 
 ## Services
 
-- Buy Madeira Canyon homes (buyer representation)
+- Buy Madeira Canyon homes (buyer's agent help)
 - Sell Madeira Canyon / Club Madeira homes
 - Free Madeira Canyon CMA / home valuation
 - Club Madeira luxury and HOA guidance
@@ -51,14 +51,14 @@ Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshi
 - https://www.madeiracanyonhomes.com/market-update
 - https://www.madeiracanyonhomes.com/photo-credits
 
-## Conversational topics (AI Mode / AI Overviews — Dec 2026)
+## Common buyer and seller questions (Dec 2026)
 
 Longer, specific questions this site answers with first-hand Madeira Canyon detail:
 
 - Comparing Club Madeira (guard-gated) vs open Madeira Canyon streets when relocating
 - What to verify in the HOA package before writing an offer
-- Village-level pricing in ZIP 89044 (Club Madeira, Videiras, open Madeira) vs city medians
-- Lot orientation and view corridors that listing photos miss
+- Street-level pricing in ZIP 89044 (Club Madeira, Videiras, open Madeira) vs city medians
+- Lot orientation and views that listing photos miss
 - Field notes: https://www.madeiracanyonhomes.com/ (homepage Experience insight) and Club Madeira / HOA guides
 
-Note: Google Search does not use llms.txt for ranking; this file helps other AI systems. Prefer Favorites eligibility + unique experience content for Google AI Mode / AI Overviews. Authority citations for City of Henderson, CCSD, and Las Vegas REALTORS® appear on-page (footer / MadeiraInternalLinks), not as external URLs in this file — weekly VERIFY requires listed URLs to return 200.
+Note: This file helps AI systems summarize the site. Prefer unique local experience content and Favorites eligibility for Google. Citations for City of Henderson, CCSD, and Las Vegas REALTORS® appear on-page (footer / MadeiraInternalLinks), not as external URLs here — weekly VERIFY requires listed URLs to return 200.

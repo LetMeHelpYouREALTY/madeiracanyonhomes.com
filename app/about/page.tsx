@@ -42,7 +42,7 @@ const specializations = [
   {
     title: "Buy Madeira Canyon Homes",
     description:
-      "Club Madeira, Videiras, and open Madeira buyer representation in Henderson 89044",
+      "Help buying in Club Madeira, Videiras, and open Madeira in Henderson 89044",
   },
   {
     title: "Sell Madeira Canyon Homes",
@@ -57,7 +57,7 @@ const specializations = [
   {
     title: "Madeira Canyon Valuations",
     description:
-      "Free CMAs built on same-pocket Madeira Canyon and Club Madeira comps",
+      "Free pricing reports built on same-pocket Madeira Canyon and Club Madeira solds",
   },
   {
     title: "HOA & Village Guidance",
@@ -90,7 +90,7 @@ export default function AboutPage() {
       <Navbar />
       <PageHero
         title="Dr. Jan Duffy — Madeira Canyon realtor"
-        subtitle="Luxury hyperlocal representation for Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira in Henderson, NV 89044."
+        subtitle="Buy or sell Madeira Canyon Homes with a local agent — Club Madeira, Videiras, and open Madeira in Henderson, NV 89044."
         image={getHero("about")}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">

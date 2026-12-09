@@ -64,7 +64,7 @@ export default function ClubMadeiraHoaGuidePage() {
         {
           question: "Who helps me interpret HOA documents?",
           answer:
-            "Your agent and, when needed, your title/escrow team and a Nevada real estate attorney. Dr. Jan Duffy flags deal-breaking clauses early. Local Madeira Canyon representation.",
+            "Your agent and, when needed, your title/escrow team and a Nevada real estate attorney. Dr. Jan Duffy flags deal-breaking clauses early. Local Madeira Canyon agent help.",
         },
       ]}
       relatedLinks={[

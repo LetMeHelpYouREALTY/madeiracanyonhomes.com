@@ -490,8 +490,8 @@ export default function FirstTimeBuyersPage() {
                 </h3>
                 <p className="text-slate-600">
                   No! Buyer's agent services are typically free to buyers—the
-                  seller pays the commission. You get full professional
-                  representation at no cost to you.
+                  seller pays the commission. You get full professional buyer's
+                  agent help at no cost to you.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

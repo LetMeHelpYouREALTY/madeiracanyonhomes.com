@@ -39,7 +39,7 @@ export default function MadeiraVsCadencePage() {
           right: "Modern plans, parks, master-plan programming",
         },
         {
-          factor: "Buyer representation tip",
+          factor: "Buyer's agent tip",
           left: "Focus CMA inside the correct village/HOA",
           right: "Register with your agent before the first builder visit",
         },
@@ -47,7 +47,7 @@ export default function MadeiraVsCadencePage() {
       sections={[
         {
           title: "When Cadence wins",
-          body: "You want a newer roof/HVAC profile, open floor plans, and builder credits that reduce cash to close. Independent representation still matters on builder lots.",
+          body: "You want a newer roof/HVAC profile, open floor plans, and builder credits that reduce cash to close. Your own buyer's agent still matters on builder lots.",
         },
         {
           title: "When Madeira Canyon wins",

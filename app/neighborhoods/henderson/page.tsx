@@ -28,7 +28,7 @@ export default function HendersonPage() {
         {
           question: "Do you sell all of Henderson?",
           answer:
-            "MadeiraCanyonHomes.com is built for Madeira Canyon and Club Madeira. For those addresses, call (702) 500-1955. Citywide searches still funnel into Madeira Canyon representation here.",
+            "MadeiraCanyonHomes.com is built for Madeira Canyon and Club Madeira. For those addresses, call (702) 500-1955. Citywide searches still lead back to Madeira Canyon help here.",
         },
       ]}
     />

@@ -56,7 +56,7 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics — Madeira Canyon hyperlocal (public summaries, Dec 2026)
+// Market Statistics — Madeira Canyon village summaries (public, Dec 2026)
 // Verify with a live CMA before quoting a specific address.
 export const marketStats = {
   lastUpdated: "December 2026",
@@ -269,7 +269,7 @@ export const services = [
   {
     name: "New Construction",
     slug: "new-construction",
-    description: "Free buyer representation for new home purchases",
+    description: "Free buyer's agent help for new home purchases",
     icon: "Building",
   },
   {
@@ -306,7 +306,7 @@ export const expertQuotes = {
   luxury: `"Luxury buyers expect discretion, market expertise, and flawless execution. In this price range, one wrong move can cost hundreds of thousands of dollars."`,
   investment: `"Las Vegas rental yields are among the best in the country right now. But you need to know which neighborhoods are appreciating and which have peaked."`,
   relocation: `"Moving to a new city is stressful enough. I handle everything from neighborhood tours to school research to contractor referrals so you can focus on your new beginning."`,
-  newConstruction: `"Builders have sales agents who work for them, not you. Having your own representation costs you nothing but can save you tens of thousands in upgrades and negotiations."`,
+  newConstruction: `"Builders have sales agents who work for them, not you. Having your own buyer's agent costs you nothing but can save you tens of thousands in upgrades and negotiations."`,
   valueProposition: `"When clients ask why they should choose me, I tell them: you get a REALTOR® licensed since 2008 · 35 years in Las Vegas, world-class marketing, and someone who puts your interests first."`,
 };
 

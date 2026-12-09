@@ -20,8 +20,8 @@ export default function Page() {
       heroKey="madeiraCanyon"
       contrast="Lake Las Vegas sits outside this site's exclusive Madeira Canyon focus. Use this page to decide whether Madeira Canyon Homes and Club Madeira in Henderson 89044 fit better — then tour with Dr. Jan Duffy."
       whyMadeira={[
-        "Exclusive Madeira Canyon and Club Madeira representation",
-        "Village-level CMAs with a Madeira Canyon specialist",
+        "Focused Madeira Canyon and Club Madeira agent help",
+        "Street-level pricing with a Madeira Canyon specialist",
         "Buyer and seller guides written only for ZIP 89044 Madeira",
         "Live listings scoped to Madeira Canyon Homes for Sale",
       ]}

@@ -215,7 +215,7 @@ export default function NeighborhoodsPage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon & nearby comparisons"
-        subtitle="Start with Madeira Canyon Homes and Club Madeira — then compare Anthem, Inspirada, Cadence, and Summerlin only as funnel guides."
+        subtitle="Start with Madeira Canyon Homes and Club Madeira — then compare Anthem, Inspirada, Cadence, and Summerlin when you need options nearby."
         image={getHero("madeiraCanyon")}
       />
       <main className="pb-16">
@@ -284,7 +284,7 @@ export default function NeighborhoodsPage() {
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Madeira Canyon is the hub. Nearby neighborhood pages exist to
                 help you decide for Madeira Canyon Homes — Club Madeira,
-                Videiras, and open Madeira — with village-level CMAs."
+                Videiras, and open Madeira — with street-level pricing."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®

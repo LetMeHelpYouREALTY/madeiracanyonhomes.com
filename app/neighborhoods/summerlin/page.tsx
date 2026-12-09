@@ -28,13 +28,13 @@ export default function SummerlinPage() {
         "Club Madeira guard-gated village with valley and Strip night views",
         "Neighborhood median near $745K with a $515K–$2M+ public band — verify with a live CMA",
         "Local office inside the Madeira Canyon community footprint",
-        "Hyperlocal HOA packets for Club Madeira vs open Madeira before you write",
+        "HOA packets for Club Madeira vs open Madeira before you write an offer",
       ]}
       faqs={[
         {
           question: "Should I buy in Summerlin or Madeira Canyon?",
           answer:
-            "Choose Summerlin for Red Rock west-valley living and Downtown Summerlin retail. Choose Madeira Canyon for Henderson 89044 elevation, Club Madeira amenities, and Anthem Highlands parks. Dr. Jan Duffy focuses representation on Madeira Canyon Homes.",
+            "Choose Summerlin for Red Rock west-valley living and Downtown Summerlin retail. Choose Madeira Canyon for Henderson 89044 elevation, Club Madeira amenities, and Anthem Highlands parks. Dr. Jan Duffy focuses on Madeira Canyon Homes.",
         },
         {
           question: "Is Madeira Canyon cheaper than Summerlin?",

@@ -11,7 +11,7 @@ import { marketStats, officeInfo } from "@/lib/site-config";
 export const metadata: Metadata = {
   title: "Madeira Canyon Real Estate Services | Buy & Sell with Dr. Jan Duffy",
   description:
-    "Hyperlocal Madeira Canyon realtor services — buyer representation, seller marketing, Club Madeira luxury, home valuations, and Henderson relocation into 89044. Call (702) 500-1955.",
+    "Madeira Canyon realtor services — buying help, seller marketing, Club Madeira luxury, home valuations, and Henderson relocation into 89044. Call (702) 500-1955.",
   keywords: [
     "Madeira Canyon realtor services",
     "buy Madeira Canyon home",
@@ -58,7 +58,7 @@ const services = [
   },
   {
     icon: Star,
-    title: "Club Madeira luxury representation",
+    title: "Club Madeira luxury homes",
     href: "/luxury-homes",
     body: "Guard-gated Club Madeira estates, view lots, and remodeled listings near the $900K–$1.3M+ public price band.",
   },

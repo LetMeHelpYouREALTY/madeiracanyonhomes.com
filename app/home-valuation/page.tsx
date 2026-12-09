@@ -34,7 +34,7 @@ const faqSchema = {
       name: "How accurate is a Madeira Canyon home valuation vs Zillow?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Online estimates often miss Club Madeira vs open Madeira premiums, view corridors, HOA dues, and remodel quality. Dr. Jan Duffy builds a CMA from same-pocket Madeira Canyon comps for a listing-ready range.",
+        text: "Online estimates often miss Club Madeira vs open Madeira premiums, views, HOA dues, and remodel quality. Dr. Jan Duffy builds a price report from same-pocket Madeira Canyon solds for a listing-ready range.",
       },
     },
     {
@@ -58,7 +58,7 @@ const faqSchema = {
 
 const factors = [
   "Village pocket (Club Madeira, Videiras, open Madeira)",
-  "Elevation and valley or Strip view corridors",
+  "Elevation and valley or Strip views",
   "Recent same-street and same-HOA sold comps",
   "Kitchen, bath, flooring, and solar upgrades",
   "Lot, pool, outdoor living, and garage count",

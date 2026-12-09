@@ -22,7 +22,7 @@ import { getHero } from "@/lib/hero-images";
 export const metadata: Metadata = {
   title: "Luxury Homes Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discrete, expert representation. Call (702) 500-1955.",
+    "Las Vegas luxury real estate from $1.2M to $10M+. Guard-gated estates, Strip penthouses, and custom homes. Dr. Jan Duffy provides discreet, expert guidance. Call (702) 500-1955.",
   keywords: [
     "luxury homes Las Vegas",
     "The Ridges Las Vegas",
@@ -55,10 +55,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Do luxury buyers need representation?",
+      name: "Do luxury buyers need their own agent?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Absolutely. Luxury transactions involve complex negotiations, privacy concerns, and significant financial exposure. One wrong move can cost hundreds of thousands. Our team provides discrete, sophisticated representation for discerning buyers.",
+        text: "Absolutely. Luxury transactions involve complex negotiations, privacy concerns, and significant financial exposure. One wrong move can cost hundreds of thousands. You want your own agent protecting your interests — discreetly.",
       },
     },
   ],

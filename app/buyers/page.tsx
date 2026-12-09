@@ -50,7 +50,7 @@ const steps = [
   },
   {
     title: "Match village to square footage and elevation",
-    body: "Club Madeira, Videiras, Vareda, and non-gated Madeira streets price differently. We filter by lot, view corridor, garage count, and HOA rules — not a valley ZIP dump.",
+    body: "Club Madeira, Videiras, Vareda, and non-gated Madeira streets price differently. We filter by lot, views, garage count, and HOA rules — not a valley-wide list dump.",
   },
   {
     title: "Tour with HOA rules in hand",
@@ -79,7 +79,7 @@ export default function BuyersPage() {
       <Navbar />
       <PageHero
         title="Buy a home in Madeira Canyon"
-        subtitle="Luxury hyperlocal buyer representation for Madeira Canyon Homes — Club Madeira, Videiras, and open Madeira in Henderson, NV 89044."
+        subtitle="Buy Madeira Canyon Homes with a local agent — Club Madeira, Videiras, and open Madeira in Henderson, NV 89044."
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">

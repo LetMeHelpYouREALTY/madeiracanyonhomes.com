@@ -56,7 +56,7 @@ export default function MarketInsightsPage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon market insights"
-        subtitle="Hyperlocal Club Madeira and open Madeira demand, pricing, and luxury inventory in Henderson NV 89044."
+        subtitle="Club Madeira and open Madeira demand, pricing, and available homes in Henderson NV 89044."
         image={getHero("market")}
       />
       <main className="pb-16">

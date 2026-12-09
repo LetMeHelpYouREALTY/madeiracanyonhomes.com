@@ -84,7 +84,7 @@ const faqCategories = [
       },
       {
         q: "Is the Club Madeira HOA site a brokerage?",
-        a: "No. HOA community sites cover covenants and amenities. Search and representation for Madeira Canyon Homes run through MadeiraCanyonHomes.com and Dr. Jan Duffy.",
+        a: "No. HOA community sites cover covenants and amenities. Home search and agent help for Madeira Canyon Homes run through MadeiraCanyonHomes.com and Dr. Jan Duffy.",
       },
     ],
   },

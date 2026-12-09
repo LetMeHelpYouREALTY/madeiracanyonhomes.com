@@ -17,8 +17,7 @@ export type ExperienceInsightProps = {
 
 /**
  * Non-commodity, first-hand Madeira Canyon insight block.
- * Aligns with Google's Dec 2026 AI Search guidance: unique expertise /
- * experience beats generic "top tips" commodity copy for AI Overviews & AI Mode.
+ * First-hand Madeira Canyon insight for clients — not generic tip lists.
  * @see https://developers.google.com/search/blog/2026/12/the-ai-search-conversation
  */
 export default function ExperienceInsight({
@@ -28,7 +27,7 @@ export default function ExperienceInsight({
   primaryHref = "/neighborhoods/club-madeira",
   primaryLabel = "Club Madeira guide",
   secondaryHref = "/home-valuation",
-  secondaryLabel = "Request a village CMA",
+  secondaryLabel = "Request a local price report",
   path = "/",
   dateModified,
   variant = "dark",
@@ -124,14 +123,14 @@ export const clubMadeiraOfferNotes: ExperienceInsightProps = {
   path: "/neighborhoods/club-madeira",
   heading: "What I check before I write an offer on Club Madeira",
   paragraphs: [
-    "On a Club Madeira tour I start with the lot orientation and view corridor — not the listing photos. Two homes with the same plan can price differently once you stand on the back patio and see whether the Strip lights clear the ridge or stop at a neighbor's second story.",
+    "On a Club Madeira tour I start with the lot orientation and the real view — not the listing photos. Two homes with the same plan can price differently once you stand on the back patio and see whether the Strip lights clear the ridge or stop at a neighbor's second story.",
     "Next I pull the HOA package early. Club Madeira and open Madeira streets do not share the same rules, dues, or rental language. I flag age, lease, and exterior rules before you spend inspection money.",
     "Pricing is village-first. I compare against the closest sold street in the same pocket of 89044 — Videiras vs Club Madeira vs non-gated Madeira — instead of a Henderson city median that washes out elevation and updates.",
   ],
   primaryHref: "/guides/club-madeira-hoa",
   primaryLabel: "Club Madeira HOA guide",
   secondaryHref: "/home-valuation",
-  secondaryLabel: "Request a village CMA",
+  secondaryLabel: "Request a local price report",
 };
 
 export const madeiraVsAnthemNotes: ExperienceInsightProps = {

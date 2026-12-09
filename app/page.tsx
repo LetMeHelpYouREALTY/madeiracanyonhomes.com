@@ -24,7 +24,7 @@ import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes for Sale | Luxury Realtor Dr. Jan Duffy",
   description:
-    "Buy or sell Madeira Canyon Homes in Henderson, NV — Club Madeira, Videiras, and open Madeira. Luxury hyperlocal representation by Dr. Jan Duffy. Call (702) 500-1955.",
+    "Buy or sell Madeira Canyon Homes in Henderson, NV — Club Madeira, Videiras, and open Madeira. Local guidance from Dr. Jan Duffy. Call (702) 500-1955.",
   alternates: {
     canonical: siteConfig.url,
   },
@@ -166,8 +166,8 @@ export default async function Home() {
               Everything you need to buy or sell a home in Madeira Canyon
             </h2>
             <p className="text-lg text-[var(--mc-ink-muted)] mb-14 max-w-2xl">
-              Village-level CMAs, Club Madeira HOA packages, Videiras comps, and
-              offer strategy — not a valley-wide generic listing pitch.
+              Street-level pricing, Club Madeira HOA packages, Videiras solds,
+              and offer strategy — not a valley-wide generic listing pitch.
             </p>
 
             <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
@@ -214,8 +214,8 @@ export default async function Home() {
                 </h3>
                 <p className="text-[var(--mc-ink-muted)] mb-5 leading-relaxed">
                   Price against your village solds — not a Henderson average.
-                  Staging for patio and view corridors, early HOA packages, and
-                  MLS marketing that reaches Madeira Canyon shoppers first.
+                  Staging for patio and views, early HOA packages, and MLS
+                  marketing that reaches Madeira Canyon shoppers first.
                 </p>
                 <Link
                   href="/sellers"
@@ -328,7 +328,7 @@ export default async function Home() {
         <WhyChooseUs />
         <ReviewsSection
           title="Madeira Canyon client reviews"
-          subtitle="Verified Google reviews for Madeira Canyon | Homes by Dr Jan Duffy — Club Madeira, Videiras, and open Madeira representation."
+          subtitle="Verified Google reviews for Madeira Canyon | Homes by Dr Jan Duffy — Club Madeira, Videiras, and open Madeira."
         />
 
         <FAQSection

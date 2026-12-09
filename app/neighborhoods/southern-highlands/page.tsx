@@ -22,8 +22,8 @@ export default function SouthernHighlandsPage() {
       whyMadeira={[
         "Club Madeira gated living with valley views",
         "Closer Anthem / St. Rose patterns for many Henderson commuters",
-        "Hyperlocal comps instead of multi-community averages",
-        "Same village-level CMA process for Madeira Canyon Homes",
+        "Local solds instead of multi-community averages",
+        "Same street-level pricing process for Madeira Canyon Homes",
       ]}
       faqs={[
         {
