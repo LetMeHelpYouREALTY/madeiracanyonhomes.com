@@ -21,6 +21,8 @@ const ALLOW_FILES = new Set([
   "lib/image-credits.ts",
   "lib/hero-images.ts",
   "lib/claude/prompt-templates.ts",
+  // Citation kit intentionally repeats exact NAP for directory partners
+  "app/resources/page.tsx",
 ]);
 
 const PATTERNS = [

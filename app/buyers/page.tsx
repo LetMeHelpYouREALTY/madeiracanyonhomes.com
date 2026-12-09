@@ -8,6 +8,7 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
 import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Buy a Home in Madeira Canyon | Luxury Buyer Agent Dr. Jan Duffy",
@@ -221,6 +222,9 @@ export default function BuyersPage() {
             <Phone className="h-5 w-5" /> Call (702) 500-1955
           </a>
         </section>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/buyers" />
+        </div>
       </main>
       <Footer />
     </>

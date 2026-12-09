@@ -18,6 +18,7 @@ import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 import ExperienceInsight, {
   type ExperienceInsightProps,
 } from "@/components/sections/ExperienceInsight";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 import {
   displayMonthYear,
   lastModifiedForPath,
@@ -269,8 +270,14 @@ export default function NeighborhoodGuide({
             </p>
           </section>
         </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks
+            pathname={pageUrl}
+            title={`More ${name} & Madeira Canyon links`}
+          />
+        </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: {lastUpdated}
+          Last Updated: {updatedLabel}
         </div>
       </main>
       <Footer />

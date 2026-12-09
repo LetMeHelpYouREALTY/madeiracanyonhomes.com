@@ -9,6 +9,7 @@ import { combineSchemas, generateWebPageSchema } from "@/lib/schema";
 import { agentInfo } from "@/lib/site-config";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Real Estate Guides | AEO Answers | Dr Jan Duffy",
@@ -115,6 +116,9 @@ export default function GuidesHubPage() {
               {agentInfo.phone}
             </a>
           </section>
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/guides" />
         </div>
       </main>
       <Footer />

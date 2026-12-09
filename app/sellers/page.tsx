@@ -7,6 +7,7 @@ import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { marketStats } from "@/lib/site-config";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Sell Your Madeira Canyon Home | Luxury Listing Agent Dr. Jan Duffy",
@@ -195,6 +196,9 @@ export default function SellersPage() {
             <Phone className="h-5 w-5" /> Call (702) 500-1955
           </a>
         </section>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/sellers" />
+        </div>
       </main>
       <Footer />
     </>

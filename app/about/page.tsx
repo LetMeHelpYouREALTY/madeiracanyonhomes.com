@@ -19,6 +19,7 @@ import { getHero } from "@/lib/hero-images";
 import { getDrJanPhotoUrl } from "@/lib/agent-photo";
 import { generatePersonSchema } from "@/lib/seo/agent-entity";
 import { GOOGLE_REVIEWS_URL } from "@/lib/maps";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "About Dr. Jan Duffy | Madeira Canyon | Homes by Dr Jan Duffy",
@@ -371,6 +372,9 @@ export default function AboutPage() {
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
           Last Updated: December 2026
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/about" />
         </div>
       </main>
 

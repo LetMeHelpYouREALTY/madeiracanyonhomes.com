@@ -61,4 +61,6 @@ Longer, specific questions this site answers with first-hand Madeira Canyon deta
 - Lot orientation and views that listing photos miss
 - Field notes: https://www.madeiracanyonhomes.com/ (homepage Experience insight) and Club Madeira / HOA guides
 
+Citation kit (exact NAP + preferred backlink URLs): https://www.madeiracanyonhomes.com/resources
+
 Note: This file helps AI systems summarize the site. Prefer unique local experience content and Favorites eligibility for Google. Citations for City of Henderson, CCSD, and Las Vegas REALTORS® appear on-page (footer / MadeiraInternalLinks), not as external URLs here — weekly VERIFY requires listed URLs to return 200.
