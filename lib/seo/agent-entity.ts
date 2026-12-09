@@ -66,9 +66,15 @@ export function generatePersonSchema() {
     },
     knowsAbout: [
       "Madeira Canyon Homes",
+      "Madeira Canyon Homes for Sale",
+      "Madeira Canyon Homes Henderson NV",
       "Club Madeira",
+      "The Club at Madeira Canyon",
+      "Club at Madeira Canyon Homes for Sale",
+      "Madeira Canyon Park",
       "Videiras Henderson",
       "Henderson NV real estate",
+      "Las Vegas valley real estate",
       "California relocation to Henderson",
     ],
   };

@@ -12,12 +12,16 @@ import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title:
-    "Madeira Canyon Homes for Sale | Club Madeira Listings | Dr. Jan Duffy",
+    "Madeira Canyon Homes for Sale | Club at Madeira Canyon Listings | Dr. Jan Duffy",
   description:
-    "Search Madeira Canyon Homes for sale — Club Madeira, Videiras, and open Madeira in Henderson NV 89044. Live MLS via RealScout. Call (702) 500-1955.",
+    "Search Madeira Canyon Homes for sale and Club at Madeira Canyon (Club Madeira) listings in Henderson NV 89044. Live MLS via RealScout. Call (702) 500-1955.",
   keywords: [
     "Madeira Canyon Homes for Sale",
+    "Madeira Canyon Homes Henderson NV",
+    "Club at Madeira Canyon Homes for Sale",
+    "Club at Madeira Canyon for sale",
     "Club Madeira homes for sale",
+    "Club Madeira Homes Henderson NV",
     "Madeira Canyon listings",
     "Henderson 89044 homes for sale",
   ],
@@ -28,14 +32,20 @@ const listingsSchema = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   name: "Madeira Canyon Homes for Sale",
+  alternateName: [
+    "Club at Madeira Canyon Homes for Sale",
+    "Club Madeira Homes Henderson NV",
+    "Madeira Canyon Homes Henderson NV",
+  ],
   description:
-    "Current Madeira Canyon and Club Madeira homes for sale in Henderson, NV",
+    "Current Madeira Canyon and The Club at Madeira Canyon (Club Madeira) homes for sale in Henderson, NV",
   provider: {
     "@type": "RealEstateAgent",
     name: "Madeira Canyon | Homes by Dr Jan Duffy",
     telephone: "+17025001955",
   },
-  areaServed: "Madeira Canyon, Club Madeira, Henderson NV 89044",
+  areaServed:
+    "Madeira Canyon, Club Madeira, The Club at Madeira Canyon, Henderson NV 89044",
 };
 
 export default function ListingsPage() {
@@ -51,7 +61,7 @@ export default function ListingsPage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon Homes for Sale"
-        subtitle={`Live Club Madeira and open Madeira listings — neighborhood median near ${mc.medianPriceFormatted}. Filter by bed, bath, and village.`}
+        subtitle={`Live Madeira Canyon and Club at Madeira Canyon (Club Madeira) listings in Henderson NV — neighborhood median near ${mc.medianPriceFormatted}. Filter by bed, bath, and village.`}
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">

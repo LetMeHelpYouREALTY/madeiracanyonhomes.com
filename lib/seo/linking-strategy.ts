@@ -40,7 +40,7 @@ export const madeiraHubs: SpokeLink[] = [
   {
     href: "/neighborhoods/club-madeira",
     label: "Club Madeira",
-    anchor: "Club Madeira guard-gated homes",
+    anchor: "Club at Madeira Canyon homes for sale",
   },
   {
     href: "/listings",

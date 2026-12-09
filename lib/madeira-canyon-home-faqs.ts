@@ -12,9 +12,20 @@ export const madeiraCanyonHomeFaqs: FAQ[] = [
       "Parts of it are. The City of Henderson's HOA map does not mark the main Madeira Canyon Homeowners' Association as gated. The Club at Madeira Canyon is a separate guard-gated association, and enclaves such as Vareda and Videiras have their own gates and sub-associations. Confirm the associations for each address.",
   },
   {
+    question:
+      "Are Club Madeira and The Club at Madeira Canyon the same place for homes for sale?",
+    answer:
+      "Yes. Search engines show both “Club at Madeira Canyon homes for sale” and “Club Madeira homes Henderson NV.” Same guard-gated village inside Madeira Canyon — use this site’s listings search or call (702) 500-1955.",
+  },
+  {
     question: "What park is in Madeira Canyon?",
     answer:
-      "Madeira Canyon Park, a public City of Henderson park on Democracy Drive.",
+      "Madeira Canyon Park, a public City of Henderson park on Democracy Drive with lighted fields, tennis, a splash pad, and playgrounds.",
+  },
+  {
+    question: "Is Madeira Canyon in Las Vegas or Henderson, Nevada?",
+    answer:
+      "Madeira Canyon is in Henderson, Nevada (ZIP 89044), in the southern Las Vegas valley. Buyers often search both “Madeira Canyon Henderson NV” and “Madeira Canyon Las Vegas.”",
   },
   {
     question: "Which schools serve Madeira Canyon?",

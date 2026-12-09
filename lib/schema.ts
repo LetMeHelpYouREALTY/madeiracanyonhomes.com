@@ -40,6 +40,8 @@ export interface NeighborhoodData {
   latitude?: number;
   longitude?: number;
   containedIn?: string;
+  /** Search aliases (e.g. "The Club at Madeira Canyon") */
+  alternateName?: string[];
 }
 
 export interface CommunityAmenity {
@@ -94,8 +96,11 @@ export function generateRealEstateAgentSchema() {
       "Madeira Canyon | Homes by Dr Jan Duffy",
       "MadeiraCanyonHomes.com",
       "Madeira Canyon Homes",
+      "Madeira Canyon Homes for Sale",
+      "Madeira Canyon Homes Henderson NV",
       "Club Madeira Homes Henderson",
-      "Madeira Canyon Homes",
+      "Club at Madeira Canyon Homes for Sale",
+      "The Club at Madeira Canyon",
       "BHHS Nevada Properties",
       "Berkshire Hathaway HomeServices",
     ],
@@ -349,19 +354,24 @@ export function generateReviewSchema(_reviews: ReviewItem[]): never {
  * Generate Place schema for neighborhoods
  */
 export function generateNeighborhoodSchema(neighborhood: NeighborhoodData) {
+  const city = neighborhood.containedIn || "Henderson";
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Place",
     "@id": `${BASE_URL}/neighborhoods/${neighborhood.slug}#place`,
-    name: `${neighborhood.name}, Las Vegas`,
+    name: `${neighborhood.name}, ${city}`,
     description: neighborhood.description,
     address: {
       "@type": "PostalAddress",
-      addressLocality: neighborhood.containedIn || "Las Vegas",
+      addressLocality: city,
       addressRegion: "NV",
       addressCountry: "US",
     },
   };
+
+  if (neighborhood.alternateName?.length) {
+    schema.alternateName = neighborhood.alternateName;
+  }
 
   if (neighborhood.latitude && neighborhood.longitude) {
     schema.geo = {
