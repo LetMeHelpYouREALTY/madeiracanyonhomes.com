@@ -418,7 +418,7 @@ export default function SoleraAnthemPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 
