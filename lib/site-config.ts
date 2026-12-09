@@ -77,26 +77,30 @@ export const marketStats = {
     priceBand: "$900K–$1.3M+",
     note: "The Club at Madeira Canyon — Q2 2026 public market summaries.",
   },
+  // Valley figures: Las Vegas REALTORS® (LVR) Nov 2026 existing single-family
+  // median — Fox5 / Review-Journal reporting 2026-12-08. Verify before quoting.
   lasVegas: {
-    medianPrice: 450000,
-    medianPriceFormatted: "$450,000",
-    yearOverYearChange: "+4.2%",
-    daysOnMarket: 28,
+    medianPrice: 476000,
+    medianPriceFormatted: "$476,000",
+    yearOverYearChange: "-2.7%",
+    daysOnMarket: 35,
     activeListings: 4850,
-    closedSales: 2340,
-    inventoryMonths: 2.1,
+    closedSales: 1299,
+    inventoryMonths: 5.3,
+    sourceNote: "LVR MLS existing single-family median, Nov 2026",
   },
   henderson: {
-    medianPrice: 520000,
-    medianPriceFormatted: "$520,000",
-    yearOverYearChange: "+1%",
-    daysOnMarket: 51,
+    medianPrice: 489990,
+    medianPriceFormatted: "$490,000",
+    yearOverYearChange: "-3.0%",
+    daysOnMarket: 35,
     activeListings: 1922,
+    sourceNote: "Henderson city closed median summaries, Nov 2026",
   },
   summerlin: {
     medianPrice: 625000,
     medianPriceFormatted: "$625,000",
-    yearOverYearChange: "+6.8%",
+    yearOverYearChange: "verify with CMA",
     daysOnMarket: 22,
     luxuryMedian: 1200000,
     luxuryMedianFormatted: "$1.2M",
@@ -148,10 +152,10 @@ export const neighborhoods = [
     slug: "henderson",
     description:
       "Nevada's second-largest city with master-planned neighborhoods",
-    medianPrice: "$485,000",
+    medianPrice: "$490,000",
     highlights: [
-      "Public crime maps",
-      "Nearby public schools",
+      "Anthem Highlands corridor",
+      "Named CCSD schools by address",
       "Lake Las Vegas",
       "Green Valley",
     ],
@@ -159,7 +163,8 @@ export const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    description: "Established Henderson community with mature landscaping",
+    description:
+      "Central Henderson master-plan area with mature landscaping and retail corridors",
     medianPrice: "$520,000",
     highlights: ["Golf courses", "Walking trails", "Shopping", "Parks"],
   },
@@ -169,10 +174,10 @@ export const neighborhoods = [
     description: "Ultra-luxury guard-gated community in Summerlin",
     medianPrice: "$2.5M",
     highlights: [
-      "Celebrity homes",
       "Custom estates",
       "Bear's Best Golf",
       "Strip views",
+      "Guard-gated access",
     ],
   },
   {

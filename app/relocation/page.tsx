@@ -68,7 +68,7 @@ const popularRelocationAreas = [
   },
   {
     name: "Green Valley",
-    best: "Established families",
+    best: "Long-term homeowners, relocators",
     highlights:
       "Mature landscaping, championship golf, shopping and dining, Henderson location",
     from: "$480K",
@@ -517,7 +517,7 @@ export default function RelocationPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 

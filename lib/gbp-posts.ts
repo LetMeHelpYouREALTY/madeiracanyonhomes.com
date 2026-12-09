@@ -18,29 +18,29 @@ export interface GBPPost {
 // Template posts - Rotate these weekly
 export const gbpPostTemplates: GBPPost[] = [
   {
-    id: "market-update-jan-2026",
+    id: "market-update-nov-2026",
     type: "update",
-    title: "Las Vegas Real Estate Market Update - January 2026",
-    content: `The Las Vegas housing market remains strong heading into 2026! Here's what buyers and sellers need to know:
+    title: "Las Vegas Real Estate Market Update - November 2026",
+    content: `Southern Nevada cooled further in November 2026 (Las Vegas REALTORS® MLS):
 
-📊 Median home price: $450,000 (+4.2% YoY)
-🏠 Active listings: 4,850 homes
-⏱️ Average days on market: 28 days
-📈 Inventory: 2.1 months (seller's market)
+📊 Existing single-family median: $476,000 (−2.7% YoY)
+🏠 Sales volume down vs. a year ago
+⏱️ Pricing and days-on-market vary sharply by village
+📈 Months of supply nearer balanced than the 2021–2022 frenzy
 
-Whether you're buying your first home in Henderson, selling in Summerlin, or looking at 55+ communities like Sun City, now is a great time to make your move.
+Madeira Canyon and Club Madeira still need village-level comps — city medians alone misprice 89044.
 
-Call Dr. Jan Duffy at (702) 500-1955 for a free market analysis of your home or neighborhood.`,
+Call Dr. Jan Duffy at (702) 500-1955 for a free CMA of your Madeira Canyon address.`,
     cta: {
       text: "Get Free Market Analysis",
       url: "https://www.madeiracanyonhomes.com/home-valuation",
     },
-    publishDate: "2026-01-20",
+    publishDate: "2026-12-08",
     keywords: [
       "Las Vegas real estate",
       "Henderson homes",
-      "Summerlin",
-      "55+ communities",
+      "Madeira Canyon",
+      "Club Madeira",
       "market update",
     ],
   },
@@ -142,10 +142,10 @@ Call (702) 500-1955 to start your homeownership journey.`,
 4️⃣ Address minor repairs before listing
 5️⃣ Work with an agent who knows your neighborhood
 
-Current seller stats:
-📈 +4.2% appreciation YoY
-⏱️ 28 days average time to sell
-💰 98.5% list-to-sale ratio
+Current seller context (valley-wide Nov 2026):
+📉 Existing SFH median −2.7% YoY (LVR)
+⏱️ Days on market vary by village — Madeira needs pocket comps
+💰 Correct pricing still drives showings in 89044
 
 Get a free home valuation from Dr. Jan Duffy: (702) 500-1955`,
     cta: {

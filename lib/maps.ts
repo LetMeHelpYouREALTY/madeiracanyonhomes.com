@@ -57,6 +57,7 @@ export function getGoogleMapsDirectionsUrl(): string {
   )}`;
 }
 
-/** Placeholder-friendly reviews URL used elsewhere on the site */
-export const GOOGLE_REVIEWS_URL =
-  "https://search.google.com/local/writereview?placeid=ChIJ7XLw8ta5yIARjTZPjgHJWVQ";
+/** Google Business Profile place — view reviews (not write-review). */
+export const GOOGLE_PLACE_ID = "ChIJ7XLw8ta5yIARjTZPjgHJWVQ";
+
+export const GOOGLE_REVIEWS_URL = `https://www.google.com/maps/place/?q=place_id:${GOOGLE_PLACE_ID}`;

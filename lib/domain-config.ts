@@ -35,7 +35,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Find your dream home in Consenza Estates, Las Vegas. Expert guidance from Dr. Jan Duffy.",
     heroHeadline: "Consenza Estates Homes for Sale",
     heroSubheadline:
-      "Exclusive properties in one of Las Vegas' most sought-after communities.",
+      "Properties in one of Las Vegas' high-demand master-planned communities.",
     keywords: [
       "Consenza Estates homes",
       "Las Vegas luxury real estate",
@@ -318,8 +318,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     description:
       "MacDonald Highlands luxury homes for sale in Henderson, Nevada. Expert guidance from Dr. Jan Duffy.",
     heroHeadline: "MacDonald Highlands Homes for Sale",
-    heroSubheadline:
-      "Henderson's most prestigious guard-gated luxury community.",
+    heroSubheadline: "Henderson's high-end guard-gated luxury community.",
     keywords: [
       "MacDonald Highlands homes",
       "Henderson luxury real estate",
@@ -601,7 +600,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     ctaBadge: "Luxury Specialist",
     ctaHeadline: "Private Tours of The Ridges",
     ctaSubheadline:
-      "Exclusive access to The Ridges listings — some never publicly listed. Call for details.",
+      "Off-market and pocket listings in The Ridges — some never publicly listed. Call for details.",
   },
   "trilogysunstonehomes.com": {
     domain: "trilogysunstonehomes.com",
@@ -777,8 +776,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     description:
       "Emerson Estates homes for sale in Las Vegas. Expert real estate guidance from Dr. Jan Duffy.",
     heroHeadline: "Emerson Estates Homes for Sale",
-    heroSubheadline:
-      "Beautiful homes in the sought-after Emerson Estates community.",
+    heroSubheadline: "Beautiful homes in the Emerson Estates community.",
     keywords: [
       "Emerson Estates homes",
       "Emerson Estates Las Vegas",
@@ -956,7 +954,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     ctaBadge: "Mayfield Estates Specialist",
     ctaHeadline: "Find Your Mayfield Estates Home",
     ctaSubheadline:
-      "Exclusive properties, private showings — call 702-500-1955 for access.",
+      "Private showings available — call 702-500-1955 for access.",
   },
   "mesaskyeview.com": {
     domain: "mesaskyeview.com",
@@ -1151,7 +1149,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Tournament Hills homes for sale in Summerlin Las Vegas. Expert guidance from Dr. Jan Duffy.",
     heroHeadline: "Tournament Hills Homes for Sale",
     heroSubheadline:
-      "Summerlin golf-front community with TPC Las Vegas — prestigious living at its finest.",
+      "Summerlin golf-front community with TPC Las Vegas — golf-course living at its finest.",
     keywords: [
       "Tournament Hills Summerlin",
       "Tournament Hills homes",
@@ -1277,7 +1275,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
       "Luxury Madeira Canyon Homes for sale and sold — Club Madeira, Videiras, and open Madeira. Buy or sell with Dr. Jan Duffy, REALTOR®. Suite A, 2721 Bonaparte Ln, Henderson, NV 89044. Call (702) 500-1955.",
     heroHeadline: "Madeira Canyon Homes",
     heroSubheadline:
-      "Exclusive buy-and-sell representation for Madeira Canyon and Club Madeira — village-level pricing, HOA clarity, and showings that start inside the community.",
+      "Buy-and-sell representation focused only on Madeira Canyon and Club Madeira — village-level pricing, HOA clarity, and showings that start inside the community.",
     keywords: [
       "Madeira Canyon Homes",
       "Madeira Canyon Homes for Sale",

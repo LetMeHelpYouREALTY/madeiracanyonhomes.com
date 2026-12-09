@@ -112,7 +112,7 @@ export default function SunCityAnthemPage() {
       <PageHero
         title={"Sun City Anthem"}
         subtitle={
-          "7,100+ homes. Mountain views. Henderson safety. Championship golf."
+          "7,100+ homes. Mountain views. Championship golf. Henderson 55+ living."
         }
         image={getHero("golf")}
       />
@@ -189,8 +189,8 @@ export default function SunCityAnthemPage() {
                 world-class golf experiences.
               </p>
               <p>
-                Dr. Jan Duffy knows Sun City Anthem intimately and helps buyers
-                understand the community's various phases, elevation
+                Dr. Jan Duffy knows Sun City Anthem street by street and helps
+                buyers understand the community's various phases, elevation
                 differences, and which neighborhoods offer the best mountain or
                 Strip views.
               </p>
@@ -380,7 +380,7 @@ export default function SunCityAnthemPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 

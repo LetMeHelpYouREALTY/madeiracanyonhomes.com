@@ -114,9 +114,9 @@ export const authorityCitations = [
     note: "Attendance zones by address — verify before buying",
   },
   {
-    href: "https://www.glvar.org/",
-    label: "Greater Las Vegas Association of REALTORS®",
-    note: "MLS / REALTOR® standards for Southern Nevada",
+    href: "https://lasvegasrealtor.com/",
+    label: "Las Vegas REALTORS® (formerly GLVAR)",
+    note: "Local REALTOR® association / MLS standards for Southern Nevada",
   },
 ] as const;
 

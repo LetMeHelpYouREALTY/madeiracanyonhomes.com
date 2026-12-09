@@ -27,7 +27,7 @@ const neighborhoods = [
     name: "Madeira Canyon",
     slug: "madeira-canyon",
     medianPrice: "$745,000",
-    priceChange: "+8%",
+    priceChange: "verify CMA",
     description:
       "Primary focus: elevated Anthem Highlands living, Madeira Canyon Park, Club Madeira & Videiras",
     highlights: ["Club Madeira", "Trails", "Strip Views", "ZIP 89044"],
@@ -61,17 +61,17 @@ const neighborhoods = [
     name: "Summerlin",
     slug: "summerlin",
     medianPrice: "$625,000",
-    priceChange: "+6.8%",
+    priceChange: "verify CMA",
     description:
-      "Premier master-planned community with parks, trails, and established amenities",
+      "Master-planned community with parks, trails, and long-standing amenities",
     highlights: ["150+ Parks", "Red Rock Views", "Downtown Summerlin", "Golf"],
     bestFor: "Professionals, outdoor enthusiasts",
   },
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    medianPrice: "$490,000",
+    priceChange: "-3.0%",
     description:
       "Nevada's second-largest city with Green Valley, Inspirada, Lake Las Vegas, and Madeira Canyon",
     highlights: ["Green Valley", "Inspirada", "Lake Las Vegas", "Cadence"],
@@ -81,37 +81,37 @@ const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    priceChange: "verify CMA",
     description:
-      "Established Henderson community with mature landscaping and excellent amenities",
+      "Central Henderson master-plan area with mature landscaping and retail corridors",
     highlights: [
       "Golf Courses",
       "Walking Trails",
       "The District",
       "Mature Trees",
     ],
-    bestFor: "Established families, golfers, professionals",
+    bestFor: "Golfers, professionals, relocators",
   },
   {
     name: "The Ridges",
     slug: "the-ridges",
     medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
+    priceChange: "verify CMA",
     description:
-      "Ultra-luxury guard-gated community with custom estates and celebrity residents",
+      "Ultra-luxury guard-gated community with custom estates and Strip-view lots",
     highlights: [
       "Guard-Gated",
       "Custom Estates",
       "Bear's Best Golf",
       "Strip Views",
     ],
-    bestFor: "Luxury buyers, celebrities, executives",
+    bestFor: "Luxury buyers, executives",
   },
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
     medianPrice: "$750,000",
-    priceChange: "+7.2%",
+    priceChange: "verify CMA",
     description:
       "Master-planned luxury community with championship golf and mountain views",
     highlights: [
@@ -120,13 +120,13 @@ const neighborhoods = [
       "Mountain Views",
       "Luxury Amenities",
     ],
-    bestFor: "Golfers, luxury buyers, families",
+    bestFor: "Golfers, luxury buyers, relocators",
   },
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
     medianPrice: "$385,000",
-    priceChange: "+3.2%",
+    priceChange: "verify CMA",
     description:
       "Rapidly growing area with affordable new construction communities",
     highlights: [
@@ -141,7 +141,7 @@ const neighborhoods = [
     name: "Skye Canyon",
     slug: "skye-canyon",
     medianPrice: "$550,000",
-    priceChange: "+5.5%",
+    priceChange: "verify CMA",
     description:
       "Newer master-planned community in northwest Las Vegas with mountain views",
     highlights: ["New Homes", "Mountain Views", "Skye Center", "Parks"],
@@ -151,7 +151,7 @@ const neighborhoods = [
     name: "Centennial Hills",
     slug: "centennial-hills",
     medianPrice: "$495,000",
-    priceChange: "+4.8%",
+    priceChange: "verify CMA",
     description:
       "Northwest Las Vegas community with mountain proximity and retail centers",
     highlights: ["Mountain Access", "Parks", "Shopping", "Trail Access"],
@@ -161,7 +161,7 @@ const neighborhoods = [
     name: "Inspirada",
     slug: "inspirada",
     medianPrice: "$525,000",
-    priceChange: "+5.0%",
+    priceChange: "verify CMA",
     description:
       "Henderson master-planned community with resort-style living and modern homes",
     highlights: [
@@ -176,7 +176,7 @@ const neighborhoods = [
     name: "Mountains Edge",
     slug: "mountains-edge",
     medianPrice: "$475,000",
-    priceChange: "+4.5%",
+    priceChange: "verify CMA",
     description:
       "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Value Options"],
@@ -244,8 +244,19 @@ export default function NeighborhoodsPage() {
                       <div className="font-bold text-slate-900">
                         {neighborhood.medianPrice}
                       </div>
-                      <div className="text-sm text-green-600">
-                        {neighborhood.priceChange} YoY
+                      <div
+                        className={`text-sm ${
+                          neighborhood.priceChange.startsWith("-") ||
+                          neighborhood.priceChange.startsWith("−")
+                            ? "text-red-600"
+                            : neighborhood.priceChange.includes("%")
+                              ? "text-green-600"
+                              : "text-slate-500"
+                        }`}
+                      >
+                        {neighborhood.priceChange.includes("%")
+                          ? `${neighborhood.priceChange} YoY`
+                          : neighborhood.priceChange}
                       </div>
                     </div>
                   </div>
@@ -335,7 +346,7 @@ export default function NeighborhoodsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 

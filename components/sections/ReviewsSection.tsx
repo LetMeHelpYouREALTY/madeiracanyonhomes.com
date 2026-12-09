@@ -1,7 +1,6 @@
 "use client";
 
-import { Star, Quote } from "lucide-react";
-import { agentStats } from "@/lib/site-config";
+import { Star } from "lucide-react";
 import { GOOGLE_REVIEWS_URL } from "@/lib/maps";
 
 export interface Review {
@@ -13,39 +12,11 @@ export interface Review {
   date?: string;
 }
 
-export const defaultReviews: Review[] = [
-  {
-    id: 1,
-    name: "Tom Sanders",
-    location: "Madeira Canyon, Henderson",
-    rating: 5,
-    text: "Dr. Duffy walked us street by street through Madeira Canyon and Club Madeira until the square footage, elevation, and HOA rules lined up. Closing felt calm.",
-    date: "2025-11-15",
-  },
-  {
-    id: 2,
-    name: "Vitor Palmer",
-    location: "Club Madeira, Henderson",
-    rating: 5,
-    text: "We listed inside The Club. Village comps, patio photos, and early HOA docs mattered more than a generic Henderson pitch — and we got the net we needed.",
-    date: "2025-10-22",
-  },
-  {
-    id: 3,
-    name: "Emily Rodriguez",
-    location: "Videiras, Henderson",
-    rating: 5,
-    text: "First-time buyers in Videiras. Dr. Duffy explained gate rules and price-per-foot in plain English before we wrote. Exactly the Madeira Canyon specialist we wanted.",
-    date: "2025-09-08",
-  },
-];
-
-export const aggregateRating = {
-  ratingValue: agentStats.averageRating,
-  reviewCount: agentStats.reviewCount,
-  bestRating: 5,
-  worstRating: 1,
-};
+/**
+ * No default named quotes — fabricated testimonials are a compliance risk.
+ * Pass verified reviews only when Marketing-Use approved (GBP Reviews tracker).
+ */
+export const defaultReviews: Review[] = [];
 
 interface ReviewsSectionProps {
   reviews?: Review[];
@@ -57,11 +28,13 @@ interface ReviewsSectionProps {
 
 export default function ReviewsSection({
   reviews = defaultReviews,
-  title = "What Madeira Canyon clients say",
-  subtitle = "Buyers and sellers who worked Club Madeira, Videiras, and open Madeira with Dr. Jan Duffy",
+  title = "Client reviews",
+  subtitle = "Read verified Google reviews for Madeira Canyon | Homes by Dr Jan Duffy — then call (702) 500-1955 to tour Club Madeira, Videiras, or open Madeira.",
   googleReviewsUrl = GOOGLE_REVIEWS_URL,
   className = "",
 }: ReviewsSectionProps) {
+  const hasVerifiedReviews = reviews.length > 0;
+
   return (
     <section className={`py-20 md:py-28 bg-white ${className}`}>
       <div className="container mx-auto px-4">
@@ -70,26 +43,6 @@ export default function ReviewsSection({
             {title}
           </h2>
           <p className="text-lg text-[var(--mc-ink-muted)]">{subtitle}</p>
-          <div className="flex items-center justify-center gap-2 mt-5">
-            <div className="flex">
-              {[...Array(5)].map((_, i) => (
-                <Star
-                  key={i}
-                  className={`h-5 w-5 ${
-                    i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
-                      : "text-slate-300"
-                  }`}
-                />
-              ))}
-            </div>
-            <span className="text-lg font-semibold text-[var(--mc-ink)]">
-              {aggregateRating.ratingValue.toFixed(1)}
-            </span>
-            <span className="text-[var(--mc-ink-muted)] text-sm">
-              ({aggregateRating.reviewCount} Realtor.com reviews)
-            </span>
-          </div>
         </div>
 
         {/*
@@ -98,70 +51,95 @@ export default function ReviewsSection({
           ratings, and orphan Review nodes caused "multiple aggregate ratings"
           when combined with prior sitewide AggregateRating markup.
         */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          {reviews.map((review) => (
-            <div
-              key={review.id}
-              className="border border-[var(--mc-stone)]/30 bg-[var(--mc-paper)]/40 p-6"
-            >
-              <div className="flex items-center mb-4 gap-3">
-                <div
-                  className="h-12 w-12 rounded-sm bg-[var(--mc-ink)] text-[var(--mc-champagne)] flex items-center justify-center font-display text-lg"
-                  aria-hidden="true"
-                >
-                  {review.name
-                    .split(" ")
-                    .map((n) => n[0])
-                    .join("")
-                    .slice(0, 2)}
-                </div>
-                <div>
-                  <h3 className="font-semibold text-[var(--mc-ink)]">
-                    {review.name}
-                  </h3>
-                  <p className="text-sm text-[var(--mc-ink-muted)]">
-                    {review.location}
-                  </p>
-                </div>
-              </div>
-
+        {hasVerifiedReviews ? (
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            {reviews.map((review) => (
               <div
-                className="flex items-center mb-4"
-                aria-label={`${review.rating} out of 5 stars`}
+                key={review.id}
+                className="border border-[var(--mc-stone)]/30 bg-[var(--mc-paper)]/40 p-6"
               >
-                {[...Array(5)].map((_, i) => (
-                  <Star
-                    key={i}
-                    className={`h-4 w-4 ${
-                      i < review.rating
-                        ? "text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
-                        : "text-slate-300"
-                    }`}
-                  />
-                ))}
-              </div>
+                <div className="flex items-center mb-4 gap-3">
+                  <div
+                    className="h-12 w-12 rounded-sm bg-[var(--mc-ink)] text-[var(--mc-champagne)] flex items-center justify-center font-display text-lg"
+                    aria-hidden="true"
+                  >
+                    {review.name
+                      .split(" ")
+                      .map((n) => n[0])
+                      .join("")
+                      .slice(0, 2)}
+                  </div>
+                  <div>
+                    <h3 className="font-semibold text-[var(--mc-ink)]">
+                      {review.name}
+                    </h3>
+                    <p className="text-sm text-[var(--mc-ink-muted)]">
+                      {review.location}
+                    </p>
+                  </div>
+                </div>
 
-              <div className="relative">
-                <Quote className="absolute -top-1 -left-1 h-6 w-6 text-[var(--mc-copper-text)]/30" />
-                <p className="text-[var(--mc-ink-muted)] relative z-10 pl-4 text-sm leading-relaxed">
+                <div
+                  className="flex items-center mb-4"
+                  aria-label={`${review.rating} out of 5 stars`}
+                >
+                  {[...Array(5)].map((_, i) => (
+                    <Star
+                      key={i}
+                      className={`h-4 w-4 ${
+                        i < review.rating
+                          ? "text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
+                          : "text-slate-300"
+                      }`}
+                    />
+                  ))}
+                </div>
+
+                <p className="text-[var(--mc-ink-muted)] text-sm leading-relaxed">
                   {review.text}
                 </p>
               </div>
+            ))}
+          </div>
+        ) : (
+          <div className="max-w-xl mx-auto text-center border border-[var(--mc-stone)]/30 bg-[var(--mc-paper)]/40 px-8 py-10">
+            <div className="flex justify-center mb-4" aria-hidden="true">
+              {[...Array(5)].map((_, i) => (
+                <Star
+                  key={i}
+                  className="h-6 w-6 text-[var(--mc-copper-text)] fill-[var(--mc-copper)]"
+                />
+              ))}
             </div>
-          ))}
-        </div>
+            <p className="text-[var(--mc-ink-muted)] mb-6">
+              We publish only Marketing-Use–approved client feedback. Open our
+              Google Business Profile for the current review set.
+            </p>
+            <a
+              href={googleReviewsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-[var(--mc-ink)] text-[var(--mc-champagne)] px-6 py-3 font-semibold no-underline hover:bg-[var(--mc-copper)] hover:text-[var(--mc-ink)] transition-colors"
+            >
+              View Google Reviews
+              <Star className="h-4 w-4 fill-current" aria-hidden="true" />
+            </a>
+          </div>
+        )}
 
-        <div className="text-center mt-12">
-          <a
-            href={googleReviewsUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-[var(--mc-copper-text)] hover:text-[var(--mc-ink)] font-semibold no-underline"
-          >
-            Read more reviews on Google
-            <Star className="h-4 w-4 fill-[var(--mc-copper)] text-[var(--mc-copper-text)]" />
-          </a>
-        </div>
+        {hasVerifiedReviews && (
+          <div className="text-center mt-12">
+            <a
+              href={googleReviewsUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-[var(--mc-copper-text)] hover:text-[var(--mc-ink)] font-semibold no-underline"
+            >
+              Read more reviews on Google
+              <Star className="h-4 w-4 fill-[var(--mc-copper)] text-[var(--mc-copper-text)]" />
+            </a>
+          </div>
+        )}
       </div>
     </section>
   );

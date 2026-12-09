@@ -68,7 +68,7 @@ export default function LuxuryHomesPage() {
       <Navbar />
       <PageHero
         title="Club Madeira luxury homes"
-        subtitle="Exclusive Madeira Canyon luxury — The Club at Madeira Canyon estates, remodeled view homes, and discreet representation by Dr. Jan Duffy."
+        subtitle="Madeira Canyon luxury focus — The Club at Madeira Canyon estates, remodeled view homes, and discreet representation by Dr. Jan Duffy."
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">

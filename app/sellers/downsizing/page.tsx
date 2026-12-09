@@ -333,7 +333,7 @@ export default function DownsizingPage() {
                       name: "Solera at Anthem",
                       price: "$375K-$550K",
                       hoa: "$140-$180",
-                      amenity: "Smaller, intimate",
+                      amenity: "Smaller footprint",
                     },
                   ].map((community, index) => (
                     <tr
@@ -597,7 +597,7 @@ export default function DownsizingPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 

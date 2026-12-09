@@ -133,7 +133,7 @@ export default function HeritageAtStonebridgePage() {
                 <strong>Heritage at Stonebridge</strong> offers what larger 55+
                 communities can't—a boutique, guard-gated experience in one of
                 Las Vegas's most desirable locations. With just over 1,100
-                homes, this intimate community provides the security and
+                homes, this boutique community provides guard-gated entry and
                 exclusivity of a private enclave while still offering
                 resort-style amenities.
               </p>
@@ -148,7 +148,7 @@ export default function HeritageAtStonebridgePage() {
               <p>
                 Dr. Jan Duffy helps buyers who value privacy and location over
                 massive amenity complexes. She understands why Heritage at
-                Stonebridge appeals to buyers seeking a more exclusive, intimate
+                Stonebridge appeals to buyers seeking a boutique, smaller-scale
                 55+ experience.
               </p>
             </div>
@@ -339,7 +339,7 @@ export default function HeritageAtStonebridgePage() {
                     Boutique community feel
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    1,100+ homes means you know your neighbors—intimate
+                    1,100+ homes means a boutique footprint—manageable
                     atmosphere vs. massive 7,000+ home developments
                   </p>
                 </div>
@@ -423,7 +423,7 @@ export default function HeritageAtStonebridgePage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 2026
         </div>
       </main>
 

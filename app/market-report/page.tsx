@@ -17,9 +17,9 @@ import { getHero } from "@/lib/hero-images";
 
 export const metadata: Metadata = {
   title:
-    "Las Vegas Real Estate Market Report January 2026 | Dr. Jan Duffy, REALTOR®",
+    "Las Vegas Real Estate Market Report November 2026 | Dr. Jan Duffy, REALTOR®",
   description:
-    "Get the latest Las Vegas real estate market statistics for January 2026. Median prices, days on market, inventory levels, and expert analysis from Dr. Jan Duffy.",
+    "Get the latest Las Vegas real estate market statistics for November 2026 (LVR). Median prices, days on market, inventory levels, and expert analysis from Dr. Jan Duffy.",
   keywords: [
     "Las Vegas real estate market",
     "Las Vegas home prices 2026",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Report - January 2026",
+  name: "Las Vegas Real Estate Market Report - November 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
@@ -56,7 +56,7 @@ export default function MarketReportPage() {
       <Navbar />
       <PageHero
         title={"Las Vegas Real Estate Market Report"}
-        subtitle={"January 2026 | Expert analysis from Dr. Jan Duffy"}
+        subtitle={"November 2026 (LVR) | Expert analysis from Dr. Jan Duffy"}
         image={getHero("skyline")}
       />
       <main className="pb-16">
@@ -66,27 +66,26 @@ export default function MarketReportPage() {
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Market Snapshot | November 2026 (LVR)
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  $450,000
+                  $476,000
                 </div>
                 <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
+                <div className="flex items-center justify-center mt-1 text-red-400 text-sm">
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  −2.7% YoY
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  28
+                  35
                 </div>
                 <div className="text-slate-300 text-sm">Days on Market</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingDown className="h-4 w-4 mr-1" />
-                  -3 days
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
+                  Varies by village
                 </div>
               </div>
               <div className="text-center">
@@ -100,11 +99,11 @@ export default function MarketReportPage() {
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  2.1
+                  5.3
                 </div>
                 <div className="text-slate-300 text-sm">Months Inventory</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  More balanced market
                 </div>
               </div>
             </div>
@@ -119,38 +118,38 @@ export default function MarketReportPage() {
               {[
                 {
                   area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
+                  median: "$476,000",
+                  change: "-2.7%",
+                  dom: 35,
+                  trend: "down",
                 },
                 {
                   area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
+                  median: "$490,000",
+                  change: "-3.0%",
+                  dom: 35,
+                  trend: "down",
                 },
                 {
                   area: "Summerlin",
                   median: "$625,000",
-                  change: "+6.8%",
+                  change: "verify CMA",
                   dom: 22,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "North Las Vegas",
                   median: "$385,000",
-                  change: "+3.2%",
+                  change: "verify CMA",
                   dom: 32,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "Southern Highlands",
                   median: "$750,000",
-                  change: "+7.2%",
+                  change: "verify CMA",
                   dom: 35,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "Luxury ($1M+)",
@@ -177,7 +176,13 @@ export default function MarketReportPage() {
                     <div className="flex justify-between">
                       <span className="text-slate-600">YoY Change</span>
                       <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
+                        className={`font-semibold ${
+                          item.trend === "up"
+                            ? "text-green-600"
+                            : item.trend === "down"
+                              ? "text-red-600"
+                              : "text-slate-600"
+                        }`}
                       >
                         {item.change}
                       </span>
@@ -201,12 +206,11 @@ export default function MarketReportPage() {
             </h2>
             <div className="bg-slate-50 rounded-lg p-8">
               <blockquote className="text-lg text-slate-700 italic mb-6">
-                "The Las Vegas market remains strong heading into 2026. We're
-                seeing continued demand from California relocators and remote
-                workers, but the days of 20 offers on every listing are behind
-                us. Buyers finally have some negotiating power, while sellers
-                are still achieving solid appreciation. It's a balanced market
-                that rewards proper pricing and preparation."
+                "Southern Nevada cooled through November 2026 — LVR put the
+                existing single-family median at $476,000 (−2.7% YoY).
+                California relocators still shop Henderson and Madeira Canyon,
+                but pricing and condition decide showings. It's a more balanced
+                market that rewards village-level comps, not city averages."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -232,10 +236,12 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>
+                    • Months of supply nearer 5+ — more balanced than 2021–2022
+                  </li>
                   <li>• Proper pricing is crucial</li>
-                  <li>• 4.2% appreciation in past year</li>
-                  <li>• Well-priced homes sell in under 30 days</li>
+                  <li>• Valley SFH median −2.7% YoY (Nov 2026 LVR)</li>
+                  <li>• Days on market vary — Madeira needs pocket comps</li>
                 </ul>
               </div>
             </div>
@@ -275,8 +281,9 @@ export default function MarketReportPage() {
                 </div>
                 <h3 className="font-bold text-lg mb-2">Luxury Strength</h3>
                 <p className="text-slate-600 text-sm">
-                  The $1M+ segment showing strongest appreciation at 8.5% YoY.
-                  The Ridges and Southern Highlands leading the luxury market.
+                  The $1M+ segment still moves on product and views, not
+                  citywide averages. Ask for current luxury comps before you
+                  price or bid.
                 </p>
               </div>
             </div>
@@ -295,11 +302,11 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Las Vegas prices have historically been resilient. Current appreciation of 4.2% YoY, strong job growth, and continued California migration suggest prices will remain stable or continue gradual increases. Waiting typically costs more than potential savings.",
+                  a: "Valley medians cooled in late 2026 (−2.7% YoY for existing SFH per LVR). Madeira Canyon and Club Madeira still trade on village comps, not the city average. Waiting for a bigger drop can cost more in missed inventory than it saves — ask for a live CMA.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "With months of supply nearer 5+, Southern Nevada is closer to balanced than the early-2020s seller frenzy. Pricing and condition still matter street by street — ask for a live CMA.",
                 },
                 {
                   q: "What's happening with interest rates?",
@@ -336,7 +343,7 @@ export default function MarketReportPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: November 2026 (LVR)
         </div>
       </main>
 

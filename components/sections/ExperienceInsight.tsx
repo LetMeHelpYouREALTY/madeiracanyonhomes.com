@@ -80,7 +80,14 @@ export default function ExperienceInsight({
           }
         >
           —{" "}
-          <a href="/about" className="underline-offset-2 hover:underline">
+          <a
+            href="/about"
+            className={
+              isDark
+                ? "text-[var(--mc-champagne)] underline-offset-2 hover:underline"
+                : "text-[var(--mc-copper-text)] underline-offset-2 hover:underline"
+            }
+          >
             Dr. Jan Duffy
           </a>
           , REALTOR® · Madeira Canyon | Homes by Dr Jan Duffy
