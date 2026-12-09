@@ -17,6 +17,7 @@ import {
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export const metadata: Metadata = {
   title: "Madeira Canyon Market Insights 2026 | Dr. Jan Duffy",
@@ -33,16 +34,16 @@ export const metadata: Metadata = {
 const reportSchema = {
   "@context": "https://schema.org",
   "@type": "Report",
-  name: "Las Vegas Real Estate Market Insights 2026",
+  name: "Madeira Canyon & Club Madeira Market Insights 2026",
   author: {
     "@type": "RealEstateAgent",
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-08",
   about: {
     "@type": "Place",
-    name: "Las Vegas, Nevada",
+    name: "Madeira Canyon, Henderson, NV",
   },
 };
 
@@ -498,6 +499,9 @@ export default function MarketInsightsPage() {
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
           Last Updated: January 2026
+        </div>
+        <div className="container mx-auto px-4 max-w-5xl">
+          <MadeiraInternalLinks pathname="/market-insights" />
         </div>
       </main>
 

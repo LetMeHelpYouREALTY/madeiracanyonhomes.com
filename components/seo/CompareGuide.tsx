@@ -18,6 +18,7 @@ import ExperienceInsight, {
   type ExperienceInsightProps,
 } from "@/components/sections/ExperienceInsight";
 import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
+import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 
 export type CompareRow = {
   factor: string;
@@ -183,6 +184,8 @@ export default function CompareGuide({
               {agentInfo.phone}
             </a>
           </section>
+
+          <MadeiraInternalLinks pathname={path} />
         </div>
       </main>
       <Footer />

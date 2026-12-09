@@ -10,6 +10,7 @@ import { siteConfig, agentInfo, officeInfo, agentStats } from "./site-config";
 import { getDrJanPhotoAbsoluteUrl } from "./agent-photo";
 import { agentSameAs, authorPersonRef, ORG_ID } from "@/lib/seo/agent-entity";
 import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
+import { REALSCOUT_SEARCH_URL } from "@/lib/realscout";
 
 // ============================================================================
 // Types
@@ -280,22 +281,31 @@ export function generateWebSiteSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "@id": `${BASE_URL}#website`,
+    "@id": `${BASE_URL}/#website`,
     name: siteConfig.name,
+    alternateName: [
+      "Madeira Canyon Homes",
+      "MadeiraCanyonHomes.com",
+      "Club at Madeira Canyon Homes",
+    ],
     url: BASE_URL,
     description: siteConfig.description,
     publisher: {
       "@id": ORG_ID,
     },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        // Madeira Canyon Homes / Club Madeira MLS search → RealScout
-        urlTemplate: "https://drjanduffy.realscout.com/",
+    // Search entry points — RealScout has no {search_term_string} template
+    potentialAction: [
+      {
+        "@type": "SearchAction",
+        target: `${BASE_URL}/listings`,
+        name: "Madeira Canyon Homes for Sale",
       },
-      "query-input": "required name=search_term_string",
-    },
+      {
+        "@type": "SearchAction",
+        target: REALSCOUT_SEARCH_URL,
+        name: "Live MLS home search",
+      },
+    ],
   };
 }
 
