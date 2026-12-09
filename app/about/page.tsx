@@ -264,9 +264,8 @@ export default function AboutPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Dr. Jan Duffy brings specialized expertise across multiple real
               estate categories. Whether you're a first-time buyer, luxury home
-              seeker, investor, or buyer comparing age-qualified 55+
-              community, you'll receive tailored guidance for your specific
-              needs.
+              seeker, investor, or buyer comparing age-qualified 55+ community,
+              you'll receive tailored guidance for your specific needs.
             </p>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {specializations.map((spec) => (

@@ -35,7 +35,17 @@ export function generatePersonSchema() {
     description:
       "Nevada REALTOR® specializing in Madeira Canyon and Club Madeira homes in Henderson, NV (ZIP 89044).",
     url: `${BASE_URL}/about`,
-    image: getDrJanPhotoAbsoluteUrl(BASE_URL),
+    image: {
+      "@type": "ImageObject",
+      contentUrl: getDrJanPhotoAbsoluteUrl(BASE_URL),
+      url: getDrJanPhotoAbsoluteUrl(BASE_URL),
+      name: `${agentInfo.name} headshot`,
+      caption: `${agentInfo.name}, REALTOR® — Madeira Canyon | Homes by Dr Jan Duffy`,
+      creditText: `Photo by Madeira Canyon | Homes by Dr Jan Duffy · All rights reserved (site brand asset)`,
+      copyrightNotice: "Madeira Canyon | Homes by Dr Jan Duffy",
+      license: `${BASE_URL}/photo-credits#brand-license`,
+      acquireLicensePage: `${BASE_URL}/photo-credits#brand-license`,
+    },
     email: agentInfo.email,
     telephone: "+1-702-500-1955",
     identifier: agentInfo.license,

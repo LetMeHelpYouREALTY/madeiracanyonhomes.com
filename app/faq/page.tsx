@@ -41,7 +41,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Madeira Canyon Homes?",
-        a: "Call (702) 500-1955, email DrDuffy@MadeiraCanyonHomes.com, or book Calendly from the contact page. Office hours Mon–Fri 9–6; evenings by appointment for showings.",
+        a: "Call (702) 500-1955, email DrDuffy@MadeiraCanyonHomes.com, or book Calendly from the contact page. Office hours Mon–Fri 9–6, Sat 10–4; Sunday and evenings by appointment for showings.",
       },
     ],
   },

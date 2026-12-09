@@ -260,7 +260,8 @@ export const heroImages = {
       "Illustrative brand imagery · Club Madeira / The Club at Madeira Canyon, Henderson",
     width: 1280,
     height: 720,
-  },  stripDusk: {
+  },
+  stripDusk: {
     src: `${H}/las-vegas-boulevard-strip-dusk-nv.jpg`,
     alt: "Las Vegas Boulevard Strip at dusk — iconic Southern Nevada skyline",
     caption: "Las Vegas Valley real estate context for Henderson relocators",

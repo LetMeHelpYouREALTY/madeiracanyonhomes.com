@@ -189,8 +189,8 @@ export default function SunCityAnthemPage() {
                 world-class golf experiences.
               </p>
               <p>
-                Dr. Jan Duffy knows Sun City Anthem intimately and helps buyers
-                understand the community's various phases, elevation
+                Dr. Jan Duffy knows Sun City Anthem street by street and helps
+                buyers understand the community's various phases, elevation
                 differences, and which neighborhoods offer the best mountain or
                 Strip views.
               </p>

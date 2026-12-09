@@ -134,8 +134,8 @@ export default function SoleraAnthemPage() {
                 rare in Las Vegas 55+ living—a smaller-scale Del Webb community
                 where neighbors become friends. With approximately 1,200 homes,
                 Solera is significantly smaller than Sun City's 7,000+ home
-                developments, with a smaller footprint than larger
-                communities simply can't replicate.
+                developments, with a smaller footprint than larger communities
+                simply can't replicate.
               </p>
               <p>
                 Built by Del Webb from 2002-2006, Solera features guard-gated
@@ -148,7 +148,7 @@ export default function SoleraAnthemPage() {
               <p>
                 Dr. Jan Duffy helps buyers who value community over amenity
                 overload. She understands why some buyers prefer Solera's
-                intimate scale and all-55+ requirement to larger developments.
+                smaller scale and all-55+ requirement to larger developments.
               </p>
             </div>
           </section>
@@ -272,8 +272,8 @@ export default function SoleraAnthemPage() {
                       Anthem Master-Planned Community
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Located within the Anthem master-planned
-                      community. Beautiful mountain views and desert landscapes.
+                      Located within the Anthem master-planned community.
+                      Beautiful mountain views and desert landscapes.
                     </p>
                   </div>
                 </div>
@@ -370,10 +370,11 @@ export default function SoleraAnthemPage() {
             <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
               <blockquote className="text-lg text-slate-700 italic mb-4">
                 "Solera at Anthem is perfect for buyers who find Sun City
-                overwhelming. It's intimate, genuinely guard-gated, and everyone
-                is actually 55+. The community feels like a neighborhood, not a
-                small city. As a REALTOR®, I often recommend Solera to buyers
-                who prioritize community connection over endless amenities."
+                overwhelming. It's smaller-scale, genuinely guard-gated, and
+                everyone is actually 55+. The community feels like a
+                neighborhood, not a small city. As a REALTOR®, I often recommend
+                Solera to buyers who prioritize community connection over
+                endless amenities."
               </blockquote>
               <cite className="text-slate-900 font-semibold">
                 — Dr. Jan Duffy, REALTOR®
@@ -384,7 +385,7 @@ export default function SoleraAnthemPage() {
           {/* CTA */}
           <section className="text-center bg-teal-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Experience Intimate 55+ Living
+              Experience Guard-Gated 55+ Living
             </h2>
             <p className="text-xl text-teal-100 mb-8">
               Discover why Solera at Anthem offers a smaller-scale community

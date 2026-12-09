@@ -68,7 +68,7 @@ const popularRelocationAreas = [
   },
   {
     name: "Green Valley",
-    best: "Established families",
+    best: "Long-term homeowners, relocators",
     highlights:
       "Mature landscaping, championship golf, shopping and dining, Henderson location",
     from: "$480K",

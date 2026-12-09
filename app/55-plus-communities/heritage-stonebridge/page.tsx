@@ -148,7 +148,7 @@ export default function HeritageAtStonebridgePage() {
               <p>
                 Dr. Jan Duffy helps buyers who value privacy and location over
                 massive amenity complexes. She understands why Heritage at
-                Stonebridge appeals to buyers seeking a more exclusive, intimate
+                Stonebridge appeals to buyers seeking a boutique, smaller-scale
                 55+ experience.
               </p>
             </div>
@@ -339,7 +339,7 @@ export default function HeritageAtStonebridgePage() {
                     Boutique community feel
                   </strong>
                   <p className="text-slate-600 text-sm">
-                    1,100+ homes means you know your neighbors—intimate
+                    1,100+ homes means a boutique footprint—manageable
                     atmosphere vs. massive 7,000+ home developments
                   </p>
                 </div>

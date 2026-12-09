@@ -53,6 +53,12 @@ const contactSchema = {
         opens: "09:00",
         closes: "18:00",
       },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: "Saturday",
+        opens: "10:00",
+        closes: "16:00",
+      },
     ],
   },
 };
@@ -152,10 +158,11 @@ export default function ContactPage() {
                       Hours
                     </h3>
                     <p className="text-[var(--mc-ink-muted)]">
-                      Mon–Fri 9:00 AM – 6:00 PM (America/Los_Angeles)
+                      Mon–Fri 9:00 AM – 6:00 PM · Sat 10:00 AM – 4:00 PM
+                      (America/Los_Angeles)
                     </p>
                     <p className="text-sm text-[var(--mc-ink-muted)] mt-1">
-                      Evenings and weekends by appointment for Madeira Canyon
+                      Sundays and evenings by appointment for Madeira Canyon
                       showings.
                     </p>
                   </div>
