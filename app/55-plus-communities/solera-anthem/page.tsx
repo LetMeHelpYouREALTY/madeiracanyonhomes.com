@@ -20,21 +20,21 @@ import { getHero } from "@/lib/hero-images";
 
 export const metadata: Metadata = {
   title:
-    "Solera at Anthem Homes for Sale | Intimate Guard-Gated 55+ Henderson | Dr. Jan Duffy",
+    "Solera at Anthem Homes for Sale | Guard-Gated 55+ Henderson | Dr. Jan Duffy",
   description:
-    "Solera at Anthem - intimate guard-gated 55+ community in Henderson. Homes from $380K-$650K. Lower HOA fees, close-knit atmosphere. Dr. Jan Duffy, REALTOR®. Call (702) 500-1955.",
+    "Solera at Anthem — guard-gated 55+ community in Henderson. Homes from $380K-$650K. Lower HOA fees, Del Webb product. Dr. Jan Duffy, REALTOR®. Call (702) 500-1955.",
   keywords: [
     "Solera at Anthem homes for sale",
     "Solera Anthem Henderson",
     "guard-gated 55+ community Henderson",
     "Henderson 55+ communities",
-    "intimate 55+ community Las Vegas",
+    "Del Webb Solera Anthem",
     "Berkshire Hathaway Solera Anthem",
   ],
   openGraph: {
-    title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
+    title: "Solera at Anthem - Guard-Gated 55+ in Henderson",
     description:
-      "Close-knit community with guard-gated security. Lower HOA fees, Henderson safety. From $380K. Dr. Jan Duffy, REALTOR®.",
+      "Guard-gated Del Webb 55+ community with lower HOA fees in Henderson. From $380K. Dr. Jan Duffy, REALTOR®.",
     type: "website",
   },
 };
@@ -44,7 +44,7 @@ const communitySchema = {
   "@type": "Place",
   name: "Solera at Anthem",
   description:
-    "Guard-gated 55+ community in Henderson with 1,200+ homes and intimate community feel",
+    "Guard-gated 55+ community in Henderson with 1,200+ homes and resort-style amenities",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Henderson",
@@ -69,7 +69,7 @@ export default function SoleraAnthemPage() {
       <PageHero
         title={"Solera at Anthem"}
         subtitle={
-          "The close-knit alternative to mega-communities. Guard-gated security in Henderson."
+          "A smaller Del Webb 55+ alternative with guard-gated entry in Henderson."
         }
         image={getHero("fiftyPlus")}
       />
@@ -131,10 +131,10 @@ export default function SoleraAnthemPage() {
               </h2>
               <p>
                 <strong>Solera at Anthem</strong> offers something increasingly
-                rare in Las Vegas 55+ living—a genuinely intimate community
+                rare in Las Vegas 55+ living—a smaller-scale Del Webb community
                 where neighbors become friends. With approximately 1,200 homes,
                 Solera is significantly smaller than Sun City's 7,000+ home
-                developments, creating a close-knit atmosphere that larger
+                developments, with a smaller footprint than larger
                 communities simply can't replicate.
               </p>
               <p>
@@ -272,7 +272,7 @@ export default function SoleraAnthemPage() {
                       Anthem Master-Planned Community
                     </h3>
                     <p className="text-slate-600 text-sm">
-                      Located within the prestigious Anthem master-planned
+                      Located within the Anthem master-planned
                       community. Beautiful mountain views and desert landscapes.
                     </p>
                   </div>
@@ -319,7 +319,7 @@ export default function SoleraAnthemPage() {
                 <CheckCircle className="h-6 w-6 text-green-500 mr-3 mt-0.5 flex-shrink-0" />
                 <div>
                   <strong className="text-slate-900">
-                    Intimate community where neighbors become friends
+                    Smaller community scale with clubhouse amenities
                   </strong>
                   <p className="text-slate-600 text-sm">
                     1,200 homes vs. 7,000+—you'll actually know your neighbors
@@ -387,7 +387,7 @@ export default function SoleraAnthemPage() {
               Experience Intimate 55+ Living
             </h2>
             <p className="text-xl text-teal-100 mb-8">
-              Discover why Solera at Anthem offers the close-knit community
+              Discover why Solera at Anthem offers a smaller-scale community
               experience larger developments can't match. Tour with Dr. Jan
               Duffy.
             </p>

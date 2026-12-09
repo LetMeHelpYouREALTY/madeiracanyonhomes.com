@@ -50,7 +50,7 @@ const faqSchema = {
       name: "What are the most exclusive luxury communities in Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The Ridges in Summerlin ($1.5M-$10M+) is the valley's most prestigious address. MacDonald Highlands and Ascaya in Henderson ($2M-$15M) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
+        text: "The Ridges in Summerlin ($1.5M-$10M+) is among the valley's highest-priced custom estate addresses. MacDonald Highlands and Ascaya in Henderson ($2M-$15M) offer Strip views. For high-rise luxury, Waldorf Astoria, Veer Towers, and Panorama Towers dominate the Strip corridor.",
       },
     },
     {
@@ -151,7 +151,7 @@ export default function LuxuryHomesPage() {
                 <div className="bg-gradient-to-r from-amber-600 to-amber-700 text-white p-6">
                   <h3 className="font-bold text-2xl mb-1">The Ridges</h3>
                   <p className="text-amber-100">
-                    Summerlin's Most Prestigious Address
+                    Summerlin's Highest-Priced Custom Estates
                   </p>
                 </div>
                 <div className="p-6">
@@ -235,7 +235,7 @@ export default function LuxuryHomesPage() {
                     </li>
                     <li className="flex items-center text-sm text-slate-700">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Henderson safety & schools
+                      Henderson amenities & named schools
                     </li>
                   </ul>
                   <Link

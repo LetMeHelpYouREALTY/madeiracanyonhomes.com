@@ -28,8 +28,6 @@ import MadeiraCanyonMap from "@/components/maps/MadeiraCanyonMap";
 import { getHero } from "@/lib/hero-images";
 import { GOOGLE_REVIEWS_URL, getGoogleMapsDirectionsUrl } from "@/lib/maps";
 import { CALENDLY_EVENTS } from "@/lib/calendly";
-import { agentStats } from "@/lib/site-config";
-
 export const metadata: Metadata = {
   title:
     "Google Business Profile | Madeira Canyon Homes by Dr Jan Duffy | Henderson NV",
@@ -129,8 +127,8 @@ export default function GoogleBusinessPage() {
                 </a>
               </div>
               <p className="text-sm text-slate-600">
-                {agentStats.averageRating.toFixed(1)} average ·{" "}
-                {agentStats.reviewCount}+ reviews
+                Open Google for the current star rating and review count —
+                figures on third-party sites can lag.
               </p>
             </div>
           </section>

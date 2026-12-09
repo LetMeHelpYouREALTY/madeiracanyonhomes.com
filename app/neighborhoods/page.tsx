@@ -63,15 +63,15 @@ const neighborhoods = [
     medianPrice: "$625,000",
     priceChange: "+6.8%",
     description:
-      "Premier master-planned community with parks, trails, and established amenities",
+      "Master-planned community with parks, trails, and long-standing amenities",
     highlights: ["150+ Parks", "Red Rock Views", "Downtown Summerlin", "Golf"],
     bestFor: "Professionals, outdoor enthusiasts",
   },
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    medianPrice: "$490,000",
+    priceChange: "-3.0%",
     description:
       "Nevada's second-largest city with Green Valley, Inspirada, Lake Las Vegas, and Madeira Canyon",
     highlights: ["Green Valley", "Inspirada", "Lake Las Vegas", "Cadence"],
@@ -81,16 +81,16 @@ const neighborhoods = [
     name: "Green Valley",
     slug: "green-valley",
     medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    priceChange: "verify CMA",
     description:
-      "Established Henderson community with mature landscaping and excellent amenities",
+      "Central Henderson master-plan area with mature landscaping and retail corridors",
     highlights: [
       "Golf Courses",
       "Walking Trails",
       "The District",
       "Mature Trees",
     ],
-    bestFor: "Established families, golfers, professionals",
+    bestFor: "Golfers, professionals, relocators",
   },
   {
     name: "The Ridges",

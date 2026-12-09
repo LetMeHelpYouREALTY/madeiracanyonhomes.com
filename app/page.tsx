@@ -327,8 +327,8 @@ export default async function Home() {
         <ExperienceInsight {...clubMadeiraOfferNotes} path="/" />
         <WhyChooseUs />
         <ReviewsSection
-          title="What Madeira Canyon clients say"
-          subtitle="Real feedback from buyers and sellers who worked Madeira Canyon and Club Madeira with Dr. Jan Duffy"
+          title="Madeira Canyon client reviews"
+          subtitle="Verified Google reviews for Madeira Canyon | Homes by Dr Jan Duffy — Club Madeira, Videiras, and open Madeira representation."
         />
 
         <FAQSection

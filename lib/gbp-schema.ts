@@ -177,12 +177,12 @@ Services include buyer and seller representation in Madeira Canyon / Club Madeir
 Dr. Jan's approach: know the street-level inventory, match amenities (clubhouse, pool, fitness, courts) to your criteria, and stay on the file until closing.`,
 
   // Section 3: Where - Areas served (~250 words)
-  whereWeServe: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—the guard-gated Anthem Highlands community buyers often research for Madeira Canyon Homes. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
+  whereWeServe: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—a named village in the Anthem Highlands corridor that buyers often research for Madeira Canyon Homes. Club Madeira is the separate guard-gated association inside Madeira Canyon; the main Madeira Canyon HOA is not marked gated on the City of Henderson HOA map. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
 
 Hours Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Start at madeiracanyonhomes.com for Madeira Canyon homes by Dr. Jan Duffy.`,
 
   /** Full GBP paste text (includes street address) — not for on-page body copy */
-  whereWeServeGbpPaste: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—the guard-gated Anthem Highlands community buyers often research for Madeira Canyon Homes. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
+  whereWeServeGbpPaste: `Primary focus: Madeira Canyon and Club Madeira in Henderson, NV 89044—a named village in the Anthem Highlands corridor that buyers often research for Madeira Canyon Homes. Club Madeira is the separate guard-gated association inside Madeira Canyon; the main Madeira Canyon HOA is not marked gated on the City of Henderson HOA map. Nearby coverage includes Anthem Highlands, Green Valley, Inspirada, and the broader Henderson / Las Vegas Valley market when your search expands.
 
 Office: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044 (at The Club at Madeira Canyon clubhouse address). Hours Monday–Friday 9am–6pm, Saturday 10am–4pm, Sunday by appointment. Call (702) 500-1955 or email DrDuffy@MadeiraCanyonHomes.com. Start at madeiracanyonhomes.com for Madeira Canyon homes by Dr. Jan Duffy.`,
 };
@@ -223,7 +223,7 @@ export const gbpFAQs = [
   {
     question: "What is the average home price in Las Vegas in 2026?",
     answer:
-      "As of January 2026, the Las Vegas median home price is $450,000, up 4.2% year-over-year. Henderson's median is slightly higher at $485,000. Luxury communities like Summerlin average $625,000, while The Ridges averages $2.5 million. Contact Dr. Jan for current market data.",
+      "Per Las Vegas REALTORS® MLS stats for November 2026, the Southern Nevada existing single-family median sale price was $476,000 (−2.7% year-over-year). Henderson city medians are typically near the high $480Ks; Madeira Canyon village summaries often run higher (neighborhood medians near ~$745K; Club Madeira often ~$900K–$1.3M+). Call Dr. Jan for a live CMA — figures move monthly.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",

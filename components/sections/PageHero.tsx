@@ -98,10 +98,12 @@ export default function PageHero({
           </div>
         </div>
       </section>
-      {/* Caption + author credit (not overlaid on media) for SEO / CC compliance */}
+      {/* Caption + author credit (not overlaid on media) for SEO / CC / AI disclosure */}
       <div className="bg-slate-950 text-slate-400 text-xs px-4 py-2">
-        <div className="container mx-auto max-w-4xl flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
-          {image.caption && <p className="sr-only">{image.caption}</p>}
+        <div className="container mx-auto max-w-4xl flex flex-col gap-1">
+          {image.caption && (
+            <p className="text-slate-300">{image.caption}</p>
+          )}
           {image.author ? (
             <p>
               Photo by{" "}

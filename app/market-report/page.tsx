@@ -66,17 +66,17 @@ export default function MarketReportPage() {
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | January 2026
+              Las Vegas Market Snapshot | November 2026 (LVR)
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  $450,000
+                  $476,000
                 </div>
                 <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-green-400 text-sm">
-                  <TrendingUp className="h-4 w-4 mr-1" />
-                  +4.2% YoY
+                <div className="flex items-center justify-center mt-1 text-red-400 text-sm">
+                  <TrendingDown className="h-4 w-4 mr-1" />
+                  −2.7% YoY
                 </div>
               </div>
               <div className="text-center">
@@ -100,11 +100,11 @@ export default function MarketReportPage() {
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  2.1
+                  5.3
                 </div>
                 <div className="text-slate-300 text-sm">Months Inventory</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Seller's Market
+                  More balanced market
                 </div>
               </div>
             </div>
@@ -119,38 +119,38 @@ export default function MarketReportPage() {
               {[
                 {
                   area: "Las Vegas (Overall)",
-                  median: "$450,000",
-                  change: "+4.2%",
-                  dom: 28,
-                  trend: "up",
+                  median: "$476,000",
+                  change: "-2.7%",
+                  dom: 35,
+                  trend: "down",
                 },
                 {
                   area: "Henderson",
-                  median: "$485,000",
-                  change: "+5.1%",
-                  dom: 24,
-                  trend: "up",
+                  median: "$490,000",
+                  change: "-3.0%",
+                  dom: 35,
+                  trend: "down",
                 },
                 {
                   area: "Summerlin",
                   median: "$625,000",
-                  change: "+6.8%",
+                  change: "verify CMA",
                   dom: 22,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "North Las Vegas",
                   median: "$385,000",
-                  change: "+3.2%",
+                  change: "verify CMA",
                   dom: 32,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "Southern Highlands",
                   median: "$750,000",
-                  change: "+7.2%",
+                  change: "verify CMA",
                   dom: 35,
-                  trend: "up",
+                  trend: "flat",
                 },
                 {
                   area: "Luxury ($1M+)",
@@ -177,7 +177,13 @@ export default function MarketReportPage() {
                     <div className="flex justify-between">
                       <span className="text-slate-600">YoY Change</span>
                       <span
-                        className={`font-semibold ${item.trend === "up" ? "text-green-600" : "text-red-600"}`}
+                        className={`font-semibold ${
+                          item.trend === "up"
+                            ? "text-green-600"
+                            : item.trend === "down"
+                              ? "text-red-600"
+                              : "text-slate-600"
+                        }`}
                       >
                         {item.change}
                       </span>
@@ -232,7 +238,7 @@ export default function MarketReportPage() {
                   For Sellers
                 </h3>
                 <ul className="space-y-2 text-slate-600">
-                  <li>• Still a seller's market (2.1 months inventory)</li>
+                  <li>• Months of supply nearer 5+ — more balanced than 2021–2022</li>
                   <li>• Proper pricing is crucial</li>
                   <li>• 4.2% appreciation in past year</li>
                   <li>• Well-priced homes sell in under 30 days</li>
@@ -299,7 +305,7 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With 2.1 months of inventory, Las Vegas is technically still a seller's market (6 months is balanced). However, buyers have more leverage than they've had since 2019. It's a balanced environment that rewards proper pricing.",
+                  a: "With months of supply nearer 5+, Southern Nevada is closer to balanced than the early-2020s seller frenzy. Pricing and condition still matter street by street — ask for a live CMA.",
                 },
                 {
                   q: "What's happening with interest rates?",

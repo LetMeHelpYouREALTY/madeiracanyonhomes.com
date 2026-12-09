@@ -44,59 +44,64 @@ function withCredit<T extends HeroImage>(image: T): T & Partial<ImageCredit> {
 export const heroImages = {
   default: {
     src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
-    alt: "Luxury Madeira Canyon homes for sale in Henderson NV — Club Madeira infinity pool estate at blue hour with valley lights",
-    caption: "Madeira Canyon | Homes by Dr Jan Duffy — Henderson, NV 89044",
+    alt: "Illustrative Madeira Canyon–inspired infinity pool estate at blue hour — brand imagery, not a specific listing",
+    caption:
+      "Illustrative brand image inspired by Club Madeira / Madeira Canyon luxury living — Henderson, NV 89044",
     width: 1280,
     height: 720,
   },
   madeiraCanyon: {
     src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
-    alt: "Madeira Canyon Henderson Nevada luxury home for sale — blue-hour infinity pool estate overlooking Las Vegas Valley lights",
-    caption: "Buy and sell Madeira Canyon homes with Dr. Jan Duffy, REALTOR®",
+    alt: "Illustrative Madeira Canyon–inspired luxury pool estate overlooking valley lights — not a current MLS listing",
+    caption:
+      "Illustrative brand imagery · Buy and sell Madeira Canyon homes with Dr. Jan Duffy",
     width: 1280,
     height: 720,
   },
   madeiraCanyonBuy: {
     src: `${H}/madeira-canyon-buy-home-interior-views.jpg`,
-    alt: "Buy a home in Madeira Canyon — canyon-view living room with floor-to-ceiling glass in Henderson NV",
-    caption: "Buyer representation for Madeira Canyon and Club Madeira homes",
+    alt: "Illustrative canyon-view living room inspired by Madeira Canyon homes — not a specific property",
+    caption:
+      "Illustrative buyer-imagery · Representation for Madeira Canyon and Club Madeira",
     width: 1280,
     height: 720,
   },
   madeiraCanyonSell: {
     src: `${H}/madeira-canyon-sell-home-staged-kitchen.jpg`,
-    alt: "Sell your Madeira Canyon home — staged kitchen and great room prepared for listing photos",
-    caption: "Seller marketing for Madeira Canyon Homes listings",
+    alt: "Illustrative staged kitchen inspired by Madeira Canyon seller marketing — not a specific listing",
+    caption:
+      "Illustrative seller-imagery · Madeira Canyon Homes listing preparation",
     width: 1280,
     height: 720,
   },
   clubMadeira: {
     src: `${H}/club-madeira-gated-entrance-dusk.jpg`,
-    alt: "Club Madeira guard-gated entrance at dusk — The Club at Madeira Canyon Henderson NV",
-    caption: "Club Madeira homes inside Madeira Canyon — gated resort village",
+    alt: "Illustrative Club Madeira–inspired gated entrance at dusk — brand imagery, not the association gate photo",
+    caption:
+      "Illustrative brand image · Club Madeira is the guard-gated village inside Madeira Canyon",
     width: 1280,
     height: 720,
   },
   clubMadeiraClubhouse: {
     src: `${H}/club-madeira-clubhouse-valley-night-view.jpg`,
-    alt: "Club Madeira clubhouse terrace overlooking Las Vegas Valley lights at night from Madeira Canyon",
+    alt: "Illustrative Club Madeira–inspired terrace with valley night lights — not an official clubhouse photo",
     caption:
-      "Club Madeira amenities — valley and Strip night views from the clubhouse",
+      "Illustrative brand imagery inspired by Club Madeira amenity living",
     width: 1280,
     height: 720,
   },
 
   anthem: {
     src: `${H}/suburban-neighborhood-street-southwest.jpg`,
-    alt: "Anthem Highlands Henderson NV residential street near Madeira Canyon and Club Madeira",
+    alt: "Southwest suburban street stock photo used for Anthem Highlands corridor context — not a Madeira Canyon address",
     caption:
-      "Anthem corridor living — Madeira Canyon, Club Madeira, and nearby Henderson villages",
+      "Stock lifestyle photo · Anthem Highlands is the broader corridor; Madeira Canyon is the village we serve",
     width: 1920,
     height: 1280,
   },
   henderson: {
     src: `${H}/madeira-canyon-henderson-nv-home-exterior-2.jpg`,
-    alt: "Henderson Nevada real estate — Madeira Canyon area home exterior for sale",
+    alt: "Madeira Canyon area home exterior in Henderson NV — site brand photography",
     caption:
       "Henderson homes with Dr. Jan Duffy — Madeira Canyon, Henderson, NV",
     width: 2070,
@@ -178,80 +183,84 @@ export const heroImages = {
   },
   buyers: {
     src: `${H}/madeira-canyon-buy-home-interior-views.jpg`,
-    alt: "Buy a home in Madeira Canyon — canyon-view living room with floor-to-ceiling glass in Henderson NV",
-    caption: "How to buy a Madeira Canyon home with Dr. Jan Duffy",
+    alt: "Illustrative canyon-view living room inspired by Madeira Canyon buyer homes — not a specific listing",
+    caption:
+      "Illustrative brand imagery · How to buy a Madeira Canyon home with Dr. Jan Duffy",
     width: 1280,
     height: 720,
   },
   sellers: {
     src: `${H}/madeira-canyon-sell-home-staged-kitchen.jpg`,
-    alt: "Sell your Madeira Canyon home — staged kitchen prepared for listing photos in Henderson NV",
+    alt: "Illustrative staged kitchen inspired by Madeira Canyon seller prep — not a specific listing",
     caption:
-      "Sell your Madeira Canyon or Club Madeira home — listing preparation",
+      "Illustrative brand imagery · Sell your Madeira Canyon or Club Madeira home",
     width: 1280,
     height: 720,
   },
   modern: {
     src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
-    alt: "Modern Club Madeira estate in Madeira Canyon — blue-hour infinity pool overlooking Las Vegas Valley",
-    caption: "Madeira Canyon Homes listings — MadeiraCanyonHomes.com",
+    alt: "Illustrative Club Madeira–inspired modern pool estate — brand imagery, not a current listing",
+    caption:
+      "Illustrative brand imagery · Madeira Canyon Homes — MadeiraCanyonHomes.com",
     width: 1280,
     height: 720,
   },
   fiftyPlus: {
     src: `${H}/active-adult-community-living-room-light.jpg`,
-    alt: "Active adult community living room — 55+ lifestyle compared with Madeira Canyon Homes",
+    alt: "Stock photo of a bright living room used when comparing 55+ communities with Madeira Canyon Homes",
     caption:
-      "Comparing 55+ communities with Madeira Canyon and Club Madeira living",
+      "Stock lifestyle photo · Comparing 55+ options with Madeira Canyon and Club Madeira",
     width: 1920,
     height: 1280,
   },
   contact: {
     src: `${H}/madeira-canyon-realtor-consultation-hero.jpg`,
-    alt: "Contact Madeira Canyon realtor Dr. Jan Duffy — luxury consultation desk with canyon views in Henderson NV 89044",
-    caption: "Madeira Canyon, Henderson, NV · (702) 500-1955",
+    alt: "Illustrative Madeira Canyon–inspired consultation desk with canyon views — brand imagery for contact",
+    caption:
+      "Illustrative brand imagery · Madeira Canyon, Henderson, NV · (702) 500-1955",
     width: 1280,
     height: 720,
   },
   about: {
     src: `${H}/madeira-canyon-realtor-consultation-hero.jpg`,
-    alt: "About Dr. Jan Duffy — Madeira Canyon Homes luxury realtor specializing in Club Madeira Henderson NV",
+    alt: "Illustrative Madeira Canyon–inspired realtor workspace — brand imagery for About Dr. Jan Duffy",
     caption:
-      "Madeira Canyon | Homes by Dr Jan Duffy — hyperlocal Club Madeira expert",
+      "Illustrative brand imagery · Madeira Canyon | Homes by Dr Jan Duffy",
     width: 1280,
     height: 720,
   },
   services: {
     src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
-    alt: "Madeira Canyon real estate services — Club Madeira infinity pool estate at blue hour in Henderson NV",
-    caption: "Buyer and seller services for Madeira Canyon Homes only",
+    alt: "Illustrative Club Madeira–inspired pool estate at blue hour — brand imagery for services",
+    caption:
+      "Illustrative brand imagery · Buyer and seller services for Madeira Canyon Homes",
     width: 1280,
     height: 720,
   },
   valuation: {
     src: `${H}/madeira-canyon-home-valuation-exterior-hero.jpg`,
-    alt: "Free Madeira Canyon home valuation — luxury Henderson NV 89044 exterior at dusk for CMA pricing",
+    alt: "Illustrative Madeira Canyon–inspired home exterior at dusk — brand imagery for CMA / valuation",
     caption:
-      "What is my Madeira Canyon home worth? Free CMA from Dr. Jan Duffy",
+      "Illustrative brand imagery · Free Madeira Canyon CMA from Dr. Jan Duffy",
     width: 1280,
     height: 720,
   },
   market: {
     src: `${H}/madeira-canyon-market-streetscape-hero.jpg`,
-    alt: "Madeira Canyon real estate market update — luxury residential streetscape in Henderson NV Anthem Highlands",
-    caption: "Madeira Canyon and Club Madeira market stats — December 2026",
+    alt: "Illustrative Madeira Canyon–inspired residential streetscape — brand imagery for market updates",
+    caption:
+      "Illustrative brand imagery · Madeira Canyon and Club Madeira market context — verify with a live CMA",
     width: 1280,
     height: 720,
   },
   luxuryClub: {
     src: `${H}/club-madeira-luxury-estate-pool-hero.jpg`,
-    alt: "Club Madeira luxury homes for sale — infinity pool estate overlooking Las Vegas Valley from Madeira Canyon",
+    alt: "Illustrative Club Madeira–inspired luxury pool estate — brand imagery, not a specific home for sale",
     caption:
-      "Club Madeira luxury estates — The Club at Madeira Canyon Henderson",
+      "Illustrative brand imagery · Club Madeira / The Club at Madeira Canyon, Henderson",
     width: 1280,
     height: 720,
-  },
-  stripDusk: {
+  },  stripDusk: {
     src: `${H}/las-vegas-boulevard-strip-dusk-nv.jpg`,
     alt: "Las Vegas Boulevard Strip at dusk — iconic Southern Nevada skyline",
     caption: "Las Vegas Valley real estate context for Henderson relocators",

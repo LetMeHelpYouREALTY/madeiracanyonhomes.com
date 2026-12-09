@@ -18,6 +18,7 @@ import PageHero from "@/components/sections/PageHero";
 import { getHero } from "@/lib/hero-images";
 import { getDrJanPhotoUrl } from "@/lib/agent-photo";
 import { generatePersonSchema } from "@/lib/seo/agent-entity";
+import { GOOGLE_REVIEWS_URL } from "@/lib/maps";
 
 export const metadata: Metadata = {
   title: "About Dr. Jan Duffy | Madeira Canyon | Homes by Dr Jan Duffy",
@@ -263,7 +264,7 @@ export default function AboutPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Dr. Jan Duffy brings specialized expertise across multiple real
               estate categories. Whether you're a first-time buyer, luxury home
-              seeker, investor, or retiree looking for the perfect 55+
+              seeker, investor, or buyer comparing age-qualified 55+
               community, you'll receive tailored guidance for your specific
               needs.
             </p>
@@ -317,53 +318,25 @@ export default function AboutPage() {
             </div>
           </section>
 
-          {/* Client Testimonials */}
-          <section className="mb-16 max-w-5xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4 text-center">
-              What Clients Say About Dr. Jan Duffy
+          {/* Verified reviews CTA — no fabricated named testimonials */}
+          <section className="mb-16 max-w-5xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+              Client reviews
             </h2>
-            <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
-              With a 5.0★ rating from 50 Realtor.com reviews and hundreds of
-              satisfied clients, Dr. Jan has built a reputation for excellence,
-              integrity, and personalized service.
+            <p className="text-slate-600 max-w-3xl mx-auto mb-8">
+              Read verified Google reviews for Madeira Canyon | Homes by Dr Jan
+              Duffy. We only publish Marketing-Use–approved client feedback on
+              this site.
             </p>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <div className="flex items-center mb-3">
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                </div>
-                <p className="text-slate-600 italic mb-3">
-                  "Dr. Jan made our California to Las Vegas relocation seamless.
-                  She understood exactly what we were looking for and found us
-                  the perfect home in Summerlin. Her knowledge of the market is
-                  exceptional."
-                </p>
-                <p className="text-slate-900 font-semibold">
-                  — Michael & Sarah T., Summerlin
-                </p>
-              </div>
-              <div className="bg-white border border-slate-200 rounded-lg p-6">
-                <div className="flex items-center mb-3">
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                  <Star className="h-5 w-5 text-yellow-400" />
-                </div>
-                <p className="text-slate-600 italic mb-3">
-                  "As first-time home buyers, we were nervous about the process.
-                  Dr. Jan walked us through every step, explained everything
-                  clearly, and helped us get a great deal. Highly recommend!"
-                </p>
-                <p className="text-slate-900 font-semibold">
-                  — Jennifer & David K., Henderson
-                </p>
-              </div>
-            </div>
+            <a
+              href={GOOGLE_REVIEWS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-blue-600 text-white px-6 py-3 font-semibold rounded-lg hover:bg-blue-700 no-underline"
+            >
+              <Star className="h-5 w-5 fill-current" aria-hidden="true" />
+              View Google Reviews
+            </a>
           </section>
 
           {/* CTA */}

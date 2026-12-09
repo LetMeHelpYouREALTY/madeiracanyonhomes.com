@@ -127,7 +127,7 @@ export const FAQ_BY_PAGE_TYPE: Record<string, FAQ[]> = {
     {
       question: "What is the current Las Vegas market like for buyers?",
       answer:
-        "As of 2026, Las Vegas has about 2.1 months of inventory — a slight seller's advantage, but more balanced than the frenzy of 2021–2022. Well-priced homes under $500K still see multiple offers. Over $700K, buyers have more negotiating room. Dr. Jan adjusts strategy by price point and neighborhood.",
+        "As of late 2026, Southern Nevada months-of-supply readings are closer to a balanced-to-buyer market than the 2021–2022 frenzy — often near 5+ months depending on the cut. Well-priced homes under $500K can still move quickly; over $700K, buyers usually have more negotiating room. Dr. Jan adjusts strategy by price point and neighborhood — ask for a current inventory read.",
     },
     {
       question: "Do I need a pre-approval before I start looking?",

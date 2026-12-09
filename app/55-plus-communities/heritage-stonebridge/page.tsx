@@ -133,7 +133,7 @@ export default function HeritageAtStonebridgePage() {
                 <strong>Heritage at Stonebridge</strong> offers what larger 55+
                 communities can't—a boutique, guard-gated experience in one of
                 Las Vegas's most desirable locations. With just over 1,100
-                homes, this intimate community provides the security and
+                homes, this boutique community provides guard-gated entry and
                 exclusivity of a private enclave while still offering
                 resort-style amenities.
               </p>

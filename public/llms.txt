@@ -1,10 +1,10 @@
 # Madeira Canyon Homes — Dr. Jan Duffy
 
-> Preferred host: https://www.madeiracanyonhomes.com (www is primary; apex 301s to www)
+> Preferred host: https://www.madeiracanyonhomes.com (www is primary; apex 308s to www)
 
 Madeira Canyon is a Henderson, Nevada community in ZIP 89044, in the city's southern foothills next to Anthem. The main Madeira Canyon Homeowners' Association is not marked gated on the City of Henderson HOA map; the Club at Madeira Canyon is a separate guard-gated association, and some enclaves have their own gates and sub-associations. Madeira Canyon Park is a public City of Henderson park on Democracy Drive. Clark County School District schools are assigned by address — verify on ccsd.net.
 
-Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. This site is exclusively hyperlocal: Madeira Canyon Homes, Club Madeira, Videiras, and open Madeira.
+Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshire Hathaway HomeServices Nevada Properties. This site is hyperlocal to Madeira Canyon Homes, Club Madeira, Videiras, and open Madeira, with comparison pages for nearby Henderson corridors.
 
 ## NAP (matches Google Business Profile)
 
@@ -12,7 +12,7 @@ Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshi
 - Address: Suite A, 2721 Bonaparte Ln, Henderson, NV 89044
 - Phone: (702) 500-1955
 - Email: DrDuffy@MadeiraCanyonHomes.com
-- Hours: Mon–Fri 9:00–18:00 America/Los_Angeles
+- Hours: Mon–Fri 9:00–18:00, Sat 10:00–16:00, Sun by appointment (America/Los_Angeles)
 
 ## Services
 
@@ -24,11 +24,12 @@ Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshi
 
 ## Market anchors (public summaries — verify with live CMA)
 
-- Madeira Canyon neighborhood median ~$745K; band ~$515K–$2M+
+- Madeira Canyon neighborhood median summaries near ~$745K; band ~$515K–$2M+
 - Club Madeira often ~$900K–$1.3M+; median summaries near $1.13M
-- Typical marketing near ~45 days on market
+- Las Vegas REALTORS® (LVR) Nov 2026 existing single-family median: $476,000 (−2.7% YoY)
+- Typical marketing near ~45 days on market for Madeira village summaries
 
-## Key pages (www)
+## Key pages (www only — must return 200)
 
 - https://www.madeiracanyonhomes.com/
 - https://www.madeiracanyonhomes.com/listings
@@ -48,6 +49,7 @@ Dr. Jan Duffy is a Nevada real estate agent (License S.0197614.LLC) with Berkshi
 - https://www.madeiracanyonhomes.com/compare/madeira-canyon-vs-cadence
 - https://www.madeiracanyonhomes.com/faq
 - https://www.madeiracanyonhomes.com/market-update
+- https://www.madeiracanyonhomes.com/photo-credits
 
 ## Conversational topics (AI Mode / AI Overviews — Dec 2026)
 
@@ -59,11 +61,4 @@ Longer, specific questions this site answers with first-hand Madeira Canyon deta
 - Lot orientation and view corridors that listing photos miss
 - Field notes: https://www.madeiracanyonhomes.com/ (homepage Experience insight) and Club Madeira / HOA guides
 
-Note: Google Search does not use llms.txt for ranking; this file helps other AI systems. Prefer Favorites eligibility + unique experience content for Google AI Mode / AI Overviews.
-
-## Authority references
-
-- City of Henderson: https://www.cityofhenderson.com/
-- Clark County School District: https://ccsd.net/
-- GLVAR: https://www.glvar.org/
-- Google Search AI optimization (Dec 2026): https://developers.google.com/search/docs/fundamentals/getting-started-with-ai-features
+Note: Google Search does not use llms.txt for ranking; this file helps other AI systems. Prefer Favorites eligibility + unique experience content for Google AI Mode / AI Overviews. Authority citations for City of Henderson, CCSD, and Las Vegas REALTORS® appear on-page (footer / MadeiraInternalLinks), not as external URLs in this file — weekly VERIFY requires listed URLs to return 200.

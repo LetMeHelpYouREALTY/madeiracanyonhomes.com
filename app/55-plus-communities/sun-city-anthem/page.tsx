@@ -112,7 +112,7 @@ export default function SunCityAnthemPage() {
       <PageHero
         title={"Sun City Anthem"}
         subtitle={
-          "7,100+ homes. Mountain views. Henderson safety. Championship golf."
+          "7,100+ homes. Mountain views. Championship golf. Henderson 55+ living."
         }
         image={getHero("golf")}
       />

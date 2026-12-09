@@ -17,6 +17,24 @@ Local SEO heroes for MadeiraCanyonHomes.com. Prefer Nevada place photography ove
 
 From site `public/Image/` brand library. All rights reserved.
 
+## Illustrative / AI-inspired brand heroes (not MLS listings)
+
+These files are **illustrative brand imagery inspired by** Madeira Canyon / Club Madeira living. Alts and captions must disclose that — never present them as a specific address, gate photo, or active listing.
+
+| File                                              | Disclosure                         |
+| ------------------------------------------------- | ---------------------------------- |
+| `club-madeira-luxury-estate-pool-hero.jpg`        | Illustrative / AI-inspired brand   |
+| `club-madeira-gated-entrance-dusk.jpg`            | Illustrative / AI-inspired brand   |
+| `club-madeira-clubhouse-valley-night-view.jpg`    | Illustrative / AI-inspired brand   |
+| `madeira-canyon-buy-home-interior-views.jpg`      | Illustrative / AI-inspired brand   |
+| `madeira-canyon-sell-home-staged-kitchen.jpg`     | Illustrative / AI-inspired brand   |
+| `madeira-canyon-realtor-consultation-hero.jpg`    | Illustrative / AI-inspired brand   |
+| `madeira-canyon-home-valuation-exterior-hero.jpg` | Illustrative / AI-inspired brand   |
+| `madeira-canyon-market-streetscape-hero.jpg`      | Illustrative / AI-inspired brand   |
+| `madeira-canyon-luxury-home-dusk-hero.jpg`        | Illustrative / AI-inspired brand   |
+
+All rights reserved (site brand asset). See `/photo-credits#brand-license`.
+
 ## Wikimedia Commons (attribution required)
 
 | File                                               | Author                                                                             | License                                                         | Source                                                                                                                                             |
