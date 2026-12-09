@@ -34,12 +34,12 @@ function CreditRow({ row }: { row: ImageCredit }) {
             alt={row.title}
             width={96}
             height={64}
-            className="h-16 w-24 object-cover shrink-0 bg-slate-100"
+            className="h-16 w-24 shrink-0 bg-slate-100 object-cover"
             loading="lazy"
           />
           <div>
             <div className="font-medium">{row.title}</div>
-            <div className="text-xs text-slate-500 font-mono">{row.file}</div>
+            <div className="font-mono text-xs text-slate-500">{row.file}</div>
           </div>
         </div>
       </td>
@@ -95,8 +95,8 @@ function CreditTable({
   const rows = creditsByKind(kind);
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold text-slate-900 mb-4">{title}</h2>
-      <p className="text-sm text-slate-500 mb-3">{rows.length} images</p>
+      <h2 className="mb-4 text-2xl font-bold text-slate-900">{title}</h2>
+      <p className="mb-3 text-sm text-slate-500">{rows.length} images</p>
       <div className="overflow-x-auto border border-slate-200">
         <table className="w-full min-w-[720px] text-left text-sm">
           <thead className="bg-slate-900 text-white">
@@ -156,11 +156,11 @@ export default function PhotoCreditsPage() {
       />
       <main className="pb-16">
         <div className="container mx-auto max-w-5xl px-4 pt-10">
-          <p className="text-slate-600 mb-8 leading-relaxed">
+          <p className="mb-8 leading-relaxed text-slate-600">
             Content author for guides and market pages:{" "}
             <Link
               href="/about"
-              className="text-blue-700 hover:underline font-medium"
+              className="font-medium text-blue-700 hover:underline"
             >
               {agentInfo.name}
             </Link>
@@ -168,7 +168,7 @@ export default function PhotoCreditsPage() {
             Canyon | Homes by Dr Jan Duffy.
           </p>
 
-          <p className="text-sm text-slate-500 mb-10">
+          <p className="mb-10 text-sm text-slate-500">
             Registry: {imageCredits.length} hero files · {namedUnsplash.length}{" "}
             named Unsplash photographers · {creditsByKind("wikimedia").length}{" "}
             Wikimedia attributions
@@ -182,10 +182,10 @@ export default function PhotoCreditsPage() {
             id="brand-license"
             className="mb-12 scroll-mt-24 border border-slate-200 bg-slate-50 p-6"
           >
-            <h2 className="text-xl font-bold text-slate-900 mb-2">
+            <h2 className="mb-2 text-xl font-bold text-slate-900">
               Brand image license
             </h2>
-            <p className="text-sm text-slate-700 leading-relaxed mb-3">
+            <p className="mb-3 text-sm leading-relaxed text-slate-700">
               Site-original and Madeira Canyon–inspired brand photography
               credited to Madeira Canyon | Homes by Dr Jan Duffy is all rights
               reserved. Some hero assets are illustrative / AI-inspired brand
@@ -229,10 +229,10 @@ export default function PhotoCreditsPage() {
 
           {unresolved.length > 0 && (
             <section className="mb-12 border border-amber-200 bg-amber-50 p-6">
-              <h2 className="text-xl font-bold text-slate-900 mb-2">
+              <h2 className="mb-2 text-xl font-bold text-slate-900">
                 Pending named Unsplash authors
               </h2>
-              <p className="text-sm text-slate-600 mb-4">
+              <p className="mb-4 text-sm text-slate-600">
                 These files are licensed under the Unsplash License.
                 Photographer names will be added when the public Unsplash page
                 ID is confirmed — we do not invent credits.
@@ -257,7 +257,7 @@ export default function PhotoCreditsPage() {
           )}
 
           <section className="mb-10">
-            <h2 className="text-2xl font-bold text-slate-900 mb-3">
+            <h2 className="mb-3 text-2xl font-bold text-slate-900">
               Quick credit lines (Wikimedia)
             </h2>
             <ul className="space-y-2 text-sm text-slate-600">
@@ -280,7 +280,7 @@ export default function PhotoCreditsPage() {
               DrDuffy@MadeiraCanyonHomes.com
             </a>
             . Full machine-readable notes also live in{" "}
-            <code className="text-xs bg-slate-100 px-1">
+            <code className="bg-slate-100 px-1 text-xs">
               /images/hero/ATTRIBUTION.md
             </code>
             .
