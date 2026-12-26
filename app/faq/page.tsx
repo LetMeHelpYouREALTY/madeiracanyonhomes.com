@@ -51,7 +51,7 @@ const faqCategories = [
     faqs: [
       {
         q: "What do Madeira Canyon homes cost?",
-        a: `Public summaries put Madeira Canyon near a ${marketStats.madeiraCanyon.medianPriceFormatted} median (${marketStats.madeiraCanyon.priceBand} band). Club Madeira often lands near ${marketStats.clubMadeira.medianPriceFormatted} with a ${marketStats.clubMadeira.priceBand} public band. Verify with a live CMA.`,
+        a: `${marketStats.madeiraCanyon.salesLast12Months} Madeira Canyon homes sold from December 2025 through November 2026, at an average of ${marketStats.madeiraCanyon.averageSaleFormatted} (${marketStats.madeiraCanyon.source}). Homes in the guard-gated Club at Madeira Canyon usually sell higher than the open streets. Ask for sales on your street before you make an offer.`,
       },
       {
         q: "Do I need pre-approval before touring Club Madeira?",

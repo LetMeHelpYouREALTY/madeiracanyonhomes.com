@@ -4,7 +4,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Madeira Canyon Homes for Sale | Henderson NV | Dr Jan Duffy",
   description:
-    "Madeira Canyon homes for sale in Henderson NV and the Las Vegas valley — median near $745K (2026). Club Madeira, Madeira Canyon Park, Videiras. Call Dr. Jan Duffy (702) 500-1955.",
+    "Madeira Canyon homes for sale in Henderson NV and the Las Vegas valley — $922,600 average sale over the last 12 months. Club Madeira, Madeira Canyon Park, Videiras. Call Dr. Jan Duffy (702) 500-1955.",
   keywords: [
     "Madeira Canyon homes for sale",
     "Madeira Canyon Homes Henderson NV",
@@ -48,10 +48,10 @@ export default function MadeiraCanyonPage() {
         "Madeira Canyon Park",
       ]}
       stats={[
-        { label: "Median sale (12 mo)", value: "$745K" },
+        { label: "Average sale (12 mo)", value: "$922,600" },
         { label: "YoY change", value: "+8%" },
         { label: "Typical days on market", value: "45 days" },
-        { label: "Price band", value: "$515K–$2M+" },
+        { label: "Homes sold (12 mo)", value: "67" },
       ]}
       highlights={[
         "Master-planned Anthem Highlands location in ZIP 89044",
@@ -68,7 +68,7 @@ export default function MadeiraCanyonPage() {
         },
         {
           title: "Home types and price bands (2026)",
-          body: "Across Madeira Canyon, recent public market summaries put the 12-month median sale near $745,000 (about +8% year over year), with list medians near $755K. Non-gated sections often trade roughly $550K–$750K depending on square footage and upgrades. Guard-gated Videiras commonly runs about $800K–$1.25M. Club at Madeira (Club Madeira) typically ranges about $900K–$1.3M+ for elevated lots with valley and Strip views.",
+          body: "Across Madeira Canyon, 67 homes sold from December 2025 through November 2026 at an average of $922,600, and monthly medians ran from $675K to $1.28M (Rechat market data). Non-gated sections often trade roughly $550K–$750K depending on square footage and upgrades. Guard-gated Videiras commonly runs about $800K–$1.25M. Club at Madeira (Club Madeira) typically ranges about $900K–$1.3M+ for elevated lots with valley and Strip views.",
         },
         {
           title: "Amenities buyers ask about first",
@@ -77,9 +77,9 @@ export default function MadeiraCanyonPage() {
       ]}
       faqs={[
         {
-          question: "What is the median home price in Madeira Canyon in 2026?",
+          question: "What do Madeira Canyon homes sell for?",
           answer:
-            "Recent public summaries show a Madeira Canyon 12-month median sale near $745,000, up about 8% year over year, with average value estimates near $845K and roughly $296 per square foot. Club Madeira and Videiras listings often price higher than the broader neighborhood median.",
+            "From December 2025 through November 2026, 67 Madeira Canyon homes sold at an average of $922,600, or about $292 per square foot (Rechat market data). Club Madeira and Videiras homes usually sell higher than the open streets.",
         },
         {
           question: "Is Club Madeira the same as Madeira Canyon?",

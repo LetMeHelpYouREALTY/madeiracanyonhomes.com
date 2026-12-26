@@ -23,7 +23,7 @@ export default function SellingMadeiraCanyonGuidePage() {
       title="Selling Madeira Canyon Homes"
       path="/guides/selling-madeira-canyon"
       h1="How to Sell Your Home in Madeira Canyon"
-      intro="A practical seller checklist for Madeira Canyon, Club Madeira, and Videiras — priced against 2026 solds near the $745K neighborhood median and higher Club Madeira bands."
+      intro="A practical seller checklist for Madeira Canyon, Club Madeira, and Videiras — priced against your village's sales, not the $922,600 neighborhood average."
       description="HowTo and FAQ guide for selling homes in Madeira Canyon and Club Madeira, Henderson, NV."
       keywords={[
         "sell Madeira Canyon",
@@ -57,7 +57,7 @@ export default function SellingMadeiraCanyonGuidePage() {
           },
           {
             name: "Negotiate repairs and close",
-            text: "Use inspection responses that protect what you walk away with. Typical Madeira Canyon marketing time recently averages near 45 days before sale in public summaries—your timeline will vary by price and condition.",
+            text: "Use inspection responses that protect what you walk away with. Madeira Canyon homes that sold over the last 12 months took about 33 days on average (Rechat market data). Your timeline will vary by price and condition.",
           },
         ],
       }}
@@ -75,7 +75,7 @@ export default function SellingMadeiraCanyonGuidePage() {
         {
           question: "What is my Madeira Canyon home worth?",
           answer:
-            "It depends on village, view, and condition. Neighborhood medians near $745K are a starting point only. Club Madeira homes often support $900K–$1.3M+ when updates and views align. Request a CMA at (702) 500-1955.",
+            "It depends on village, view, and condition. The $922,600 average sale over the last 12 months is a starting point only. Club Madeira homes often support $900K–$1.3M+ when updates and views align. Request a CMA at (702) 500-1955.",
         },
         {
           question: "How do I sell if I live out of state?",

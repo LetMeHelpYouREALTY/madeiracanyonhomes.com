@@ -47,7 +47,7 @@ const buyerSchema = {
 const steps = [
   {
     title: "Pre-approve for Madeira Canyon price bands",
-    body: "Club Madeira often lands near $900K–$1.3M+; open Madeira and mid villages span roughly $515K–$1M. Know your ceiling before touring gated villages.",
+    body: "Club Madeira often lands near $900K–$1.3M+; open Madeira streets usually sell for less. Know your ceiling before touring gated villages.",
   },
   {
     title: "Match village to square footage and elevation",
@@ -63,7 +63,7 @@ const steps = [
   },
   {
     title: "Close near Madeira Canyon",
-    body: "Typical Madeira Canyon marketing near 45 days in public summaries — your timeline varies. We coordinate lender, title, and keys with a Madeira Canyon specialist.",
+    body: "Madeira Canyon homes that sold in the last 12 months took about 33 days on average — your timeline varies. We coordinate lender, title, and keys with a Madeira Canyon specialist.",
   },
 ];
 
@@ -88,21 +88,21 @@ export default function BuyersPage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-3 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Neighborhood median
+                Average sale price
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.averageSaleFormatted}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {mc.yearOverYearChange} YoY · public summaries
+                {mc.period} · {mc.source}
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Price band
+                Monthly medians
               </p>
-              <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.priceBand}
+              <p className="font-display text-2xl text-[var(--mc-ink)]">
+                {mc.monthlyMedianRange}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
                 Open Madeira to Club Madeira

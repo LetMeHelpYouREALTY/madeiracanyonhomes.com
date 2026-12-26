@@ -4,7 +4,7 @@ import MadeiraFunnelNeighborhood from "@/components/seo/MadeiraFunnelNeighborhoo
 export const metadata: Metadata = {
   title: "Summerlin vs Madeira Canyon | Henderson Homes Comparison",
   description:
-    "Comparing Summerlin to Madeira Canyon Homes? See Club Madeira, prices near $745K median, and why Henderson 89044 may fit. Call (702) 500-1955.",
+    "Comparing Summerlin to Madeira Canyon Homes? See Club Madeira, a $922,600 average sale over the last 12 months, and why Henderson 89044 may fit. Call (702) 500-1955.",
   keywords: [
     "Summerlin vs Madeira Canyon",
     "Madeira Canyon Homes",
@@ -26,7 +26,7 @@ export default function SummerlinPage() {
       contrast="Summerlin is a large west-valley master plan near Red Rock. Madeira Canyon is an elevated Henderson (89044) community with Club Madeira, Madeira Canyon Park, and Anthem Highlands access — this site specializes only in Madeira Canyon Homes."
       whyMadeira={[
         "Club Madeira guard-gated village with valley and Strip night views",
-        "Neighborhood median near $745K with a $515K–$2M+ public band — verify with a live CMA",
+        "Madeira Canyon average sale $922,600, Dec 2025–Nov 2026 (Rechat market data) — verify with a live CMA",
         "Local office inside the Madeira Canyon community footprint",
         "HOA packets for Club Madeira vs open Madeira before you write an offer",
       ]}
@@ -39,7 +39,7 @@ export default function SummerlinPage() {
         {
           question: "Is Madeira Canyon cheaper than Summerlin?",
           answer:
-            "Medians overlap by product. Public Madeira Canyon summaries sit near $745K; Club Madeira often $900K–$1.3M+. Summerlin village medians vary widely. Compare same bed/bath and HOA, not citywide averages.",
+            "Medians overlap by product. Madeira Canyon homes averaged $922,600 over the 12 months to November 2026 (Rechat market data); Club Madeira often $900K–$1.3M+. Summerlin village medians vary widely. Compare same bed/bath and HOA, not citywide averages.",
         },
         {
           question: "Can Dr. Jan help if I started shopping Summerlin?",

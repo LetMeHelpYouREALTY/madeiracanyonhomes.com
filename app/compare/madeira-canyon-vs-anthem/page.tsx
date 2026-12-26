@@ -35,7 +35,7 @@ export default function MadeiraVsAnthemPage() {
         },
         {
           factor: "Pricing",
-          left: "Median near $745K; Club Madeira higher",
+          left: "Average sale $922,600 (12 mo); Club Madeira higher",
           right: "Wide band depending on which Anthem village you mean",
         },
         {

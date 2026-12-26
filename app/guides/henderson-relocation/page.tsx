@@ -63,7 +63,7 @@ export default function HendersonRelocationGuidePage() {
       sections={[
         {
           title: "Cost anchors relocators ask for",
-          body: "Plan housing around recent Madeira Canyon medians near $745K, or $900K–$1.3M+ for many Club Madeira homes, plus HOA, utilities, and insurance. Nevada has no state income tax; still model closing costs and furniture shipping separately from the mortgage payment.",
+          body: "Plan housing around a Madeira Canyon average sale of $922,600 over the last 12 months, or $900K–$1.3M+ for many Club Madeira homes, plus HOA, utilities, and insurance. Nevada has no state income tax; still model closing costs and furniture shipping separately from the mortgage payment.",
         },
         {
           title: "Schools and addresses",

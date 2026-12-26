@@ -61,7 +61,7 @@ const highlights = [
 
 export default function LuxuryHomesPage() {
   const hero = getHero("luxuryClub");
-  const club = marketStats.clubMadeira;
+  const mc = marketStats.madeiraCanyon;
 
   return (
     <>
@@ -80,18 +80,24 @@ export default function LuxuryHomesPage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-3 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club Madeira median
+                Madeira Canyon average sale
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {club.medianPriceFormatted}
+                {mc.averageSaleFormatted}
+              </p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                {mc.period} · {mc.source}
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Public price band
+                Monthly medians
               </p>
-              <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {club.priceBand}
+              <p className="font-display text-2xl text-[var(--mc-ink)]">
+                {mc.monthlyMedianRange}
+              </p>
+              <p className="text-sm text-[var(--mc-ink-muted)]">
+                Ask for Club at Madeira Canyon sales by street
               </p>
             </div>
             <div className="flex flex-col justify-center">

@@ -69,7 +69,6 @@ const factors = [
 export default function HomeValuationPage() {
   const hero = getHero("valuation");
   const mc = marketStats.madeiraCanyon;
-  const club = marketStats.clubMadeira;
 
   return (
     <>
@@ -88,18 +87,18 @@ export default function HomeValuationPage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid sm:grid-cols-3 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Neighborhood median
+                Average sale price
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.averageSaleFormatted}
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club Madeira
+                Homes sold
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {club.medianPriceFormatted}
+                {mc.salesLast12Months}
               </p>
             </div>
             <div>
@@ -112,7 +111,7 @@ export default function HomeValuationPage() {
             </div>
           </div>
           <p className="text-xs text-[var(--mc-ink-muted)] mt-3">
-            Public summaries {marketStats.lastUpdated}. Verify with a live CMA
+            Madeira Canyon, {mc.period}. Source: {mc.source}. Verify with a live CMA
             before listing a specific address.
           </p>
         </section>

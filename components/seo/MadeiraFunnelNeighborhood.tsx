@@ -83,13 +83,13 @@ export default function MadeiraFunnelNeighborhood({
           <div className="grid sm:grid-cols-2 gap-4 mb-10 bg-white border border-[var(--mc-stone)]/25 p-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold">
-                Madeira Canyon median
+                Madeira Canyon average sale
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.averageSaleFormatted}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {mc.priceBand} · public summaries
+                {mc.period} · {mc.source}
               </p>
             </div>
             <div className="flex flex-col justify-center gap-2">

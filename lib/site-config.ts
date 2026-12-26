@@ -63,26 +63,24 @@ export const officeInfo = {
   phoneTel: "tel:+17025001955",
 };
 
-// Market Statistics — Madeira Canyon village summaries (public, Dec 2026)
-// Verify with a live CMA before quoting a specific address.
+// Market Statistics — Madeira Canyon, from Rechat market data (all
+// residential), read 2026-12-26, for the 12 months Dec 2025–Nov 2026.
+// averageSale = total sales volume / homes sold. daysOnMarket and
+// pricePerSqFt are the monthly figures weighted by homes sold that month.
+// Monthly sales are too few for a steady monthly median, so none is quoted.
+// Rechat has no separate area for the Club at Madeira Canyon, so the Club
+// gets no figures of its own.
 export const marketStats = {
   lastUpdated: "December 2026",
   madeiraCanyon: {
-    medianPrice: 745000,
-    medianPriceFormatted: "$745K",
-    yearOverYearChange: "+8%",
-    daysOnMarket: 45,
-    priceBand: "$515K–$2M+",
-    pricePerSqFt: 296,
-    note: "Public 12-mo neighborhood median; Club Madeira and Videiras often trade higher.",
-  },
-  clubMadeira: {
-    medianPrice: 1130000,
-    medianPriceFormatted: "$1.13M",
-    yearOverYearChange: "+2%",
-    daysOnMarket: 45,
-    priceBand: "$900K–$1.3M+",
-    note: "The Club at Madeira Canyon — Q2 2026 public market summaries.",
+    period: "Dec 2025–Nov 2026",
+    source: "Rechat market data",
+    salesLast12Months: 67,
+    averageSale: 922600,
+    averageSaleFormatted: "$922,600",
+    daysOnMarket: 33,
+    pricePerSqFt: 292,
+    monthlyMedianRange: "$675K to $1.28M",
   },
   // Valley figures (Las Vegas valley-wide, not Madeira Canyon): Las Vegas
   // REALTORS® November 2026 statistics, released 2026-12-08:
@@ -108,28 +106,15 @@ export const marketStats = {
     activeListingsYearAgo: 29,
     salesLast12Months: 67,
   },
+  // Henderson city: Rechat market data (all residential), November 2026,
+  // read 2026-12-26.
   henderson: {
-    medianPrice: 489990,
-    medianPriceFormatted: "$490,000",
-    yearOverYearChange: "-3.0%",
-    daysOnMarket: 35,
-    activeListings: 1922,
-    sourceNote: "Henderson city closed median summaries, Nov 2026",
-  },
-  summerlin: {
-    medianPrice: 625000,
-    medianPriceFormatted: "$625,000",
-    yearOverYearChange: "verify with CMA",
-    daysOnMarket: 22,
-    luxuryMedian: 1200000,
-    luxuryMedianFormatted: "$1.2M",
-  },
-  luxury: {
-    medianPrice: 1200000,
-    medianPriceFormatted: "$1.2M",
-    activeListings: 890,
-    daysOnMarket: 45,
-    pricePerSqFt: 385,
+    medianPrice: 472375,
+    medianPriceFormatted: "$472,375",
+    yearOverYearChange: "-6.5%",
+    daysOnMarket: 37,
+    homesSold: 238,
+    sourceNote: "Rechat market data, Henderson, November 2026",
   },
 };
 

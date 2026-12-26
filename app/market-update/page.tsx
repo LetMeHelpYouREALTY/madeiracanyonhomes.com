@@ -47,7 +47,6 @@ const articleSchema = {
 export default function MarketUpdatePage() {
   const hero = getHero("market");
   const mc = marketStats.madeiraCanyon;
-  const club = marketStats.clubMadeira;
 
   return (
     <>
@@ -58,7 +57,7 @@ export default function MarketUpdatePage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon market update"
-        subtitle={`Club Madeira and open Madeira stats — ${marketStats.lastUpdated}. Not a Las Vegas Valley average.`}
+        subtitle={`Madeira Canyon home sales, ${marketStats.madeiraCanyon.period}. Not a Las Vegas Valley average.`}
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">
@@ -66,24 +65,24 @@ export default function MarketUpdatePage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Madeira median
+                Homes sold
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.salesLast12Months}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {mc.yearOverYearChange} YoY
+                12 months
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club Madeira
+                Average sale price
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {club.medianPriceFormatted}
+                {mc.averageSaleFormatted}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {club.yearOverYearChange} YoY
+                12 months
               </p>
             </div>
             <div>
@@ -96,10 +95,10 @@ export default function MarketUpdatePage() {
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club price band
+                Price per sq ft
               </p>
               <p className="font-display text-2xl text-[var(--mc-ink)]">
-                {club.priceBand}
+                ${mc.pricePerSqFt}
               </p>
             </div>
           </div>
@@ -112,31 +111,33 @@ export default function MarketUpdatePage() {
           </h2>
           <div className="space-y-4 text-[var(--mc-ink-muted)] leading-relaxed">
             <p>
-              Public 12-month summaries put Madeira Canyon near a{" "}
+              From December 2025 through November 2026,{" "}
               <strong className="text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.salesLast12Months} Madeira Canyon homes sold
               </strong>{" "}
-              neighborhood median with a broad{" "}
-              <strong className="text-[var(--mc-ink)]">{mc.priceBand}</strong>{" "}
-              band. Club Madeira typically clears higher — about{" "}
+              at an average of{" "}
               <strong className="text-[var(--mc-ink)]">
-                {club.medianPriceFormatted}
-              </strong>{" "}
-              in recent public Club summaries, with active luxury lists often
-              clustering in the {club.priceBand} range.
+                {mc.averageSaleFormatted}
+              </strong>
+              . Monthly medians ran from{" "}
+              <strong className="text-[var(--mc-ink)]">
+                {mc.monthlyMedianRange}
+              </strong>
+              , because a month often has only a few sales and the guard-gated
+              Club at Madeira Canyon homes sell higher than the open streets.
             </p>
             <p>
-              Marketing time near{" "}
+              Homes that sold took about{" "}
               <strong className="text-[var(--mc-ink)]">
                 {mc.daysOnMarket} days
               </strong>{" "}
-              means well-priced Club Madeira and remodeled open Madeira homes
-              still move — overpriced view lots sit. We pull same-pocket solds
-              before every pricing call.
+              on average. Seventeen homes were for sale in November 2026,
+              against 29 a year earlier, so buyers have fewer to choose from.
+              We pull sales on your street before every pricing call.
             </p>
             <p>
-              {mc.note} {club.note} Always verify with a live CMA for a specific
-              address.
+              Source: {mc.source}, all homes, {mc.period}. Always verify with a
+              live CMA for a specific address.
             </p>
           </div>
 

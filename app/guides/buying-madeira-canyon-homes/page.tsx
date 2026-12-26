@@ -23,7 +23,7 @@ export default function BuyingMadeiraCanyonGuidePage() {
       title="Buying Madeira Canyon Homes"
       path="/guides/buying-madeira-canyon-homes"
       h1="How to Buy a Home in Madeira Canyon (2026)"
-      intro="A clear, citation-ready process for buying in Madeira Canyon, Club Madeira, or Videiras — from pre-approval through keys. Median Madeira Canyon sales recently near $745K; Club Madeira often $900K–$1.3M+."
+      intro="A clear, citation-ready process for buying in Madeira Canyon, Club Madeira, or Videiras — from pre-approval through keys. Madeira Canyon homes averaged $922,600 over the 12 months to November 2026; Club Madeira often $900K–$1.3M+."
       description="Step-by-step guide to buying Madeira Canyon and Club Madeira homes in Henderson, NV with FAQ and HowTo schema."
       keywords={[
         "Madeira Canyon homes",
@@ -39,7 +39,7 @@ export default function BuyingMadeiraCanyonGuidePage() {
         steps: [
           {
             name: "Get pre-approved for Henderson pricing",
-            text: "Target a comfortable payment including HOA, insurance, and Nevada property tax. Club Madeira budgets often need room above the broader Madeira Canyon median near $745K.",
+            text: "Target a comfortable payment including HOA, insurance, and Nevada property tax. Club Madeira budgets often need room above the Madeira Canyon average sale of $922,600.",
             url: "/buyers",
           },
           {

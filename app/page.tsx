@@ -41,7 +41,6 @@ export default async function Home() {
   const clubHero = getHero("clubMadeiraClubhouse");
   const faqs = madeiraCanyonHomeFaqs;
   const mc = marketStats.madeiraCanyon;
-  const club = marketStats.clubMadeira;
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -250,11 +249,10 @@ export default async function Home() {
               The Club at Madeira Canyon — gated resort living inside Madeira
             </h2>
             <p className="text-lg text-white/85 mb-8 max-w-2xl leading-relaxed">
-              Guard-gated village of roughly 546 homes with clubhouse, pool, and
-              valley night views. Public Q2 2026 summaries show Club Madeira
-              medians near {club.medianPriceFormatted} with typical marketing
-              near {club.daysOnMarket} days — confirm every address with a live
-              CMA.
+              A guard-gated village inside Madeira Canyon with its own
+              clubhouse, pool and valley night views, and its own homeowners
+              association. Ask for Club sales on your street before you price
+              or write an offer.
             </p>
             <div className="flex flex-wrap gap-4">
               <Link
@@ -279,29 +277,29 @@ export default async function Home() {
               Madeira Canyon real estate market snapshot
             </h2>
             <p className="text-center text-white/60 mb-12 text-sm">
-              Public summaries · {marketStats.lastUpdated} · verify before offer
+              {mc.period} · Source: {mc.source}
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
               {[
                 {
-                  value: mc.medianPriceFormatted,
-                  label: "Madeira median sale",
-                  sub: mc.yearOverYearChange + " YoY",
+                  value: String(mc.salesLast12Months),
+                  label: "Homes sold",
+                  sub: "12 months",
                 },
                 {
-                  value: String(mc.daysOnMarket),
-                  label: "Typical days on market",
-                  sub: "Neighborhood average",
+                  value: mc.averageSaleFormatted,
+                  label: "Average sale price",
+                  sub: "12 months",
                 },
                 {
-                  value: club.medianPriceFormatted,
-                  label: "Club Madeira median",
-                  sub: club.priceBand,
+                  value: `~${mc.daysOnMarket}`,
+                  label: "Days on market",
+                  sub: "12-month average",
                 },
                 {
                   value: `$${mc.pricePerSqFt}`,
-                  label: "Approx. $/sq ft",
-                  sub: "Public summaries",
+                  label: "Price per sq ft",
+                  sub: "12-month average",
                 },
               ].map(({ value, label, sub }) => (
                 <div key={label} className="text-center">
@@ -332,6 +330,40 @@ export default async function Home() {
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
+          </div>
+        </section>
+
+        <section className="bg-[var(--mc-paper)] py-20 md:py-24">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <p className="text-sm uppercase tracking-[0.2em] text-[var(--mc-copper-text)] mb-3 font-semibold">
+              Madeira Canyon Park
+            </p>
+            <h2 className="font-display text-3xl md:text-4xl text-[var(--mc-ink)] mb-4 max-w-3xl">
+              The city park at the center of Madeira Canyon
+            </h2>
+            <p className="text-lg text-[var(--mc-ink-muted)] mb-10 max-w-3xl leading-relaxed">
+              Madeira Canyon Park sits at 2390 Democracy Drive, Henderson, NV
+              89044, beside Wallin Elementary School. The City of Henderson
+              runs it, and it is open daily from 6 a.m. to 10 p.m.
+            </p>
+            <ul className="grid sm:grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-3 text-[var(--mc-ink)]">
+              {[
+                "Ball field and multi-purpose fields",
+                "Tennis and basketball courts",
+                "Splash pad and playground",
+                "Walking course and trails",
+                "Picnic shelters and barbecues",
+                "Open grass area and restrooms",
+              ].map((item) => (
+                <li key={item} className="border-l-2 border-[var(--mc-copper)] pl-3">
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-[var(--mc-ink-muted)] mt-8">
+              Source: City of Henderson, Madeira Canyon Park listing, read
+              December 2026. Picnic shelters can be reserved through the city.
+            </p>
           </div>
         </section>
 

@@ -24,7 +24,7 @@ export default function MadeiraVsInspiradaPage() {
       rows={[
         {
           factor: "Recent price anchor",
-          left: "Neighborhood median sale near $745K; Club Madeira often $900K–$1.3M+",
+          left: "Average sale $922,600 over 12 months; Club Madeira often $900K–$1.3M+",
           right:
             "Community median often cited near $525K; new construction commonly $450K–$750K",
         },

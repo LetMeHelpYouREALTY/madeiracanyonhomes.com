@@ -49,7 +49,7 @@ const services = [
     icon: Home,
     title: "Buy a Madeira Canyon home",
     href: "/buyers",
-    body: "Village-matched tours for Club Madeira, Videiras, and open Madeira. Pre-approval aligned to the $515K–$2M+ band — not a valley-wide feed.",
+    body: "Village-matched tours for Club Madeira, Videiras, and open Madeira. Pre-approval aligned to the village you want — not a valley-wide feed.",
   },
   {
     icon: TrendingUp,
@@ -80,7 +80,6 @@ const services = [
 export default function ServicesPage() {
   const hero = getHero("services");
   const mc = marketStats.madeiraCanyon;
-  const club = marketStats.clubMadeira;
 
   return (
     <>
@@ -99,24 +98,24 @@ export default function ServicesPage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-2 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Madeira Canyon median
+                Madeira Canyon average sale
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {mc.medianPriceFormatted}
+                {mc.averageSaleFormatted}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {mc.yearOverYearChange} YoY · ~{mc.daysOnMarket} DOM
+                About {mc.daysOnMarket} days on market · 12 months
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club Madeira band
+                Homes sold
               </p>
               <p className="font-display text-3xl text-[var(--mc-ink)]">
-                {club.priceBand}
+                {mc.salesLast12Months}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                Public summaries · {marketStats.lastUpdated}
+                {mc.period} · {mc.source}
               </p>
             </div>
           </div>

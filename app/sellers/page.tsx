@@ -62,7 +62,6 @@ const steps = [
 export default function SellersPage() {
   const hero = getHero("madeiraCanyonSell");
   const mc = marketStats.madeiraCanyon;
-  const club = marketStats.clubMadeira;
 
   return (
     <>
@@ -81,22 +80,22 @@ export default function SellersPage() {
           <div className="bg-white border border-[var(--mc-stone)]/25 p-6 md:p-8 grid md:grid-cols-3 gap-6">
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Madeira median
+                Average sale price
               </p>
-              <p className="font-display text-3xl">{mc.medianPriceFormatted}</p>
+              <p className="font-display text-3xl">{mc.averageSaleFormatted}</p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                Public 12-mo summaries · {mc.yearOverYearChange}
+                {mc.period} · {mc.source}
               </p>
             </div>
             <div>
               <p className="text-xs uppercase tracking-widest text-[var(--mc-copper-text)] font-semibold mb-1">
-                Club Madeira median
+                Homes sold
               </p>
               <p className="font-display text-3xl">
-                {club.medianPriceFormatted}
+                {mc.salesLast12Months}
               </p>
               <p className="text-sm text-[var(--mc-ink-muted)]">
-                {club.priceBand}
+                Madeira Canyon, 12 months
               </p>
             </div>
             <div className="flex flex-col justify-center gap-3">
@@ -121,9 +120,9 @@ export default function SellersPage() {
             How we sell Madeira Canyon Homes
           </h2>
           <p className="text-[var(--mc-ink-muted)] mb-10 max-w-2xl">
-            Typical Madeira Canyon marketing time recently averages near{" "}
-            {mc.daysOnMarket} days in public summaries — your timeline varies by
-            price and condition.
+            Madeira Canyon homes that sold over the last 12 months took about{" "}
+            {mc.daysOnMarket} days on average ({mc.source}). Your timeline
+            depends on price and condition.
           </p>
           <ol className="space-y-8">
             {steps.map((step, i) => (

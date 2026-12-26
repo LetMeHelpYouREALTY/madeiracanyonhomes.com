@@ -170,7 +170,7 @@ const faqs = [
   {
     question: "What else does Madeira Canyon offer besides schools?",
     answer:
-      "Madeira Canyon and Club Madeira in ZIP 89044 include Madeira Canyon Park (fields, tennis, splash pad), trail access toward Black Mountain and Sloan, Videiras and Club Madeira gated villages, and Anthem Highlands shopping about two miles north. Recent neighborhood medians have been near $745K. Learn more on the Madeira Canyon homes page.",
+      "Madeira Canyon and Club Madeira in ZIP 89044 include Madeira Canyon Park (fields, tennis, splash pad), trail access toward Black Mountain and Sloan, Videiras and Club Madeira gated villages, and Anthem Highlands shopping about two miles north. Homes averaged $922,600 over the 12 months to November 2026 (Rechat market data). Learn more on the Madeira Canyon homes page.",
   },
 ];
 
@@ -372,8 +372,8 @@ export default function MadeiraCanyonSchoolsPage() {
                 square footage (often 1,800–3,500+), gated villages such as
                 Videiras and Club Madeira, Madeira Canyon Park amenities, and
                 commute times of about 30–45 minutes to the Las Vegas Strip.
-                Recent public summaries put the 12-month median sale near
-                $745,000.
+                From December 2025 through November 2026, 67 homes sold at
+                an average of $922,600 (Rechat market data).
               </p>
               <div className="flex flex-wrap gap-3">
                 <Link

@@ -26,7 +26,7 @@ const neighborhoods = [
   {
     name: "Madeira Canyon",
     slug: "madeira-canyon",
-    medianPrice: "$745,000",
+    medianPrice: "$922,600 avg. sale",
     priceChange: "verify CMA",
     description:
       "Primary focus: elevated Anthem Highlands living, Madeira Canyon Park, Club Madeira & Videiras",

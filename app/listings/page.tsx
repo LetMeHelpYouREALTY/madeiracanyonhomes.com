@@ -61,7 +61,7 @@ export default function ListingsPage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon Homes for Sale"
-        subtitle={`Live Madeira Canyon and Club at Madeira Canyon (Club Madeira) listings in Henderson NV — neighborhood median near ${mc.medianPriceFormatted}. Filter by bed, bath, and village.`}
+        subtitle={`Live Madeira Canyon and Club at Madeira Canyon (Club Madeira) listings in Henderson NV — average sale ${mc.averageSaleFormatted} over the last 12 months. Filter by bed, bath, and village.`}
         image={hero}
       />
       <main className="pb-16 bg-[var(--mc-paper)]">

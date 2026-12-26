@@ -224,7 +224,7 @@ export const gbpFAQs = [
   {
     question: "What is the average home price in Las Vegas in 2026?",
     answer:
-      "Per Las Vegas REALTORS® MLS stats for November 2026, the Southern Nevada existing single-family median sale price was $476,000 (−2.7% year-over-year). Henderson city medians are typically near the high $480Ks; Madeira Canyon village summaries often run higher (neighborhood medians near ~$745K; Club Madeira often ~$900K–$1.3M+). Call Dr. Jan for a live CMA — figures move monthly.",
+      "Per Las Vegas REALTORS® MLS stats for November 2026, the Southern Nevada existing single-family median sale price was $476,000 (−2.7% year-over-year). Henderson's median was $472,375 that month (Rechat market data); Madeira Canyon homes averaged $922,600 over the 12 months to November 2026 (Rechat market data). Call Dr. Jan for a live CMA — figures move monthly.",
   },
   {
     question: "Does Dr. Jan work with first-time home buyers?",
