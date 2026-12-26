@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   title:
     "Las Vegas Real Estate Market Report November 2026 | Dr. Jan Duffy, REALTOR®",
   description:
-    "Get the latest Las Vegas real estate market statistics for November 2026 (LVR). Median prices, days on market, inventory levels, and expert analysis from Dr. Jan Duffy.",
+    "Las Vegas valley housing numbers for November 2026 from Las Vegas REALTORS®, plus Madeira Canyon listing and sales counts from Rechat market data. Expert analysis from Dr. Jan Duffy.",
   keywords: [
     "Las Vegas real estate market",
     "Las Vegas home prices 2026",
@@ -40,7 +40,9 @@ const reportSchema = {
     name: "Dr. Jan Duffy",
     worksFor: "Berkshire Hathaway HomeServices Nevada Properties",
   },
-  datePublished: "2026-01-23",
+  datePublished: "2026-12-26",
+  isBasedOn:
+    "https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf",
   about: {
     "@type": "Place",
     name: "Las Vegas, Nevada",
@@ -66,48 +68,64 @@ export default function MarketReportPage() {
 
           {/* Key Stats Overview */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-6xl mx-auto">
-            <h2 className="text-2xl font-bold mb-8 text-center">
-              Las Vegas Market Snapshot | November 2026 (LVR)
+            <h2 className="text-2xl font-bold mb-2 text-center">
+              Las Vegas Valley Market, November 2026
             </h2>
+            <p className="text-slate-400 text-sm text-center mb-8">
+              Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®.
+              These are valley-wide figures, not Madeira Canyon&apos;s.
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8">
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
                   $476,000
                 </div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
-                <div className="flex items-center justify-center mt-1 text-red-400 text-sm">
+                <div className="text-slate-300 text-sm">
+                  Median Single-Family Price
+                </div>
+                <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
                   <TrendingDown className="h-4 w-4 mr-1" />
-                  −2.7% YoY
+                  Down 2.7% from a year ago
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  35
+                  69.2%
                 </div>
-                <div className="text-slate-300 text-sm">Days on Market</div>
+                <div className="text-slate-300 text-sm">
+                  Homes Sold Within 60 Days
+                </div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  Varies by village
+                  59.8% of condos and townhomes
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  4,850
+                  7,753
                 </div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-slate-300 text-sm">
+                  Single-Family Homes for Sale
+                </div>
                 <div className="flex items-center justify-center mt-1 text-yellow-400 text-sm">
-                  +12% YoY
+                  Up 10.2% from a year ago
                 </div>
               </div>
               <div className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-blue-400 mb-2">
-                  5.3
+                  Nearly 7
                 </div>
-                <div className="text-slate-300 text-sm">Months Inventory</div>
+                <div className="text-slate-300 text-sm">Months of Supply</div>
                 <div className="flex items-center justify-center mt-1 text-slate-400 text-sm">
-                  More balanced market
+                  Five months a year ago
                 </div>
               </div>
             </div>
+            <p className="text-slate-300 text-sm text-center max-w-3xl mx-auto mt-8">
+              In Madeira Canyon itself, 17 homes were listed for sale in
+              November 2026, down from 29 a year earlier, and 67 sold over the
+              12 months ending November 2026. Monthly sales here are too few for
+              a steady median price. Source: Rechat market data, November 2026.
+            </p>
           </section>
 
           {/* Area Breakdown */}
@@ -117,13 +135,6 @@ export default function MarketReportPage() {
             </h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {[
-                {
-                  area: "Las Vegas (Overall)",
-                  median: "$476,000",
-                  change: "-2.7%",
-                  dom: 35,
-                  trend: "down",
-                },
                 {
                   area: "Henderson",
                   median: "$490,000",
@@ -303,11 +314,11 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "Should I wait for prices to drop?",
-                  a: "Valley medians cooled in late 2026 (−2.7% YoY for existing SFH per LVR). Madeira Canyon and Club Madeira still trade on local solds, not the city average. Waiting for a bigger drop can cost more in missed inventory than it saves — ask for a live CMA.",
+                  a: "Valley medians cooled in late 2026 (the November median single-family price was $476,000, down 2.7% from a year ago, per Las Vegas REALTORS®). Madeira Canyon and Club Madeira still trade on local solds, not the city average. Waiting for a bigger drop can cost more in missed inventory than it saves — ask for a live CMA.",
                 },
                 {
                   q: "Is this a buyer's or seller's market?",
-                  a: "With months of supply nearer 5+, Southern Nevada is closer to balanced than the early-2020s seller frenzy. Pricing and condition still matter street by street — ask for a live CMA.",
+                  a: "Las Vegas REALTORS® reported nearly a seven-month supply valley-wide in November 2026, above the roughly six months usually called balanced. Buyers have more homes to choose from and more room to negotiate, and prices are slightly below last year. Pricing and condition still matter street by street — ask for a live CMA.",
                 },
                 {
                   q: "What's happening with interest rates?",
@@ -344,7 +355,8 @@ export default function MarketReportPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: November 2026 (LVR)
+          Last Updated: December 2026 · Valley figures: Las Vegas REALTORS®,
+          November 2026 · Madeira Canyon counts: Rechat market data
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/market-report" />

@@ -313,6 +313,16 @@ export default async function Home() {
                 </div>
               ))}
             </div>
+            <p className="text-center text-white/70 text-sm max-w-3xl mx-auto mt-10">
+              Madeira Canyon had{" "}
+              {marketStats.madeiraCanyonRechat.activeListings} homes listed for
+              sale in {marketStats.madeiraCanyonRechat.period} (
+              {marketStats.madeiraCanyonRechat.activeListingsYearAgo} a year
+              earlier) and {marketStats.madeiraCanyonRechat.salesLast12Months}{" "}
+              sales over the 12 months ending then. Source:{" "}
+              {marketStats.madeiraCanyonRechat.source},{" "}
+              {marketStats.madeiraCanyonRechat.period}.
+            </p>
             <div className="text-center mt-10">
               <Link
                 href="/home-valuation"

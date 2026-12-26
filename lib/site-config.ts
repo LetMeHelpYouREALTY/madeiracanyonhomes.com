@@ -84,17 +84,29 @@ export const marketStats = {
     priceBand: "$900K–$1.3M+",
     note: "The Club at Madeira Canyon — Q2 2026 public market summaries.",
   },
-  // Valley figures: Las Vegas REALTORS® (LVR) Nov 2026 existing single-family
-  // median — Fox5 / Review-Journal reporting 2026-12-08. Verify before quoting.
+  // Valley figures (Las Vegas valley-wide, not Madeira Canyon): Las Vegas
+  // REALTORS® November 2026 statistics, released 2026-12-08:
+  // https://members.lasvegasrealtor.com/statistics/pdf/2026-11-GLVAR-Article.pdf
   lasVegas: {
     medianPrice: 476000,
     medianPriceFormatted: "$476,000",
-    yearOverYearChange: "-2.7%",
-    daysOnMarket: 35,
-    activeListings: 4850,
-    closedSales: 1299,
-    inventoryMonths: 5.3,
-    sourceNote: "LVR MLS existing single-family median, Nov 2026",
+    priceChange: "Down 2.7% from a year ago",
+    condoMedianPriceFormatted: "$263,500",
+    soldWithin60DaysPct: 69.2,
+    singleFamilyForSale: 7753,
+    totalSales: 1602,
+    cashSalesPct: 26.7,
+    monthsSupply: "Nearly 7",
+    sourceNote: "Las Vegas REALTORS®, Las Vegas valley, November 2026",
+  },
+  // Madeira Canyon itself: Rechat market data (all residential), read
+  // 2026-12-26. Counts only; monthly sales are too few for a steady median.
+  madeiraCanyonRechat: {
+    period: "November 2026",
+    source: "Rechat market data",
+    activeListings: 17,
+    activeListingsYearAgo: 29,
+    salesLast12Months: 67,
   },
   henderson: {
     medianPrice: 489990,
@@ -367,7 +379,7 @@ export const commonFAQs = {
     {
       question: "How long will it take to sell my home?",
       answer:
-        "Currently, well-priced homes in Las Vegas are selling in an average of 28 days. Luxury homes may take longer (45+ days). Pricing strategy is crucial—overpriced homes can sit for months.",
+        "In November 2026, 69.2% of homes across the Las Vegas valley sold within 60 days (Las Vegas REALTORS®). Luxury homes may take longer. With nearly a seven-month supply, pricing strategy is crucial—overpriced homes can sit for months.",
     },
     {
       question: "What do I need to do to prepare my home for sale?",
