@@ -49,8 +49,8 @@ export default function MadeiraCanyonPage() {
       ]}
       stats={[
         { label: "Average sale (12 mo)", value: "$922,600" },
-        { label: "YoY change", value: "+8%" },
-        { label: "Typical days on market", value: "45 days" },
+        { label: "Price per sq ft (12 mo)", value: "$292" },
+        { label: "Days on market (12 mo avg.)", value: "~33" },
         { label: "Homes sold (12 mo)", value: "67" },
       ]}
       highlights={[

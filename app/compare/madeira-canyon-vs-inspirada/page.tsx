@@ -26,7 +26,7 @@ export default function MadeiraVsInspiradaPage() {
           factor: "Recent price anchor",
           left: "Average sale $922,600 over 12 months; Club Madeira often $900K–$1.3M+",
           right:
-            "Community median often cited near $525K; new construction commonly $450K–$750K",
+            "November 2026 median $500,000 with 17 sales (Rechat market data); new construction commonly $450K–$750K",
         },
         {
           factor: "Housing age",
