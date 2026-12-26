@@ -147,8 +147,8 @@ export default function RelocationPage() {
                 <DollarSign className="h-12 w-12 text-green-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-1">No State Income Tax</h3>
                 <p className="text-slate-400 text-sm">
-                  Keep more of what you earn—California residents can save 10%+
-                  on taxes
+                  Keep more of what you earn. California&apos;s state income tax
+                  runs as high as 13.3%
                 </p>
               </div>
               <div className="text-center">
@@ -162,7 +162,8 @@ export default function RelocationPage() {
                 <Building className="h-12 w-12 text-blue-400 mx-auto mb-3" />
                 <h3 className="font-bold mb-1">Affordable Housing</h3>
                 <p className="text-slate-400 text-sm">
-                  40-60% lower home prices than California coastal cities
+                  Valley single-family median $476,000 in November 2026 (Las
+                  Vegas REALTORS®)
                 </p>
               </div>
               <div className="text-center">
@@ -352,17 +353,19 @@ export default function RelocationPage() {
                     • <strong>State income tax:</strong> 0% vs CA's up to 13.3%
                   </li>
                   <li>
-                    • <strong>Home prices:</strong> 40-60% lower than LA/SF
+                    • <strong>Home prices:</strong> Valley single-family median
+                    $476,000 (Nov 2026, Las Vegas REALTORS®)
                   </li>
                   <li>
                     • <strong>Property taxes:</strong> Typically lower rates
                   </li>
                   <li>
-                    • <strong>Cost of living:</strong> 30-40% less overall
+                    • <strong>Cost of living:</strong> Lower than much of
+                    coastal California
                   </li>
                   <li>
-                    • <strong>Example:</strong> $200K earner saves $20K+ in
-                    taxes annually
+                    • <strong>Your tax savings:</strong> Depend on your income;
+                    ask a tax professional
                   </li>
                 </ul>
               </div>
@@ -370,7 +373,7 @@ export default function RelocationPage() {
                 <h3 className="font-bold text-lg mb-3">What You'll Gain</h3>
                 <ul className="space-y-2 text-blue-100">
                   <li>
-                    • <strong>More home:</strong> 50%+ more space for your
+                    • <strong>More home:</strong> Often more space for the same
                     budget
                   </li>
                   <li>
@@ -463,7 +466,7 @@ export default function RelocationPage() {
                 },
                 {
                   q: "How does the cost of living compare to California?",
-                  a: "Las Vegas costs about 30-40% less than LA/Orange County and 50%+ less than San Francisco. The biggest savings come from no state income tax (California charges up to 13.3%) and significantly lower housing costs. A family earning $200K in California could save $20,000+ annually just in state taxes.",
+                  a: "For most people moving from coastal California, the biggest savings come from no state income tax (California charges up to 13.3%) and lower housing costs: the Las Vegas valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®). Your own savings depend on your income and the homes you compare, so ask a tax professional and ask Dr. Jan for a side-by-side.",
                 },
                 {
                   q: "Do you help coordinate the sale of my current home too?",
@@ -518,7 +521,7 @@ export default function RelocationPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: December 2026
+          Last Updated: December 26, 2026
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/relocation" />

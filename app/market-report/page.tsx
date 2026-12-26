@@ -137,38 +137,51 @@ export default function MarketReportPage() {
               {[
                 {
                   area: "Henderson",
-                  median: "$490,000",
-                  change: "-3.0%",
-                  dom: 35,
+                  median: "$472,375",
+                  change: "-6.5%",
+                  dom: 37,
+                  sold: 238,
                   trend: "down",
                 },
                 {
-                  area: "Summerlin",
-                  median: "$625,000",
-                  change: "verify CMA",
-                  dom: 22,
-                  trend: "flat",
+                  area: "Summerlin (ZIP 89135)",
+                  median: "$1,000,000",
+                  change: "+60.8%",
+                  dom: 45,
+                  sold: 35,
+                  trend: "up",
                 },
                 {
                   area: "North Las Vegas",
-                  median: "$385,000",
-                  change: "verify CMA",
-                  dom: 32,
-                  trend: "flat",
+                  median: "$408,000",
+                  change: "-4.0%",
+                  dom: 35,
+                  sold: 133,
+                  trend: "down",
                 },
                 {
                   area: "Southern Highlands",
-                  median: "$750,000",
-                  change: "verify CMA",
-                  dom: 35,
-                  trend: "flat",
+                  median: "$637,500",
+                  change: "+16.4%",
+                  dom: 33,
+                  sold: 10,
+                  trend: "up",
                 },
                 {
-                  area: "Luxury ($1M+)",
-                  median: "$1,200,000",
-                  change: "+8.5%",
+                  area: "Green Valley",
+                  median: "$415,000",
+                  change: "-2.9%",
                   dom: 45,
-                  trend: "up",
+                  sold: 18,
+                  trend: "down",
+                },
+                {
+                  area: "Inspirada",
+                  median: "$500,000",
+                  change: "-14.8%",
+                  dom: 40,
+                  sold: 17,
+                  trend: "down",
                 },
               ].map((item) => (
                 <div
@@ -205,10 +218,23 @@ export default function MarketReportPage() {
                         {item.dom} days
                       </span>
                     </div>
+                    <div className="flex justify-between">
+                      <span className="text-slate-600">Homes Sold</span>
+                      <span className="font-semibold text-slate-900">
+                        {item.sold}
+                      </span>
+                    </div>
                   </div>
                 </div>
               ))}
             </div>
+            <p className="text-slate-500 text-sm text-center max-w-3xl mx-auto mt-6">
+              All homes (houses, condos and townhomes), November 2026, with
+              change from November 2025 · Source: Rechat market data, November
+              2026. A single month in one ZIP code or community can swing a lot
+              with only a few sales, so ask for a 12-month view before you price
+              or bid.
+            </p>
           </section>
 
           {/* Expert Analysis */}
@@ -238,7 +264,10 @@ export default function MarketReportPage() {
                 <ul className="space-y-2 text-slate-600">
                   <li>• More inventory = more choices</li>
                   <li>• Negotiating power is returning</li>
-                  <li>• Interest rates stabilizing around 6.5%</li>
+                  <li>
+                    • 30-year fixed rates averaged 7.21% the week of December
+                    24, 2026 (Freddie Mac)
+                  </li>
                   <li>• New construction offering incentives</li>
                 </ul>
               </div>
@@ -249,7 +278,8 @@ export default function MarketReportPage() {
                 </h3>
                 <ul className="space-y-2 text-slate-600">
                   <li>
-                    • Months of supply nearer 5+ — more balanced than 2021–2022
+                    • Nearly a 7-month supply valley-wide, up from 5 a year ago
+                    (Nov 2026 LVR)
                   </li>
                   <li>• Proper pricing is crucial</li>
                   <li>• Valley SFH median −2.7% YoY (Nov 2026 LVR)</li>
@@ -310,7 +340,7 @@ export default function MarketReportPage() {
               {[
                 {
                   q: "Is now a good time to buy in Las Vegas?",
-                  a: "Yes. With more inventory, returning negotiating power, and stable interest rates, buyers have more options than they've had in years. Well-priced homes are still moving quickly, but you won't face the bidding wars of 2021-2022.",
+                  a: "It can be. With more homes for sale and more room to negotiate, buyers have more choices than they did in 2021-2022, though rates are higher than a year ago. Las Vegas REALTORS® reported that 69.2% of homes sold within 60 days in November 2026, so well-priced homes still move.",
                 },
                 {
                   q: "Should I wait for prices to drop?",
@@ -322,7 +352,7 @@ export default function MarketReportPage() {
                 },
                 {
                   q: "What's happening with interest rates?",
-                  a: "Rates have stabilized around 6.5% for conventional loans. Many buyers are using builder incentives or rate buydowns to achieve effective rates in the low 5% range. VA and FHA options remain competitive.",
+                  a: "Freddie Mac's weekly survey put the average 30-year fixed rate at 7.21% for the week of December 24, 2026, up from 7.15% the week before and 6.18% a year earlier. Rates change every week, and your own rate depends on your loan type, credit and down payment. Some builders offer rate buydowns; ask your lender and Dr. Jan for current offers before you compare homes.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
@@ -355,8 +385,9 @@ export default function MarketReportPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: December 2026 · Valley figures: Las Vegas REALTORS®,
-          November 2026 · Madeira Canyon counts: Rechat market data
+          Last Updated: December 26, 2026 · Valley figures: Las Vegas
+          REALTORS®, November 2026 · Area figures: Rechat market data, November
+          2026 · Mortgage rates: Freddie Mac, week of December 24, 2026
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/market-report" />

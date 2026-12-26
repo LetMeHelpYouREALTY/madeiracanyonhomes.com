@@ -383,7 +383,7 @@ export default function MoveUpSellerPage() {
               {[
                 {
                   q: "How much equity do I need to move up?",
-                  a: "Most move-up buyers have 20-40% equity in their current home. If you purchased between 2015-2021, Las Vegas appreciation means you likely have $100,000-$250,000+ in equity. Dr. Jan provides free equity analysis to show exactly what you have to work with.",
+                  a: "It depends on what you paid, what you owe and what your home would sell for today. Prices have moved both ways: the valley single-family median was $476,000 in November 2026, down 2.7% from a year earlier (Las Vegas REALTORS®). Dr. Jan provides a free equity analysis to show exactly what you have to work with.",
                 },
                 {
                   q: "What if I can't find a new home before selling?",
@@ -391,11 +391,11 @@ export default function MoveUpSellerPage() {
                 },
                 {
                   q: "Should I upgrade or just get more space?",
-                  a: "It depends on your goals. Sometimes moving to a larger home in your current neighborhood is the best value. Other times, upgrading to a premium location provides better long-term appreciation. Dr. Jan analyzes both options to help you decide.",
+                  a: "It depends on your goals. Sometimes moving to a larger home in your current neighborhood is the best value. Other times, a different location gives you the amenities, commute or home size you want. Dr. Jan analyzes both options to help you decide.",
                 },
                 {
                   q: "How do schools factor into a move-up decision?",
-                  a: "Schools significantly impact both your quality of life and resale value. Moving to better school zones (like Summerlin's Palo Verde High School district or Henderson's Coronado) often justifies higher prices through appreciation and demand.",
+                  a: "Schools are assigned by address, so check the assigned schools for each home you consider. Dr. Jan can give you the school names for any address, and you can review them with the Clark County School District and public rating sites.",
                 },
                 {
                   q: "What are the tax implications of selling and buying?",
@@ -441,7 +441,7 @@ export default function MoveUpSellerPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/sellers/move-up" />

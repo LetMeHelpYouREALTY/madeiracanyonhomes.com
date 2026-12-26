@@ -24,7 +24,7 @@ import MadeiraInternalLinks from "@/components/seo/MadeiraInternalLinks";
 export const metadata: Metadata = {
   title: "Relocating from California to Las Vegas | Dr. Jan Duffy, REALTOR®",
   description:
-    "Moving from California to Las Vegas? Zero state income tax, 40-60% lower home prices, same sunshine. Dr. Jan Duffy helps CA relocators find their perfect Las Vegas home. Call (702) 500-1955.",
+    "Moving from California to Las Vegas? Zero state income tax, lower home prices than much of California, same sunshine. Dr. Jan Duffy helps CA relocators find their perfect Las Vegas home. Call (702) 500-1955.",
   keywords: [
     "California to Las Vegas relocation",
     "moving from California to Nevada",
@@ -44,7 +44,7 @@ const faqSchema = {
       name: "How much can I save moving from California to Nevada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a family earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
+        text: "Nevada has no state income tax; California's rates run as high as 13.3%, depending on income. Home prices are also lower than in much of California: the Las Vegas valley single-family median was $476,000 in November 2026 (Las Vegas REALTORS®). Your savings depend on your income and the homes you compare, so ask a tax professional and ask Dr. Jan for a side-by-side.",
       },
     },
     {
@@ -118,7 +118,7 @@ export default function CaliforniaRelocatorPage() {
       <PageHero
         title={"Relocating from California? Welcome Home to Las Vegas"}
         subtitle={
-          "Zero state income tax. 40-60% lower home prices. Same sunshine."
+          "Zero state income tax. Lower home prices than much of California. Same sunshine."
         }
         image={getHero("desert")}
       />
@@ -154,29 +154,30 @@ export default function CaliforniaRelocatorPage() {
                 <div className="text-4xl font-bold mb-2">0%</div>
                 <div className="text-green-100">Nevada State Income Tax</div>
                 <div className="text-sm text-green-200 mt-2">
-                  vs. CA 9.3%-13.3%
+                  vs. California rates up to 13.3%
                 </div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">40-60%</div>
-                <div className="text-green-100">Lower Home Prices</div>
+                <div className="text-4xl font-bold mb-2">$476,000</div>
+                <div className="text-green-100">
+                  Valley Single-Family Median
+                </div>
                 <div className="text-sm text-green-200 mt-2">
-                  Similar quality homes
+                  Las Vegas valley, November 2026 · Source: Las Vegas REALTORS®
                 </div>
               </div>
               <div className="text-center bg-white/10 rounded-xl p-6">
-                <div className="text-4xl font-bold mb-2">$150K+</div>
-                <div className="text-green-100">5-Year Savings</div>
+                <div className="text-4xl font-bold mb-2">Nearly 7</div>
+                <div className="text-green-100">Months of Supply</div>
                 <div className="text-sm text-green-200 mt-2">
-                  $200K income example
+                  More homes to choose from (Las Vegas valley, November 2026)
                 </div>
               </div>
             </div>
             <div className="text-center">
               <p className="text-green-100 text-lg">
-                A California family earning $250,000/year saves{" "}
-                <strong>$25,000+ annually</strong> in state income tax alone by
-                moving to Nevada.
+                Your state income tax savings depend on your income and filing
+                status. A tax professional can estimate yours before you move.
               </p>
             </div>
           </section>
@@ -243,22 +244,24 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-blue-600 text-white p-4">
                   <h3 className="font-bold text-xl">Summerlin</h3>
-                  <p className="text-blue-100 text-sm">Median: $726K</p>
+                  <p className="text-blue-100 text-sm">
+                    Median: $1.0M (ZIP 89135, Nov 2026, Rechat)
+                  </p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    "The Irvine of Las Vegas" - Master-planned perfection with
-                    nearby public schools, Downtown Summerlin shopping, and Red
-                    Rock Canyon views.
+                    "The Irvine of Las Vegas" - Master-planned community with
+                    Downtown Summerlin shopping, trails and Red Rock Canyon
+                    views.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
-                    <strong>Best for:</strong> Families from Orange County,
-                    coastal CA
+                    <strong>Popular with:</strong> Orange County and coastal CA
+                    relocators
                   </div>
                   <ul className="text-sm space-y-1 text-slate-700">
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Nearby public schools
+                      Red Rock Canyon access
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -281,13 +284,15 @@ export default function CaliforniaRelocatorPage() {
               <div className="bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-shadow">
                 <div className="bg-green-600 text-white p-4">
                   <h3 className="font-bold text-xl">Henderson / Inspirada</h3>
-                  <p className="text-green-100 text-sm">Median: $530K</p>
+                  <p className="text-green-100 text-sm">
+                    Henderson median: $472,375 (Nov 2026, Rechat)
+                  </p>
                 </div>
                 <div className="p-6">
                   <p className="text-slate-600 mb-4">
-                    Henderson = San Diego suburbs meets tech corridor. Google's
-                    data center, named public schools, and an online police
-                    crime map.
+                    Henderson = San Diego suburbs meets tech corridor.
+                    Google&apos;s data center, parks, trails and easy freeway
+                    access.
                   </p>
                   <div className="text-sm text-slate-500 mb-4">
                     <strong>Popular with:</strong> Tech commuters, San Diego
@@ -300,7 +305,7 @@ export default function CaliforniaRelocatorPage() {
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                      Public crime maps online
+                      Parks and trails
                     </li>
                     <li className="flex items-center">
                       <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
@@ -424,11 +429,12 @@ export default function CaliforniaRelocatorPage() {
                   How much can I save moving from California to Nevada?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada has zero state income tax, saving Californians
-                  9.3%-13.3% depending on income bracket. Combined with 40-60%
-                  lower home prices, a family earning $200K buying a $600K home
-                  could save $150K+ over 5 years compared to staying in
-                  California.
+                  Nevada has no state income tax; California&apos;s rates run as
+                  high as 13.3%, depending on income. Home prices are also lower
+                  than in much of California: the Las Vegas valley single-family
+                  median was $476,000 in November 2026 (Las Vegas REALTORS®).
+                  Your savings depend on your income and the homes you compare,
+                  so ask a tax professional and ask Dr. Jan for a side-by-side.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -470,11 +476,11 @@ export default function CaliforniaRelocatorPage() {
                   What about schools compared to California?
                 </h3>
                 <p className="text-slate-600">
-                  Nevada public schools overall rank lower than California's,
-                  but individual schools in Summerlin and Henderson rate highly.
-                  Many California families choose areas with nearby public
-                  schools or consider private options. Dr. Jan provides
-                  school-specific guidance for every neighborhood.
+                  Schools are assigned by address, so look up the specific
+                  schools for each home you consider. Dr. Jan can give you the
+                  assigned school names for any address, and you can check
+                  ratings with the Clark County School District and public
+                  rating sites.
                 </p>
               </div>
             </div>
@@ -528,7 +534,7 @@ export default function CaliforniaRelocatorPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/buyers/california-relocator" />

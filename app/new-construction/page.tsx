@@ -46,7 +46,7 @@ const faqSchema = {
       name: "Is a buyer's agent really free for new construction?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, 100% free to buyers. The builder pays the buyer's agent commission (typically 2-3%) as part of their marketing budget. You pay nothing extra, and you get a professional buyer's agent to protect your interests.",
+        text: "In most cases, yes. Many builders pay the buyer's agent commission as part of their marketing budget. The amount is set by each builder and confirmed in writing before you sign, so you know up front whether you owe anything.",
       },
     },
     {
@@ -70,7 +70,7 @@ const faqSchema = {
       name: "What builder incentives are currently available?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, builders are offering 4-6% toward closing costs, rate buydowns (some as low as 4.99%), free upgrades ($15K-$50K value), and appliance packages. Incentives change monthly. Dr. Jan tracks current offers across all builders.",
+        text: "Builders commonly offer closing cost credits, rate buydowns, design center credits and appliance packages, but the amounts and deadlines change month to month and by community. Ask Dr. Jan for this month's offers at the communities you like.",
       },
     },
     {
@@ -86,7 +86,7 @@ const faqSchema = {
       name: "Should I use the builder's preferred lender?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Builder lenders often offer significant incentives ($10K-$30K) to use their services. Dr. Jan helps you compare: sometimes the incentive outweighs slightly higher rates, sometimes it doesn't. We ensure you make an informed decision.",
+        text: "Builder lenders often offer incentives to use their services. Dr. Jan helps you compare: sometimes the incentive outweighs slightly higher rates, sometimes it doesn't. We ensure you make an informed decision.",
       },
     },
   ],
@@ -102,9 +102,8 @@ const builders = [
       "Henderson (Inspirada, Lake Las Vegas)",
       "The Ridges",
     ],
-    currentIncentives:
-      "Up to $50K in design studio credits on select inventory",
-    incentiveDeadline: "February 28, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Luxury finishes standard",
       "Highly customizable floor plans",
@@ -121,9 +120,8 @@ const builders = [
       "North Las Vegas (Valley Vista)",
       "Southwest (Skye Hills)",
     ],
-    currentIncentives:
-      "4.99% rate buydown + $25K toward closing with Lennar Mortgage",
-    incentiveDeadline: "January 31, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Everything's Included® packages",
       "Smart home technology standard",
@@ -139,9 +137,8 @@ const builders = [
       "Southwest Las Vegas",
       "Henderson",
     ],
-    currentIncentives:
-      "Up to 6% closing cost credit + free premium lot on select homes",
-    incentiveDeadline: "February 15, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Built to Order™ customization",
       "Energy-efficient construction",
@@ -157,8 +154,8 @@ const builders = [
       "Henderson (Cadence, Lake Las Vegas)",
       "Mountains Edge",
     ],
-    currentIncentives: "$30K flex credit on quick move-in homes",
-    incentiveDeadline: "Rolling (inventory dependent)",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Award-winning designs",
       "Strong energy efficiency",
@@ -174,8 +171,8 @@ const builders = [
       "North Las Vegas",
       "Southwest Las Vegas",
     ],
-    currentIncentives: "Up to $20K design center credit + rate buydown",
-    incentiveDeadline: "January 31, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Life Tested® floor plans",
       "Consumer-focused designs",
@@ -187,9 +184,8 @@ const builders = [
     segment: "Entry-Level to Mid-Range",
     priceRange: "$380,000 - $700,000",
     communities: ["North Las Vegas", "Henderson", "Southwest Las Vegas"],
-    currentIncentives:
-      "Up to $15K HomeGallery credit + 5.25% rate with preferred lender",
-    incentiveDeadline: "February 28, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "PersonalizedSM options",
       "Wide community selection",
@@ -201,8 +197,8 @@ const builders = [
     segment: "55+ & Luxury",
     priceRange: "$500,000 - $1,100,000",
     communities: ["Trilogy at Summerlin (55+)", "Trilogy at Inspirada (55+)"],
-    currentIncentives: "Resort membership included + up to $40K in upgrades",
-    incentiveDeadline: "Ongoing",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Award-winning 55+ communities",
       "Resort-style amenities",
@@ -214,8 +210,8 @@ const builders = [
     segment: "Entry-Level",
     priceRange: "$320,000 - $550,000",
     communities: ["North Las Vegas", "Southwest Las Vegas", "Pahrump"],
-    currentIncentives: "Up to 5% closing costs + appliance package",
-    incentiveDeadline: "January 31, 2026",
+    currentIncentives: "Ask for this month's offers",
+    incentiveDeadline: "Offers change monthly",
     highlights: [
       "Most affordable new construction",
       "First-time buyer programs",
@@ -269,11 +265,11 @@ export default function NewConstructionPage() {
                   <DollarSign className="h-6 w-6 text-white" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg mb-2">100% Free to You</h3>
+                  <h3 className="font-bold text-lg mb-2">Often Free to You</h3>
                   <p className="text-blue-100">
-                    Builders pay the buyer's agent commission (2-3%) as part of
-                    their marketing budget. You get a professional buyer's agent
-                    at zero cost.
+                    Many builders pay the buyer&apos;s agent commission as part
+                    of their marketing budget. The amount is confirmed in
+                    writing before you sign.
                   </p>
                 </div>
               </div>
@@ -333,45 +329,39 @@ export default function NewConstructionPage() {
               <div className="flex items-center justify-between flex-wrap gap-4 mb-6">
                 <h2 className="text-2xl font-bold text-slate-900 flex items-center">
                   <Calendar className="h-7 w-7 text-green-600 mr-3" />
-                  January 2026 Builder Incentives
+                  Builder Incentives
                 </h2>
                 <span className="bg-green-600 text-white px-4 py-1 rounded-full text-sm font-semibold">
-                  Limited Time Offers
+                  Offers change monthly
                 </span>
               </div>
               <div className="grid md:grid-cols-3 gap-6">
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">
-                    4.99%
-                  </div>
-                  <div className="text-slate-700 font-medium">
+                  <div className="text-2xl font-bold text-green-600 mb-1">
                     Rate Buydowns
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Multiple builders offering sub-5% rates with preferred
-                    lenders
+                    Some builders lower your rate for a set time when you use
+                    their preferred lender. Compare the total cost with an
+                    outside lender.
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">
-                    $50K+
-                  </div>
-                  <div className="text-slate-700 font-medium">
+                  <div className="text-2xl font-bold text-green-600 mb-1">
                     Upgrade Credits
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Design center and premium options at no additional cost
+                    Design center and premium options credited toward your home,
+                    often on homes that are already built
                   </div>
                 </div>
                 <div className="bg-white rounded-xl p-5 border border-green-100">
-                  <div className="text-3xl font-bold text-green-600 mb-1">
-                    6%
-                  </div>
-                  <div className="text-slate-700 font-medium">
+                  <div className="text-2xl font-bold text-green-600 mb-1">
                     Closing Cost Credits
                   </div>
                   <div className="text-slate-500 text-sm mt-1">
-                    Significant credits to offset buyer closing costs
+                    Credits that offset your closing costs, usually tied to the
+                    builder&apos;s lender or title company
                   </div>
                 </div>
               </div>
@@ -423,14 +413,14 @@ export default function NewConstructionPage() {
 
                     <div className="bg-green-50 rounded-lg p-4 mb-4">
                       <div className="text-xs text-green-700 uppercase tracking-wide mb-1">
-                        Current Incentive
+                        Incentives
                       </div>
                       <div className="text-slate-900 font-medium text-sm">
                         {builder.currentIncentives}
                       </div>
                       <div className="text-xs text-slate-500 mt-1 flex items-center">
                         <Clock className="h-3 w-3 mr-1" />
-                        Deadline: {builder.incentiveDeadline}
+                        {builder.incentiveDeadline}
                       </div>
                     </div>
 
@@ -571,10 +561,10 @@ export default function NewConstructionPage() {
                   Is a buyer's agent really free for new construction?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, 100% free to buyers. The builder pays the buyer's agent
-                  commission (typically 2-3%) as part of their marketing budget.
-                  You pay nothing extra, and you get a professional buyer's
-                  agent to protect your interests.
+                  In most cases, yes. Many builders pay the buyer&apos;s agent
+                  commission as part of their marketing budget. The amount is
+                  set by each builder and confirmed in writing before you sign,
+                  so you know up front whether you owe anything.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -617,10 +607,10 @@ export default function NewConstructionPage() {
                   What builder incentives are currently available?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, builders are offering 4-6% toward closing
-                  costs, rate buydowns (some as low as 4.99%), free upgrades
-                  ($15K-$50K value), and appliance packages. Incentives change
-                  monthly. Dr. Jan tracks current offers across all builders.
+                  Builders commonly offer closing cost credits, rate buydowns,
+                  design center credits and appliance packages, but the amounts
+                  and deadlines change month to month and by community. Ask Dr.
+                  Jan for this month&apos;s offers at the communities you like.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -642,10 +632,10 @@ export default function NewConstructionPage() {
                   Should I use the builder's preferred lender?
                 </h3>
                 <p className="text-slate-600">
-                  Builder lenders often offer significant incentives ($10K-$30K)
-                  to use their services. Dr. Jan helps you compare: sometimes
-                  the incentive outweighs slightly higher rates, sometimes it
-                  doesn't. We ensure you make an informed decision.
+                  Builder lenders often offer incentives to use their services.
+                  Dr. Jan helps you compare: sometimes the incentive outweighs
+                  slightly higher rates, sometimes it doesn't. We ensure you
+                  make an informed decision.
                 </p>
               </div>
             </div>
@@ -714,7 +704,8 @@ export default function NewConstructionPage() {
           </section>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026 | Incentives subject to change
+          Last Updated: December 26, 2026 | Incentives change monthly; ask for
+          current offers
         </div>
         <div className="container mx-auto px-4 max-w-5xl">
           <MadeiraInternalLinks pathname="/new-construction" />

@@ -60,8 +60,8 @@ const neighborhoods = [
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "verify CMA",
+    medianPrice: "$1,000,000 median (ZIP 89135)",
+    priceChange: "+60.8%",
     description:
       "Master-planned community with parks, trails, and long-standing amenities",
     highlights: ["150+ Parks", "Red Rock Views", "Downtown Summerlin", "Golf"],
@@ -70,8 +70,8 @@ const neighborhoods = [
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$490,000",
-    priceChange: "-3.0%",
+    medianPrice: "$472,375 median",
+    priceChange: "-6.5%",
     description:
       "Nevada's second-largest city with Green Valley, Inspirada, Lake Las Vegas, and Madeira Canyon",
     highlights: ["Green Valley", "Inspirada", "Lake Las Vegas", "Cadence"],
@@ -80,8 +80,8 @@ const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "verify CMA",
+    medianPrice: "$415,000 median",
+    priceChange: "-2.9%",
     description:
       "Central Henderson master-plan area with mature landscaping and retail corridors",
     highlights: [
@@ -95,8 +95,8 @@ const neighborhoods = [
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "verify CMA",
+    medianPrice: "Custom estates",
+    priceChange: "Few monthly sales",
     description:
       "Ultra-luxury guard-gated community with custom estates and Strip-view lots",
     highlights: [
@@ -110,8 +110,8 @@ const neighborhoods = [
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "verify CMA",
+    medianPrice: "$637,500 median",
+    priceChange: "+16.4%",
     description:
       "Master-planned luxury community with championship golf and mountain views",
     highlights: [
@@ -125,8 +125,8 @@ const neighborhoods = [
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "verify CMA",
+    medianPrice: "$408,000 median",
+    priceChange: "-4.0%",
     description:
       "Rapidly growing area with affordable new construction communities",
     highlights: [
@@ -140,8 +140,8 @@ const neighborhoods = [
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "verify CMA",
+    medianPrice: "$549,000 median",
+    priceChange: "+4.9%",
     description:
       "Newer master-planned community in northwest Las Vegas with mountain views",
     highlights: ["New Homes", "Mountain Views", "Skye Center", "Parks"],
@@ -150,8 +150,8 @@ const neighborhoods = [
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "verify CMA",
+    medianPrice: "$470,000 median",
+    priceChange: "+5.0%",
     description:
       "Northwest Las Vegas community with mountain proximity and retail centers",
     highlights: ["Mountain Access", "Parks", "Shopping", "Trail Access"],
@@ -160,8 +160,8 @@ const neighborhoods = [
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "verify CMA",
+    medianPrice: "$500,000 median",
+    priceChange: "-14.8%",
     description:
       "Henderson master-planned community with resort-style living and modern homes",
     highlights: [
@@ -170,13 +170,13 @@ const neighborhoods = [
       "New Construction",
       "Sports Courts",
     ],
-    bestFor: "Active adults, new home buyers",
+    bestFor: "New home buyers, resort-pool fans",
   },
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "verify CMA",
+    medianPrice: "$482,450 median",
+    priceChange: "+7.4%",
     description:
       "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Value Options"],
@@ -276,6 +276,14 @@ export default function NeighborhoodsPage() {
                 </Link>
               ))}
             </div>
+            <p className="text-slate-500 text-sm text-center max-w-3xl mx-auto mt-6">
+              Median sale price for all homes in November 2026, with change from
+              November 2025 · Source: Rechat market data, November 2026. Madeira
+              Canyon shows its 12-month average sale (December 2025 to November
+              2026) because its monthly sales are too few for a steady median.
+              Community medians swing month to month; ask for current solds
+              before you price or bid.
+            </p>
           </section>
 
           {/* Expert Quote */}
@@ -346,7 +354,7 @@ export default function NeighborhoodsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: December 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
 
