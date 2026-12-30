@@ -70,7 +70,7 @@ const properties: Property[] = [
   },
   {
     id: 2,
-    name: "Spacious Family Home",
+    name: "3-Bedroom Home",
     location: "Henderson, NV",
     price: "$625,000",
     image: "/images/hero/henderson-style-modern-home-curb-appeal.jpg",

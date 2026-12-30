@@ -113,7 +113,7 @@ export default function MoveUpSellerPage() {
                   </h3>
                   <p className="text-slate-600 text-sm">
                     Upgrade from $450K starter to $650K+ in Downtown Summerlin
-                    area. Better schools, walkable amenities, Red Rock views.
+                    area. Walkable amenities, Red Rock views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
@@ -130,7 +130,7 @@ export default function MoveUpSellerPage() {
                     Green Valley → MacDonald Ranch
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Move from established Green Valley ($520K) to luxury
+                    Move from Green Valley ($520K) to luxury
                     Henderson ($800K+). Larger lots, custom features, mountain
                     views.
                   </p>

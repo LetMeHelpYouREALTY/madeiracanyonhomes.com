@@ -133,20 +133,6 @@ export const clubMadeiraOfferNotes: ExperienceInsightProps = {
   secondaryLabel: "Request a local price report",
 };
 
-export const madeiraVsAnthemNotes: ExperienceInsightProps = {
-  path: "/compare/madeira-canyon-vs-anthem",
-  variant: "light",
-  heading: "How I tour Madeira Canyon vs Anthem on the same trip",
-  paragraphs: [
-    "I keep bed/bath and budget filters identical, then drive both corridors the same afternoon. Madeira Canyon sits in the southern foothills of Henderson ZIP 89044; Anthem is the broader master-planned area next door. Elevation, gate status, and HOA packages change the offer math more than a valley-wide median.",
-    "For families comparing amenity access, I separate Club Madeira's resort clubhouse package from open Madeira streets and from Anthem Highlands pockets. Same square footage can mean a different lifestyle once dues and gate convenience are on the table.",
-  ],
-  primaryHref: "/neighborhoods/madeira-canyon",
-  primaryLabel: "Madeira Canyon guide",
-  secondaryHref: "/listings",
-  secondaryLabel: "Search current listings",
-};
-
 export const schoolsFieldNotes: ExperienceInsightProps = {
   path: "/guides/madeira-canyon-schools",
   variant: "light",

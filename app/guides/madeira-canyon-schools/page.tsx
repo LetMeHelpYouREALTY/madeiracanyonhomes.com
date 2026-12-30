@@ -21,7 +21,7 @@ import ExperienceInsight, {
 import { lastModifiedForPath, SITE_CONTENT_EPOCH } from "@/lib/seo/page-dates";
 
 export const metadata: Metadata = {
-  title: "Madeira Canyon Schools | Henderson NV School Names & Ratings",
+  title: "Madeira Canyon Schools | Henderson NV School Names & Zoning",
   description:
     "School names near Madeira Canyon, Henderson NV 89044: Wallin Elementary, Del E. Webb Middle, Liberty High, plus nearby Henderson and Boulder City options. Verify zoning by address. Dr. Jan Duffy (702) 500-1955.",
   keywords: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Madeira Canyon Schools | Henderson NV",
     description:
-      "Public and nearby school names for Madeira Canyon addresses — ratings with sources, zoning verification tip.",
+      "Public and nearby school names for Madeira Canyon addresses, plus how to check zoning with CCSD.",
     url: "https://www.madeiracanyonhomes.com/guides/madeira-canyon-schools",
   },
 };
@@ -50,14 +50,12 @@ type SchoolOption = {
   city: string;
   type: string;
   note: string;
-  ratings: string;
-  proficiency?: string;
   sourceUrl: string;
   relation: "madeira-pipeline" | "nearby";
 };
 
 /**
- * Ratings pulled July 2026 from GreatSchools / Niche / Public School Review.
+ * School names researched July 2026.
  * Zoning changes — always confirm the exact address in CCSD Zoning Search.
  */
 const schools: SchoolOption[] = [
@@ -67,9 +65,6 @@ const schools: SchoolOption[] = [
     city: "Henderson, NV",
     type: "CCSD public",
     note: "Common elementary name for many Madeira Canyon / Anthem Highlands addresses. Campus sits near Madeira Canyon Park.",
-    ratings: "Niche overall A− · GreatSchools 6/10",
-    proficiency:
-      "Niche-reported state testing: about 66% math / 70% reading proficiency (verify current year on Niche).",
     sourceUrl:
       "https://www.niche.com/k12/shirley-and-bill-wallin-elementary-school-henderson-nv/",
     relation: "madeira-pipeline",
@@ -80,9 +75,6 @@ const schools: SchoolOption[] = [
     city: "Henderson, NV",
     type: "CCSD public",
     note: "Common middle-school name published for Madeira Canyon addresses in neighborhood guides.",
-    ratings: "GreatSchools 6/10",
-    proficiency:
-      "Public School Review / U.S. News figures near 47% math / 63% reading proficiency (verify current year).",
     sourceUrl:
       "https://www.greatschools.org/nevada/henderson/775-Del-E-Webb-Middle-School/",
     relation: "madeira-pipeline",
@@ -93,9 +85,6 @@ const schools: SchoolOption[] = [
     city: "Henderson, NV",
     type: "CCSD public",
     note: "Common high-school name for Madeira Canyon and Anthem Highlands addresses (CCSD).",
-    ratings: "GreatSchools 5/10 · Niche lists AP course options",
-    proficiency:
-      "Niche-reported figures near 23% math / 57% reading proficiency (verify current year).",
     sourceUrl:
       "https://www.greatschools.org/nevada/henderson/768-Liberty-High-School/",
     relation: "madeira-pipeline",
@@ -106,9 +95,6 @@ const schools: SchoolOption[] = [
     city: "Boulder City, NV (not Madeira Canyon)",
     type: "CCSD public · open enrollment / STEM programs",
     note: "Located at 1200 Avenue G, Boulder City — not the Madeira Canyon feeder middle school. Buyers sometimes research it as a STEAM / open-enrollment option.",
-    ratings: "GreatSchools 8/10",
-    proficiency:
-      "Recent published ranges roughly ~38–43% math / ~55–60% reading depending on source year — not 72%/72%.",
     sourceUrl:
       "https://www.greatschools.org/nevada/boulder-city/141-Elton-M-Garrett-Junior-High-School/",
     relation: "nearby",
@@ -119,7 +105,6 @@ const schools: SchoolOption[] = [
     city: "Henderson, NV",
     type: "CCSD public",
     note: "Henderson middle school buyers often compare when researching Green Valley / MacDonald Ranch corridors — confirm whether any open-enrollment seat applies to your address.",
-    ratings: "See GreatSchools / Niche for current scores",
     sourceUrl:
       "https://www.greatschools.org/nevada/henderson/597-Bob-Miller-Middle-School/",
     relation: "nearby",
@@ -130,7 +115,6 @@ const schools: SchoolOption[] = [
     city: "Henderson / Las Vegas area",
     type: "Tuition-free public charter",
     note: "Zone-free charter option with multiple campuses. Admission is application-based — not automatic with a Madeira Canyon address.",
-    ratings: "Check each campus on Niche / GreatSchools",
     sourceUrl: "https://www.coralacademy.org/",
     relation: "nearby",
   },
@@ -140,7 +124,6 @@ const schools: SchoolOption[] = [
     city: "Henderson, NV (2840 Via Contessa)",
     type: "Tuition-free public charter",
     note: "Nearby charter campus in the Inspirada corridor (ZIP 89044). Application and lottery apply — not automatic with a Madeira Canyon address. Other Pinecrest campuses exist separately.",
-    ratings: "Check Niche / GreatSchools for the current campus profile",
     sourceUrl: "https://pinecrestinspirada.org/",
     relation: "nearby",
   },
@@ -155,12 +138,7 @@ const faqs = [
   {
     question: "Is Garrett Junior High in Madeira Canyon?",
     answer:
-      "No. Elton M. & Madelaine E. Garrett Junior High School is in Boulder City, NV. It carries a GreatSchools rating of 8/10 as of mid-2026 reporting, and some buyers research it for open enrollment or STEM programs, but it is not the standard Madeira Canyon middle-school assignment.",
-  },
-  {
-    question: "What are Wallin Elementary’s published ratings?",
-    answer:
-      "As of July 2026 research, Shirley & Bill Wallin Elementary shows a Niche overall grade of A− and a GreatSchools rating of 6/10. Niche-reported proficiency figures were about 66% math and 70% reading — check Niche and GreatSchools for the latest year.",
+      "No. Elton M. & Madelaine E. Garrett Junior High School is in Boulder City, NV. Some buyers research it for open enrollment or STEM programs, but it is not the standard Madeira Canyon middle-school assignment.",
   },
   {
     question: "How do I verify school assignment for a listing?",
@@ -208,7 +186,7 @@ export default function MadeiraCanyonSchoolsPage() {
       <Navbar />
       <PageHero
         title="Madeira Canyon Schools in Henderson, NV"
-        subtitle="School names, published ratings, and zoning verification for ZIP 89044 — Madeira Canyon | Homes by Dr Jan Duffy"
+        subtitle="School names and zoning verification for ZIP 89044 — Madeira Canyon | Homes by Dr Jan Duffy"
         image={getHero("madeiraCanyon")}
       />
       <main className="pb-16">
@@ -255,13 +233,11 @@ export default function MadeiraCanyonSchoolsPage() {
                 >
                   CCSD Zoning Search
                 </a>{" "}
-                before you finalize. Ratings below are third-party snapshots as
-                of July 2026 research — not a guarantee of future performance.
+                before you finalize. Check zoning with CCSD for every address.
               </p>
               <p className="text-sm text-slate-500 border-l-4 border-slate-300 pl-4">
-                Fair housing note: This page lists school names, grades, cities,
-                and published rating sources. It does not market neighborhoods
-                by school quality slogans. Visit campuses and review current
+                Fair housing note: This page lists school names, grades, and cities.
+                It does not rate schools or market neighborhoods by school. Visit campuses and review current
                 district data yourself.
               </p>
             </section>
@@ -291,14 +267,6 @@ export default function MadeiraCanyonSchoolsPage() {
                       <span>{school.type}</span>
                     </p>
                     <p className="text-slate-700 mb-2">{school.note}</p>
-                    <p className="text-slate-800 font-medium mb-1">
-                      Published ratings: {school.ratings}
-                    </p>
-                    {school.proficiency && (
-                      <p className="text-slate-600 text-sm mb-3">
-                        {school.proficiency}
-                      </p>
-                    )}
                     <a
                       href={school.sourceUrl}
                       target="_blank"
@@ -340,14 +308,6 @@ export default function MadeiraCanyonSchoolsPage() {
                       <span>{school.type}</span>
                     </p>
                     <p className="text-slate-700 mb-2">{school.note}</p>
-                    <p className="text-slate-800 font-medium mb-1">
-                      Published ratings: {school.ratings}
-                    </p>
-                    {school.proficiency && (
-                      <p className="text-slate-600 text-sm mb-3">
-                        {school.proficiency}
-                      </p>
-                    )}
                     <a
                       href={school.sourceUrl}
                       target="_blank"
@@ -443,8 +403,8 @@ export default function MadeiraCanyonSchoolsPage() {
           </article>
         </div>
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: July 2026 · Ratings from GreatSchools, Niche, and
-          related public sources — independently verify
+          Last Updated: July 2026 · School names from public sources — check
+          zoning with CCSD
         </div>
       </main>
       <Footer />

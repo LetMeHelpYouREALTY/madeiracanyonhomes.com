@@ -29,7 +29,7 @@ const comparisons = [
   {
     href: "/compare/madeira-canyon-vs-cadence",
     title: "Madeira Canyon vs Cadence",
-    blurb: "Established Anthem living vs new-construction incentives.",
+    blurb: "Anthem resale with mature landscaping vs new-construction incentives.",
   },
 ];
 

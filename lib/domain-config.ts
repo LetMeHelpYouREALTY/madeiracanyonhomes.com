@@ -855,12 +855,12 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
   "lasvegasfamilyhomes.com": {
     domain: "lasvegasfamilyhomes.com",
     neighborhood: "Las Vegas",
-    tagline: "Las Vegas Homes for Families",
+    tagline: "Las Vegas Family Homes for Sale",
     description:
       "Find your perfect Las Vegas family home. Expert guidance from Dr. Jan Duffy, REALTOR®.",
     heroHeadline: "Las Vegas Family Homes for Sale",
     heroSubheadline:
-      "The right neighborhood, the right size, the right home — for your family.",
+      "The right neighborhood, the right size, the right home.",
     keywords: [
       "Las Vegas family homes",
       "Las Vegas homes for sale",
@@ -871,7 +871,7 @@ export const DOMAIN_CONFIGS: Record<string, DomainConfig> = {
     ctaBadge: "Family Home Expert",
     ctaHeadline: "Find Your Family Home",
     ctaSubheadline:
-      "I will match you with the right neighborhood for your family lifestyle and budget.",
+      "I will match you with the right neighborhood for your lifestyle and budget.",
   },
   "lasvegasstriphighrises.com": {
     domain: "lasvegasstriphighrises.com",

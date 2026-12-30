@@ -30,7 +30,7 @@ export default function MadeiraVsInspiradaPage() {
         },
         {
           factor: "Housing age",
-          left: "Mostly established resale; Videiras & Club Madeira enclaves",
+          left: "Mostly resale with mature landscaping; Videiras & Club Madeira enclaves",
           right: "Heavier new-construction and newer resale mix",
         },
         {

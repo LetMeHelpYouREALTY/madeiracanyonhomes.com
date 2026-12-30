@@ -17,7 +17,7 @@ export default function GreenValleyPage() {
       slug="green-valley"
       path="/neighborhoods/green-valley"
       heroKey="henderson"
-      contrast="Green Valley is established central Henderson. Madeira Canyon is southern Anthem Highlands (89044) with Club Madeira — the only community this site markets in depth."
+      contrast="Green Valley is central Henderson, with mature landscaping. Madeira Canyon is southern Anthem Highlands (89044) with Club Madeira — the only community this site markets in depth."
       whyMadeira={[
         "Club Madeira resort clubhouse and gated streets",
         "Newer Anthem-era housing stock vs older Green Valley pockets",
@@ -28,7 +28,7 @@ export default function GreenValleyPage() {
         {
           question: "Is Madeira Canyon part of Green Valley?",
           answer:
-            "No. Madeira Canyon is in the Anthem Highlands area of southern Henderson (ZIP 89044). Green Valley is a separate established district. This site focuses on Madeira Canyon Homes only.",
+            "No. Madeira Canyon is in the Anthem Highlands area of southern Henderson (ZIP 89044). Green Valley is a separate district. This site focuses on Madeira Canyon Homes only.",
         },
       ]}
     />

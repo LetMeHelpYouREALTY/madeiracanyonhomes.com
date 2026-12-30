@@ -246,24 +246,9 @@ export default function SoleraAnthemPage() {
           {/* Henderson Location */}
           <section className="mx-auto mb-16 max-w-5xl rounded-2xl bg-slate-50 p-8 md:p-12">
             <h2 className="mb-6 text-center text-3xl font-bold text-slate-900">
-              Henderson: Crime Data You Can Check
+              Henderson Location
             </h2>
             <div className="grid gap-6 md:grid-cols-2">
-              <div className="rounded-xl border border-slate-200 bg-white p-6">
-                <div className="flex items-start">
-                  <Shield className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
-                  <div>
-                    <h3 className="mb-2 font-bold text-slate-900">
-                      Top Safety Rankings
-                    </h3>
-                    <p className="text-sm text-slate-600">
-                      Henderson Police publish a 90-day crime map online within
-                      the cities in America. Double security: Henderson's safety
-                      plus Solera's guard gate.
-                    </p>
-                  </div>
-                </div>
-              </div>
               <div className="rounded-xl border border-slate-200 bg-white p-6">
                 <div className="flex items-start">
                   <Mountain className="mr-3 h-6 w-6 flex-shrink-0 text-teal-600" />
@@ -345,7 +330,6 @@ export default function SoleraAnthemPage() {
                     Guard-gated entry in Henderson
                   </strong>
                   <p className="text-sm text-slate-600">
-                    Double layer of security: Henderson's safety record plus
                     24/7 guard gate
                   </p>
                 </div>
@@ -365,22 +349,6 @@ export default function SoleraAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mx-auto mb-16 max-w-4xl">
-            <div className="rounded-r-xl border-l-4 border-blue-600 bg-blue-50 p-8">
-              <blockquote className="mb-4 text-lg italic text-slate-700">
-                "Solera at Anthem is perfect for buyers who find Sun City
-                overwhelming. It's smaller-scale, genuinely guard-gated, and
-                everyone is actually 55+. The community feels like a
-                neighborhood, not a small city. As a REALTOR®, I often
-                recommend Solera to buyers who prioritize community connection
-                over endless amenities."
-              </blockquote>
-              <cite className="font-semibold text-slate-900">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="mx-auto max-w-4xl rounded-2xl bg-teal-600 p-8 text-center text-white md:p-12">

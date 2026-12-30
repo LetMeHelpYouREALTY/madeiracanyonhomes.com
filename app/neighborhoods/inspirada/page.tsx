@@ -22,9 +22,9 @@ export default function InspiradaPage() {
       slug="inspirada"
       path="/neighborhoods/inspirada"
       heroKey="pool"
-      contrast="Inspirada leans newer construction and resort pools in Henderson. Madeira Canyon Homes emphasize elevation, trails, and Club Madeira — established Anthem Highlands living this site covers exclusively."
+      contrast="Inspirada leans newer construction and resort pools in Henderson. Madeira Canyon Homes emphasize elevation, trails, and Club Madeira — the Anthem Highlands area this site covers exclusively."
       whyMadeira={[
-        "Established streetscapes with Madeira Canyon Park nearby",
+        "Mature streetscapes with Madeira Canyon Park nearby",
         "Club Madeira gates and clubhouse for buyers who want that product",
         "Resale comps you can walk — not only builder models",
         "Direct compare page: Madeira Canyon vs Inspirada",

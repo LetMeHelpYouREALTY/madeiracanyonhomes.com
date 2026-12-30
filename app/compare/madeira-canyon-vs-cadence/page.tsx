@@ -17,7 +17,7 @@ export default function MadeiraVsCadencePage() {
       title="Madeira Canyon vs Cadence"
       path="/compare/madeira-canyon-vs-cadence"
       h1="Madeira Canyon vs Cadence Henderson"
-      intro="Established Anthem / Madeira Canyon living versus Cadence’s newer builder villages — a comparison relocators ask before booking flights."
+      intro="Anthem / Madeira Canyon resale with mature landscaping versus Cadence’s newer builder villages — a comparison relocators ask before booking flights."
       description="Side-by-side comparison of Madeira Canyon and Cadence for Henderson NV buyers."
       leftName="Madeira Canyon"
       rightName="Cadence"
@@ -51,7 +51,7 @@ export default function MadeiraVsCadencePage() {
         },
         {
           title: "When Madeira Canyon wins",
-          body: "You want Club Madeira amenities, canyon/Strip views, or an established Anthem street grid near Madeira Canyon Park. Resale diligence on systems age is the tradeoff.",
+          body: "You want Club Madeira amenities, canyon/Strip views, or a built-out Anthem street grid near Madeira Canyon Park. Resale diligence on systems age is the tradeoff.",
         },
       ]}
       faqs={[

@@ -55,16 +55,16 @@ const relocationSchema = {
 const popularRelocationAreas = [
   {
     name: "Summerlin",
-    best: "Families, professionals",
+    best: "Parks, trails, Red Rock access",
     highlights:
       "Nearby public schools, 150+ parks, Red Rock Canyon proximity, master-planned living",
     from: "$500K",
   },
   {
     name: "Henderson",
-    best: "Families, retirees",
+    best: "Wide price range, parks, golf",
     highlights:
-      "Public crime maps online, nearby public schools, community feel, diverse neighborhoods",
+      "Nearby public schools, parks, community events, diverse neighborhoods",
     from: "$450K",
   },
   {
@@ -90,7 +90,7 @@ const popularRelocationAreas = [
   },
   {
     name: "Inspirada",
-    best: "Families, active adults",
+    best: "Resort-style pools, trails",
     highlights:
       "Resort-style pools, extensive trails, new homes, Henderson convenience",
     from: "$450K",
@@ -138,7 +138,7 @@ export default function RelocationPage() {
             </h2>
             <p className="text-slate-300 text-center max-w-3xl mx-auto mb-8">
               Las Vegas has become one of the fastest-growing cities in America,
-              attracting families, professionals, and retirees from across the
+              attracting buyers from across the
               country. Here's why so many people are making the move to Southern
               Nevada.
             </p>
@@ -313,7 +313,7 @@ export default function RelocationPage() {
                 <ul className="space-y-2 text-slate-700">
                   <li className="flex items-start">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-1 flex-shrink-0" />
-                    <span>School ratings and test score comparisons</span>
+                    <span>School names by area (check zoning with CCSD)</span>
                   </li>
                   <li className="flex items-start">
                     <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-1 flex-shrink-0" />
@@ -341,7 +341,7 @@ export default function RelocationPage() {
             </h2>
             <p className="text-blue-100 text-center max-w-3xl mx-auto mb-8">
               California to Nevada is one of the most popular relocation routes
-              in the country. Thousands of California families move to Las Vegas
+              in the country. Thousands of Californians move to Las Vegas
               each year seeking lower costs, no state income tax, and a better
               quality of life. Here's what the numbers look like.
             </p>
@@ -461,8 +461,8 @@ export default function RelocationPage() {
                   a: "Absolutely. Dr. Jan provides virtual tours, video walkthroughs, and detailed neighborhood analysis so you can purchase confidently before relocating. Many clients buy their Las Vegas home without ever visiting in person until closing day.",
                 },
                 {
-                  q: "What are the best areas for families relocating to Las Vegas?",
-                  a: "Summerlin, Henderson (especially Green Valley and Inspirada), and Skye Canyon are popular for their parks, trails, and newer schools. School ratings and police crime maps are public, and Dr. Jan can match you with the right area based on your specific priorities—commute, budget, size, and lifestyle.",
+                  q: "Which Las Vegas areas do relocating buyers compare most?",
+                  a: "Summerlin, Henderson (especially Green Valley and Inspirada), and Skye Canyon are often compared for their parks and trails. School assignments are set by address (check zoning with CCSD), and Dr. Jan can match you with the right area based on your specific priorities—commute, budget, size, and lifestyle.",
                 },
                 {
                   q: "How does the cost of living compare to California?",
@@ -477,8 +477,8 @@ export default function RelocationPage() {
                   a: "Las Vegas has diversified beyond gaming and hospitality. Major growth sectors include healthcare (Intermountain Health, UMC), technology (Switch, various startups), sports (Raiders, Golden Knights, Aces), logistics (Amazon), and professional services. The economy is growing faster than the national average.",
                 },
                 {
-                  q: "Is Las Vegas safe for families?",
-                  a: "Henderson Police and LVMPD both publish crime data online, so you can compare Summerlin, Green Valley, Inspirada, and any other neighborhood yourself. Dr. Jan can point you to those sources for any area you're considering.",
+                  q: "Where can I find crime data for a Las Vegas neighborhood?",
+                  a: "Crime data is public. See the police department's crime map (Henderson Police or LVMPD).",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
